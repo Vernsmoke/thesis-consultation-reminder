@@ -373,7 +373,8 @@ class _WorkspaceState extends State<Workspace> {
                   decoration: const InputDecoration(labelText: 'Email'),
                   keyboardType: TextInputType.emailAddress,
                   validator: (v) =>
-                      v != null && v.length <= 100 &&
+                      v != null &&
+                          v.length <= 100 &&
                           RegExp(r'^[^@\s]+@[^@\s]+\.[^@\s]+$').hasMatch(v)
                       ? null
                       : 'Enter a valid email.',
@@ -799,6 +800,7 @@ class _WorkspaceState extends State<Workspace> {
   ) async {
     final form = GlobalKey<FormState>();
     bool saving = false;
+    bool saved = false;
     String? formError;
     await showDialog<void>(
       context: context,
@@ -839,11 +841,8 @@ class _WorkspaceState extends State<Workspace> {
                       try {
                         await save();
                         if (dialogContext.mounted) {
+                          saved = true;
                           Navigator.pop(dialogContext);
-                        }
-                        await run(load);
-                        if (mounted) {
-                          setState(() => notice = 'Saved successfully.');
                         }
                       } catch (e) {
                         if (dialogContext.mounted) {
@@ -860,5 +859,15 @@ class _WorkspaceState extends State<Workspace> {
         ),
       ),
     );
+    // Navigator.pop completes the dialog future before its exit animation has
+    // fully detached the text fields. Keep caller-owned controllers alive
+    // until that route transition is finished.
+    await Future<void>.delayed(kThemeAnimationDuration);
+    if (saved && mounted) {
+      await run(load);
+      if (mounted) {
+        setState(() => notice = 'Saved successfully.');
+      }
+    }
   }
 }

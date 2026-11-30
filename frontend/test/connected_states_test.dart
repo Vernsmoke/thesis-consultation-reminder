@@ -134,4 +134,54 @@ void main() {
     );
     await tester.pumpAndSettle();
   });
+
+  testWidgets('Successful request closes dialog before dashboard refresh', (
+    tester,
+  ) async {
+    final api = Api(
+      client: MockClient((r) async {
+        if (r.url.path.endsWith('/login')) {
+          return http.Response(
+            jsonEncode({
+              'token': 'controlled-test-token',
+              'user': {'id': 1, 'name': 'Alex', 'role': 'student'},
+            }),
+            200,
+          );
+        }
+        if (r.method == 'POST' && r.url.path.endsWith('/consultations')) {
+          return http.Response(
+            jsonEncode({
+              'data': {'id': 9},
+            }),
+            201,
+          );
+        }
+        return http.Response(
+          jsonEncode({
+            'directory': [
+              {'id': 2, 'name': 'Casey Adviser', 'role': 'adviser'},
+            ],
+            'data': [],
+            'notifications': [],
+          }),
+          200,
+        );
+      }),
+    );
+
+    await login(tester, api);
+    await tester.tap(find.widgetWithText(FilledButton, 'Request consultation'));
+    await tester.pumpAndSettle();
+    await tester.enterText(
+      find.widgetWithText(TextFormField, 'Agenda'),
+      'Controlled UAT consultation request',
+    );
+    await tester.tap(find.widgetWithText(FilledButton, 'Save'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Saved successfully.'), findsOneWidget);
+    expect(find.text('Request consultation'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
 }

@@ -1,5 +1,9 @@
 # Thesis Consultation Reminder System
 
+Week 17 prepares the technically verified application for representative controlled UAT and conditional handover. The UAT plan, blank participant acknowledgment record, OpenAPI 3.1 contract, evidence-linked evaluation, final architecture comparison, sensitivity analysis, maintenance plan, and SA9/AS3 portfolio are under `submissions/week-17`. Technical readiness does not equal stakeholder acceptance: no participant, feedback, signature, or approval is claimed until a real authorized session occurs.
+
+The machine-readable API contract is `docs/openapi.yaml`; conditional operation and maintenance guidance is `docs/week-17-handover.md`. The Week 16 restriction remains in force: ordinary controlled UAT is supported on the verified machine, but peak throughput missed its declared target and the solution is not production-ready.
+
 Week 16 evaluates the existing bounded application in a controlled local nonproduction deployment. It adds separate liveness (`/up`) and database-backed readiness (`/ready`) signals, reproducible ordinary and peak workload measurements, resource sampling, a safe dependency-failure exercise, and rollback/recovery guidance. The resulting recommendation is conditional for controlled UAT only; it is not a production-readiness claim. See `submissions/week-16` for the evidence and interpretation.
 
 Week 15 extends the same application with an evidence-linked integration and hardening gate. The verified local working tree passes 24 Laravel tests with 227 assertions, 22 Flutter tests, and 14 live HTTPS API scenarios. Five baseline weaknesses were reproduced, fixed, and retested; the evidence is under `submissions/week-15`.
@@ -54,6 +58,11 @@ Set-Location 'C:/Users/Laure/Documents/ChatGPT/IPT/frontend'
 flutter pub get
 flutter run -d web-server --web-hostname 127.0.0.1 --web-port 8080 --dart-define=API_URL=http://127.0.0.1:8000/api
 ```
+
+The development origin must be listed in backend `CORS_ALLOWED_ORIGINS`. The
+provided `.env.example` allows the controlled HTTPS release origin and the
+loopback Flutter development origin. Override the comma-separated value when
+the frontend is served from another approved origin; do not use `*`.
 
 Third terminal, keep open for automatic minute processing:
 
