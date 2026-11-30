@@ -1,8 +1,8 @@
 # Week 17 Requirement to Artifact Checklist
 
-Student: Laurence Matthew B Manuel  
-Section: BSIT 3A  
-Milestone: v5.0.0 candidate working tree based on `7c5b3ce`  
+Student: Laurence Matthew B Manuel
+Section: BSIT 3A
+Milestone: v5.0.0 candidate; application source fix commit `493cf96`
 Evidence dates: 2026-11-18 and 2026-12-01 Asia/Manila
 
 | Requirement | Artifact | Status |

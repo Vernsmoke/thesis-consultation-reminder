@@ -1,7 +1,7 @@
 # Week 17 Evidence Index
 
-Build identity: uncommitted v5.0.0 candidate based on `7c5b3ce`  
-Evidence dates: 2026-11-18 and 2026-12-01 Asia/Manila  
+Application source fix commit: `493cf96`
+Evidence dates: 2026-11-18 and 2026-12-01 Asia/Manila
 Data: controlled fictional fixtures only
 
 | ID | Artifact | Scenario and result |

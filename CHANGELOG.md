@@ -1,5 +1,14 @@
 # Changelog
 
+## Week 17 working tree - Final integration UAT documentation and evaluation
+
+- Added an OpenAPI 3.1 contract covering every declared API operation and a dependency-free route coverage verifier.
+- Added a controlled UAT plan, measurable role scenarios, decision authority, blank acknowledgment record, finding disposition/retest gate, and explicit separation between technical verification and real participant acceptance.
+- Added the final evidence-linked evaluation, two-architecture comparison, weighted sensitivity analysis, editable architecture/data-flow diagrams, maintenance plan, conditional handover, SA9 and AS3 reports, and reflection preparation.
+- Preserved an initial unavailable-database dry-run condition and verified recovery through 27 passing Laravel tests, 238 assertions, 23 passing Flutter tests, clean analysis, and a successful web release build.
+- Completed a computer-assisted Week 17 browser run with 19 sanitized screenshots, fixed an explicit-origin CORS defect and a Flutter dialog lifecycle defect, and passed the original-case retests.
+- Preserved the Week 16 `v4.0.0` milestone and earlier evidence; real participant execution, acknowledgment, instructor decisions, and UAT-approved fixes remain pending rather than fabricated.
+
 ## Week 16 working tree - Performance reliability and deployment evaluation
 
 - Added distinct Laravel liveness and database-backed readiness signals with safe failure responses and structured warning logs.

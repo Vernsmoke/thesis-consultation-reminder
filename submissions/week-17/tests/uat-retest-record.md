@@ -1,7 +1,7 @@
 # Week 17 UAT Finding and Retest Record
 
-Date: 2026-12-01 Asia/Manila  
-Build: uncommitted v5.0.0 candidate based on `7c5b3ce`  
+Date: 2026-12-01 Asia/Manila
+Application source: `493cf96` (created after the observed before-fix run)
 Data: fictional `example.test` fixtures only
 
 | Finding | Before evidence | Fix | Retest and regression | Result |

@@ -1,7 +1,7 @@
 # Week 17 App Screenshot Metadata
 
-Capture date: 2026-12-01 Asia/Manila  
-Build: uncommitted v5.0.0 candidate based on `7c5b3ce`  
+Capture date: 2026-12-01 Asia/Manila
+Build: before-fix state based on `7c5b3ce`, followed by retest of application source commit `493cf96`
 Environment: Flutter Web `127.0.0.1:8080`, Laravel `127.0.0.1:8000`, controlled MariaDB, fictional data
 
 | Evidence | File | Observation |
