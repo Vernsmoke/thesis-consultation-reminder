@@ -1,6 +1,6 @@
 # Week 17 Reflection Preparation
 
-**Student:** Laurence Matthew B Manuel | **Section:** BSIT 3A | **Status:** Requires student confirmation before being presented as personal reflection
+**Student:** Laurence Matthew B Manuel | **Section:** BSIT 3A | **Status:** Confirmed by the student on 2026-12-01 as representing his own understanding
 
 The reliability decision with the greatest effect was keeping stakeholder acceptance separate from technical verification. The earlier tests show that authorization, retry, recovery, and ordinary performance work in the controlled environment, but they cannot prove that an adviser, student, panel member, or coordinator finds the workflow acceptable. The failed peak-throughput criterion also prevents a broad readiness claim even though the normal workflow succeeds.
 
