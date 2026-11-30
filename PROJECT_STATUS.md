@@ -15,9 +15,9 @@
 - Branch: `master`; HEAD and `origin/master` were confirmed at `7c5b3ce` before Week 17 work.
 - Verified Week 16 annotated tag `v4.0.0` remains at `a519377a9a32e969b4119f5d5c0dba404543cc7c` and was not moved.
 - Remote `origin` is `https://github.com/Vernsmoke/thesis-consultation-reminder.git`.
-- Week 17 changes are ready for reviewed commits and an authorized push requested by the user. The v5.0.0 tag remains withheld until the student acknowledges the UAT result.
+- Week 17 was committed in four coherent groups (`493cf96`, `8100c6a`, `3d5fbce`, and `e7bae7b`) and pushed to `origin/master` at `e7bae7b056a2c16ee76ac4366444565ef198e68d`; `git ls-remote` verified the same remote branch hash.
 - `v5.0.0` is not yet created or verified. The exact user-owned commands are in `docs/week-17-git-commands.ps1`.
-- Unrelated untracked `docs/MAC_SETUP_CHECKLIST.md`, `prompts/week-18.md`, earlier temporary folders, generated caches and Week 17 render `tmp` folders are excluded from the proposed commits.
+- Unrelated untracked `docs/MAC_SETUP_CHECKLIST.md`, `prompts/week-18.md`, earlier temporary folders, generated caches and Week 17 render `tmp` folders were excluded from the Week 17 commits.
 
 ## Week 17 technical work completed
 
