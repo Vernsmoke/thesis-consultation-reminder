@@ -1,0 +1,16 @@
+{
+  "description": null,
+  "diagrams": [
+    {
+      "accessibility": null,
+      "description": null,
+      "id": "diagram_1",
+      "kind": "raw",
+      "source": "sequenceDiagram\n    autonumber\n    actor Student\n    participant Flutter\n    participant API as Laravel API\n    participant DB as MariaDB\n    participant Scheduler\n    actor Adviser\n    actor Coordinator\n    actor ProcessOwner as UAT Process Owner\n\n    Student->>Flutter: Enter fictional agenda and future UTC schedule\n    Flutter->>API: POST consultation with bearer and idempotency key\n    API->>DB: Validate role assignment and key then insert once\n    DB-->>API: Consultation and audit identifiers\n    API-->>Flutter: 201 created or safe 4xx with correlation ID\n    Adviser->>API: Confirm assigned consultation and add action\n    API->>DB: Enforce role ownership and state transition\n    Scheduler->>DB: Scan due reminder missed deadline and summary events\n    Scheduler->>DB: Create unique outbox event and bounded attempt\n    alt delivery succeeds\n        DB-->>Student: Controlled simulated receipt visible in app\n    else transient then recovered\n        Scheduler->>DB: Record retry and later receipt\n    else permanent or exhausted\n        Scheduler->>DB: Route to manual review\n        Coordinator->>API: Record human resolution reason\n        API->>DB: Resolve without automatic resend\n    end\n    Student->>API: Complete owned action item\n    API->>DB: Persist done state and safe audit\n    ProcessOwner-->>Student: Observe controlled UAT without coaching\n    ProcessOwner-->>Coordinator: Acknowledge accept condition reject or incomplete\n",
+      "styles": [],
+      "title": "Diagram 1"
+    }
+  ],
+  "title": "final-data-flow",
+  "version": 2
+}

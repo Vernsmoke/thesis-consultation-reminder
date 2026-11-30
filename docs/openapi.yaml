@@ -1,0 +1,226 @@
+openapi: 3.1.1
+info:
+  title: Thesis Consultation Reminder API
+  version: 5.0.0
+  description: Bounded Project 29 API for consultation scheduling, follow-up, automation review, and controlled secure exchange.
+servers:
+  - url: https://127.0.0.1:8443/api
+    description: Controlled local nonproduction gateway
+security:
+  - bearerAuth: []
+tags:
+  - name: Session
+  - name: Consultations
+  - name: Automation
+  - name: Secure exchange
+paths:
+  /login:
+    post:
+      tags: [Session]
+      security: []
+      summary: Create a two-hour opaque API session
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password]
+              properties:
+                email: {type: string, format: email, maxLength: 100}
+                password: {type: string, maxLength: 128}
+      responses:
+        '200': {description: Authenticated, content: {application/json: {schema: {$ref: '#/components/schemas/LoginResponse'}}}}
+        '401': {$ref: '#/components/responses/Unauthorized'}
+        '422': {$ref: '#/components/responses/ValidationError'}
+        '429': {description: Login rate limit exceeded}
+  /logout:
+    post:
+      tags: [Session]
+      summary: Revoke the current session
+      responses:
+        '200': {$ref: '#/components/responses/Message'}
+        '401': {$ref: '#/components/responses/Unauthorized'}
+  /consultations:
+    get:
+      tags: [Consultations]
+      summary: List consultations visible to the authenticated role
+      parameters:
+        - {name: page, in: query, schema: {type: integer, minimum: 1, maximum: 10000, default: 1}}
+        - {name: per_page, in: query, schema: {type: integer, minimum: 1, maximum: 100, default: 100}}
+      responses:
+        '200': {description: Role-filtered consultations, directory, notifications, and pagination}
+        '401': {$ref: '#/components/responses/Unauthorized'}
+        '422': {$ref: '#/components/responses/ValidationError'}
+    post:
+      tags: [Consultations]
+      summary: Request a consultation as a student
+      parameters:
+        - name: Idempotency-Key
+          in: header
+          required: true
+          schema: {type: string, pattern: '^[A-Za-z0-9_-]{8,80}$'}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/ConsultationRequest'}
+      responses:
+        '201': {description: Request created}
+        '200': {description: Idempotent replay of identical request}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '409': {$ref: '#/components/responses/Conflict'}
+        '422': {$ref: '#/components/responses/ValidationError'}
+  /consultations/{id}:
+    patch:
+      tags: [Consultations]
+      summary: Confirm, complete, or cancel an assigned consultation
+      parameters: [{$ref: '#/components/parameters/Id'}]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [status]
+              properties: {status: {type: string, enum: [confirmed, completed, cancelled]}}
+      responses:
+        '200': {$ref: '#/components/responses/Message'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '409': {$ref: '#/components/responses/Conflict'}
+        '422': {$ref: '#/components/responses/ValidationError'}
+  /consultations/{id}/actions:
+    post:
+      tags: [Consultations]
+      summary: Add an action item as the assigned adviser or coordinator
+      parameters: [{$ref: '#/components/parameters/Id'}]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [description, due_at]
+              properties:
+                description: {type: string, minLength: 5, maxLength: 500}
+                due_at: {type: string, format: date-time, description: UTC with trailing Z and later than now}
+      responses:
+        '201': {description: Action item created}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '409': {$ref: '#/components/responses/Conflict'}
+        '422': {$ref: '#/components/responses/ValidationError'}
+  /actions/{id}/complete:
+    patch:
+      tags: [Consultations]
+      summary: Complete an action as its student owner or coordinator
+      parameters: [{$ref: '#/components/parameters/Id'}]
+      responses:
+        '200': {$ref: '#/components/responses/Message'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+  /automation:
+    get:
+      tags: [Automation]
+      summary: List delivery queue and metrics as coordinator
+      responses:
+        '200': {description: Queue and metrics}
+        '403': {$ref: '#/components/responses/Forbidden'}
+  /automation/{id}/resolve:
+    post:
+      tags: [Automation]
+      summary: Record human handling for a manual-review item
+      parameters: [{$ref: '#/components/parameters/Id'}]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resolution]
+              properties: {resolution: {type: string, minLength: 10, maxLength: 500}}
+      responses:
+        '200': {$ref: '#/components/responses/Message'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '409': {$ref: '#/components/responses/Conflict'}
+        '422': {$ref: '#/components/responses/ValidationError'}
+  /secure-exchange/envelopes:
+    post:
+      tags: [Secure exchange]
+      summary: Create an AES-256-GCM consultation summary as coordinator
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [consultation_id]
+              properties: {consultation_id: {type: integer, minimum: 1}}
+      responses:
+        '201': {description: Authenticated envelope created}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '503': {description: Server-side exchange key or cipher unavailable}
+  /secure-exchange/receive:
+    post:
+      tags: [Secure exchange]
+      summary: Authenticate and accept an envelope as its assigned adviser
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/Envelope'}
+      responses:
+        '200': {description: Envelope accepted once}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '409': {description: Replay rejected}
+        '422': {$ref: '#/components/responses/ValidationError'}
+        '503': {description: Server-side exchange key unavailable}
+components:
+  securitySchemes:
+    bearerAuth: {type: http, scheme: bearer, bearerFormat: opaque-session-token}
+  parameters:
+    Id: {name: id, in: path, required: true, schema: {type: integer, minimum: 1}}
+  schemas:
+    LoginResponse:
+      type: object
+      required: [token, user]
+      properties:
+        token: {type: string, writeOnly: true}
+        user:
+          type: object
+          required: [id, name, role]
+          properties:
+            id: {type: integer}
+            name: {type: string}
+            role: {type: string, enum: [student, adviser, panel, coordinator]}
+    ConsultationRequest:
+      type: object
+      required: [agenda, scheduled_at, adviser_id]
+      properties:
+        agenda: {type: string, minLength: 5, maxLength: 1000}
+        scheduled_at: {type: string, format: date-time, description: UTC with trailing Z and later than now}
+        adviser_id: {type: integer, minimum: 1}
+        panel_id: {type: [integer, 'null'], minimum: 1}
+    Envelope:
+      type: object
+      required: [version, key_id, message_id, issued_at, expires_at, sender, recipient_user_id, nonce, ciphertext, tag]
+      properties:
+        version: {type: integer, const: 1}
+        key_id: {type: string, maxLength: 40}
+        message_id: {type: string, format: uuid}
+        issued_at: {type: string, format: date-time}
+        expires_at: {type: string, format: date-time}
+        sender: {type: string, maxLength: 80}
+        recipient_user_id: {type: integer, minimum: 1}
+        nonce: {type: string, maxLength: 64}
+        ciphertext: {type: string, maxLength: 8192}
+        tag: {type: string, maxLength: 64}
+  responses:
+    Message: {description: Successful state change}
+    Unauthorized: {description: Missing, invalid, or expired session}
+    Forbidden: {description: Authenticated actor lacks role or ownership}
+    NotFound: {description: Resource does not exist}
+    Conflict: {description: Duplicate key or invalid state transition}
+    ValidationError: {description: Input failed server validation}

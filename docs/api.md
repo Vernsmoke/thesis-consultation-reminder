@@ -1,4 +1,6 @@
-# Continuous API contract through Week 15
+# Continuous API contract through Week 17
+
+The authoritative Week 17 machine-readable contract is [`openapi.yaml`](openapi.yaml). This narrative remains useful for workflow context and historical decisions; reconcile implementation and OpenAPI before each release.
 
 Base `http://127.0.0.1:8000/api` (loopback development). JSON requests with Accept/Content-Type application/json. Bearer opaque two-hour session except login. No confidential service credential in Flutter. Server creates X-Correlation-ID. Errors are JSON `{message, correlation_id, errors?}`; 500 hides diagnostics. CORS allows only loopback port 8080.
 

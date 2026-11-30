@@ -1,0 +1,39 @@
+flowchart LR
+    subgraph Public[Public browser boundary]
+        U[Student adviser panel coordinator]
+        F[Flutter Web client]
+    end
+    subgraph Trusted[Trusted application boundary]
+        G[Controlled HTTPS gateway]
+        A[Laravel API and authorization]
+        S[Scheduler and automation]
+        X[Secure exchange service]
+        K[Ignored server keyring]
+    end
+    subgraph Data[Dedicated controlled data boundary]
+        D[(MariaDB workflow and audit state)]
+        O[(Durable outbox and receipts)]
+    end
+    subgraph Human[Human decision boundary]
+        H[Adviser and coordinator decisions]
+        P[Process owner UAT acceptance]
+        M[Maintainer release and recovery]
+    end
+
+    U -->|role tasks and observations| F
+    F -->|HTTPS JSON and opaque bearer token| G
+    G --> A
+    A -->|validated state and role lookup| D
+    A -->|due events| O
+    S -->|bounded attempts| O
+    S -->|state scan| D
+    A --> X
+    X -->|server only| K
+    X -->|authenticated receipt state| D
+    A -->|correlation safe outcome| F
+    H -->|confirm status action and manual review| A
+    P -.->|accept reject or condition| H
+    M -.->|configuration monitoring rollback| G
+
+    F -.->|no secrets trusted in client| A
+    O -.->|simulated notification only| U

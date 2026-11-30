@@ -1,0 +1,16 @@
+{
+  "description": null,
+  "diagrams": [
+    {
+      "accessibility": null,
+      "description": null,
+      "id": "diagram_1",
+      "kind": "raw",
+      "source": "flowchart LR\n    subgraph Public[Public browser boundary]\n        U[Student adviser panel coordinator]\n        F[Flutter Web client]\n    end\n    subgraph Trusted[Trusted application boundary]\n        G[Controlled HTTPS gateway]\n        A[Laravel API and authorization]\n        S[Scheduler and automation]\n        X[Secure exchange service]\n        K[Ignored server keyring]\n    end\n    subgraph Data[Dedicated controlled data boundary]\n        D[(MariaDB workflow and audit state)]\n        O[(Durable outbox and receipts)]\n    end\n    subgraph Human[Human decision boundary]\n        H[Adviser and coordinator decisions]\n        P[Process owner UAT acceptance]\n        M[Maintainer release and recovery]\n    end\n\n    U -->|role tasks and observations| F\n    F -->|HTTPS JSON and opaque bearer token| G\n    G --> A\n    A -->|validated state and role lookup| D\n    A -->|due events| O\n    S -->|bounded attempts| O\n    S -->|state scan| D\n    A --> X\n    X -->|server only| K\n    X -->|authenticated receipt state| D\n    A -->|correlation safe outcome| F\n    H -->|confirm status action and manual review| A\n    P -.->|accept reject or condition| H\n    M -.->|configuration monitoring rollback| G\n\n    F -.->|no secrets trusted in client| A\n    O -.->|simulated notification only| U\n",
+      "styles": [],
+      "title": "Diagram 1"
+    }
+  ],
+  "title": "final-architecture",
+  "version": 2
+}

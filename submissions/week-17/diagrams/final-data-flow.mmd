@@ -1,0 +1,33 @@
+sequenceDiagram
+    autonumber
+    actor Student
+    participant Flutter
+    participant API as Laravel API
+    participant DB as MariaDB
+    participant Scheduler
+    actor Adviser
+    actor Coordinator
+    actor ProcessOwner as UAT Process Owner
+
+    Student->>Flutter: Enter fictional agenda and future UTC schedule
+    Flutter->>API: POST consultation with bearer and idempotency key
+    API->>DB: Validate role assignment and key then insert once
+    DB-->>API: Consultation and audit identifiers
+    API-->>Flutter: 201 created or safe 4xx with correlation ID
+    Adviser->>API: Confirm assigned consultation and add action
+    API->>DB: Enforce role ownership and state transition
+    Scheduler->>DB: Scan due reminder missed deadline and summary events
+    Scheduler->>DB: Create unique outbox event and bounded attempt
+    alt delivery succeeds
+        DB-->>Student: Controlled simulated receipt visible in app
+    else transient then recovered
+        Scheduler->>DB: Record retry and later receipt
+    else permanent or exhausted
+        Scheduler->>DB: Route to manual review
+        Coordinator->>API: Record human resolution reason
+        API->>DB: Resolve without automatic resend
+    end
+    Student->>API: Complete owned action item
+    API->>DB: Persist done state and safe audit
+    ProcessOwner-->>Student: Observe controlled UAT without coaching
+    ProcessOwner-->>Coordinator: Acknowledge accept condition reject or incomplete
