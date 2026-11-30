@@ -1,0 +1,20 @@
+Week 17 artifact validation - 2026-11-18 Asia/Manila
+
+OpenAPI route verification: PASS, 11 expected operations, zero missing.
+Mermaid static lint: PASS for final-architecture and final-data-flow canonical imports.
+Sensitive-pattern scan: PASS, zero matches in Week 17 text sources and updated shared guidance.
+DOCX/PDF render gate: PASS.
+
+Final visually inspected page counts:
+- Activity 1 UAT acceptance: 2
+- Activity 2 architecture decision: 2
+- Evaluation matrix: 1
+- SA9 evaluation: 1
+- AS3 technical report: 2
+- Reflection preparation: 1
+- UAT plan: 2
+- UAT session/acknowledgment form: 1
+- Total: 12 pages
+
+Every final page was inspected after the latest render. No clipping, overlap, broken table, missing glyph, or split UAT row was observed. Matching PDFs were copied from the verified render output.
+2026-12-01 update: rebuilt eight DOCX files and eight matching PDFs after the computer-assisted UAT run. Rendered 13 final pages and visually inspected every page. No clipping, overlap, broken table, missing glyph, or unreadable acknowledgment field was observed. SA9 was tightened to one page; the AS3 limitation list and UAT session fields were reformatted after visual QA.
