@@ -1,5 +1,12 @@
 # Changelog
 
+## Week 18 final review working tree — 2026-12-01
+
+- Reverified the existing workflow, authorization, validation, secure exchange, all four automations, real-time retries and isolated dependency recovery without expanding the schema or workflow.
+- Replaced the stale Week 15 UI banner with the enduring controlled-data and simulated-notification boundary; reconciled README statements with completed Week 14 and Week 17 evidence.
+- Prepared final E3 evidence map, readiness/requirements checklist, annotated architecture, demo/recovery/handover, defense/viva, activity packets and personal-input preparation. Human examination, peer review and personal claims remain explicitly pending.
+- Prepared source provenance and reviewed user-owned Git groups for target milestone v6.0.0. No Git mutation was performed.
+
 ## Week 17 working tree - Final integration UAT documentation and evaluation
 
 - Added an OpenAPI 3.1 contract covering every declared API operation and a dependency-free route coverage verifier.

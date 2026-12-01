@@ -183,7 +183,7 @@ class _WorkspaceState extends State<Workspace> {
               ),
               const SizedBox(height: 8),
               const Text(
-                'Controlled Week 15 prototype • Fictional data • Tested and hardened integration',
+                'Controlled educational prototype • Fictional data • Simulated notifications',
               ),
               const SizedBox(height: 24),
               if (busy)
