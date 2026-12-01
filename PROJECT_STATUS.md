@@ -1,5 +1,15 @@
 # Project Status
 
+## Published Week 18 update — 2026-12-02
+
+- The user explicitly authorized agent Git operations by asking to push. Four reviewed groups were committed as `cac35b4`, `3d8a128`, `c8b63c5`, and `69aed39`.
+- `master` was pushed and read-only remote verification confirmed source commit `69aed39de7f73468269780583a2ef9ee5edd7e54`. Annotated `v6.0.0` was pushed; object `b77265d2afb8d8f9377ed338fa1d174d3f131102` resolves to that source commit.
+- Both final archives were regenerated from the exact committed revision and independently checked against Git bytes, CRC and source hashes. See `submissions/week-18/source/RELEASE.md` and `RELEASE.json` for final filenames, hashes and provenance. They supersede the precommit draft status below.
+- A later documentation-only commit records publication and is pushed on master; the source tag is intentionally unchanged. No unrelated untracked files, private data, dependencies or ZIPs were staged.
+- Preparation materials and student-approved reflection are complete. Real authorized peer review, oral practice/examination/viva and instructor/institutional decisions remain external actions where required.
+
+The following sections preserve the verified prepublication checkpoint and its historical pending state.
+
 ## Current authorized milestone
 
 - Laurence Matthew B Manuel, BSIT 3A. Individual Project 29, Thesis Consultation Reminder System.

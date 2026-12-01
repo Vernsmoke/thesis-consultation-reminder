@@ -2,7 +2,11 @@
 
 Review date: 2026-12-02, Asia/Manila. Laurence Matthew B Manuel, BSIT 3A, individual Project 29.
 
-## Decision
+## Published release update
+
+The user subsequently authorized Git publication. The reviewed groups and annotated `v6.0.0` are now pushed. Final ZIPs were regenerated from source commit `69aed39de7f73468269780583a2ef9ee5edd7e54` and passed exact committed-byte verification. See [the authoritative release record](source/RELEASE.md). The draft decision below records the earlier checkpoint and is superseded for Git/package readiness; real assessment boundaries remain unchanged.
+
+## Original prepublication decision
 
 The documents and evidence are prepared for E3 portfolio review. The reflection and contribution statement now carry Laurence's genuine typed approval dated 2026-12-02. No unanswered personal prompts or pending personal-wording approval remain.
 

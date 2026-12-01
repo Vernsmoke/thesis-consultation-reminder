@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-12-02T03:21:35.668077+08:00",
+  "status": "committed source snapshot",
+  "source_commit": "69aed39de7f73468269780583a2ef9ee5edd7e54",
+  "base_commit": "69aed39de7f73468269780583a2ef9ee5edd7e54",
+  "source_digest": "e27f1f6bdcccbb7d1e00f2e44b1c52605b4cb0eadd56b28b853dc99e81d6472b",
+  "archives": [
+    {
+      "file": "project29-source-69aed39de7f7.zip",
+      "bytes": 230147,
+      "sha256": "bb2265c223c49693d866a9bf761644909903304ad6d5a5e0b7d7efe430287686",
+      "entries": 125
+    },
+    {
+      "file": "project29-final-portfolio-69aed39de7f7.zip",
+      "bytes": 9740912,
+      "sha256": "c5f1a875706d758e7a1059cdbe4fbd510960da456b1541a3d8b9245c84e6b7e6",
+      "entries": 528
+    }
+  ],
+  "human_actions_pending": "Instructor-authorized peer review, actual oral practice/examination/viva and institutional decisions where required; Git publication completed.",
+  "committed_archive_audit": {
+    "passed": true,
+    "method": "CRC, unique paths, embedded source SHA/hashes and all members compared with Git archive; autocrlf disabled for exact blob-byte comparison",
+    "initial_comparison_note": "Default Git archive applied Windows CRLF conversion; corrected the comparison to committed blob bytes without changing files."
+  },
+  "verified_at": "2026-12-02T03:23:00.781310+08:00",
+  "git_publication": {
+    "authorization": "User explicitly asked: can you do it for me push it?",
+    "branch": "master",
+    "remote": "https://github.com/Vernsmoke/thesis-consultation-reminder.git",
+    "tag": "v6.0.0",
+    "tag_object": "b77265d2afb8d8f9377ed338fa1d174d3f131102",
+    "tag_commit": "69aed39de7f73468269780583a2ef9ee5edd7e54",
+    "remote_branch_and_tag_verified": true,
+    "note": "A later documentation-only commit records these observations; source ZIPs intentionally match the tagged source commit."
+  }
+}
