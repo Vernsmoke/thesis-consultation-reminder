@@ -1,0 +1,16 @@
+{
+  "read_at": "2026-12-02T03:14:54.076590+08:00",
+  "sources": [
+    {
+      "name": "PFEBSIT_002_Weeks_13-18_Student_Module_Flutter_Web.docx",
+      "sha256": "0a3054da83a4774a8ad3904ddfc7b2301be8d5529d70ee620ea71b2e165f9701",
+      "locator": "Module18 blocks1263-1509"
+    },
+    {
+      "name": "35_Project_Options_Weeks_13_18_Individual_Student_Project_Guide.docx",
+      "sha256": "ab9788fea3faf73e95ee3d9d134755683a340cece27c6d1dbb752d4349722edb",
+      "locator": "Common scope blocks25-47; Project29 blocks721-743"
+    }
+  ],
+  "note": "Original DOCX files read; full teacher content not redistributed."
+}

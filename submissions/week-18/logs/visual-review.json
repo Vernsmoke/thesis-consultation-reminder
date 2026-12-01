@@ -1,0 +1,74 @@
+{
+  "reviewed_at": "2026-12-01T21:11:49.721209+08:00",
+  "pages_inspected": 13,
+  "diagram_inspected": true,
+  "method": "Final rendered pages visually inspected; table widths, font/spacing, page flow, clipping, overlap and glyphs reviewed. User authorized installed LibreOffice exception. Hashes bind this manual observation to these artifacts.",
+  "artifacts": [
+    {
+      "path": "reports/activity-1-peer-review-preparation.docx",
+      "sha256": "1a04905504ff5628a33b148c9aa73f0e0da9268b8d678e846f93882d53d866b7"
+    },
+    {
+      "path": "reports/activity-2-timed-defense-preparation.docx",
+      "sha256": "f70a59b41090f23d1a2cf70070925a9a0bf91e9602d2d40d42d89bd49146e33d"
+    },
+    {
+      "path": "reports/defense-viva-preparation.docx",
+      "sha256": "391b26a31f6fa22957d901730db48a5811aad88bf4a3b598285302878d1bb882"
+    },
+    {
+      "path": "reports/demonstration-recovery-handover.docx",
+      "sha256": "17f0fbc3415fcce88fb176c08ccb6f68d699d14cfa1134ade598665a3754194a"
+    },
+    {
+      "path": "reports/E3-final-integration-review.docx",
+      "sha256": "76440fd0124b5bf6d8c5c88fa4501ffb3eb9086d3723556f9c99dc7d9ba45e06"
+    },
+    {
+      "path": "reports/reflection-contribution-preparation.docx",
+      "sha256": "794f9c05b05f855f47ae769b62839afa921064ecb09137807026b02ec563ff56"
+    },
+    {
+      "path": "reports/activity-1-peer-review-preparation.pdf",
+      "sha256": "3cf09ed7903fe13c98c21be62c50bbc8b62259a09ee906830138b853edda0ab1"
+    },
+    {
+      "path": "reports/activity-2-timed-defense-preparation.pdf",
+      "sha256": "22b512c5a421b2889dd0e838141a172d63541f5a3b434d9b9d09d31eb53ecb95"
+    },
+    {
+      "path": "reports/defense-viva-preparation.pdf",
+      "sha256": "28f0046fef209305ecaefd7884e19b5aeda9b96c9b0f6535050f34a3b2e99fc1"
+    },
+    {
+      "path": "reports/demonstration-recovery-handover.pdf",
+      "sha256": "a955f98367309fb186f6b6ce1ec72aa365bdf41720c7ed4837d05471002e0880"
+    },
+    {
+      "path": "reports/E3-final-integration-review.pdf",
+      "sha256": "12c72ed93b37059a4c7ab162d6a74249166189e61ac8040f9f57fc5265be696d"
+    },
+    {
+      "path": "reports/reflection-contribution-preparation.pdf",
+      "sha256": "f4448f93ee120e6c4489b37952ee761726fcba45df556aaf797c57ffb5ab90c8"
+    },
+    {
+      "path": "diagrams/annotated-architecture.png",
+      "sha256": "0891d801b241d9956fe103dd17dde1bb8ab42f6edddad0c1fc3f4d1b19949b32"
+    },
+    {
+      "path": "diagrams/annotated-architecture.pdf",
+      "sha256": "5aa8fffa3a3fa539c7aedbe23c361ea942993e89751c23a065d5c683aaccf7b7"
+    }
+  ],
+  "revisions": [
+    {
+      "reviewed_at": "2026-12-02T03:10:36.116456+08:00",
+      "scope": "Re-rendered and inspected all three E3 pages and the filled one-page reflection draft; other final artifacts unchanged."
+    },
+    {
+      "reviewed_at": "2026-12-02T03:18:23.198155+08:00",
+      "scope": "Inspected all three revised E3 pages and the approved one-page reflection; no clipping or overlap; all other reviewed artifacts unchanged."
+    }
+  ]
+}

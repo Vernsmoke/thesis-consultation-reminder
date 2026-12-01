@@ -1,0 +1,301 @@
+{
+  "started_at": "2026-12-01T20:43:07.851647+08:00",
+  "completed_at": "2026-12-01T20:44:15.882519+08:00",
+  "timezone": "Asia/Manila",
+  "source": "Week 18 working tree based on a63da6e; application banner polish only",
+  "transport": "local HTTPS with explicit isolated CA trust; simulated notifications",
+  "results": [
+    {
+      "id": "F01",
+      "method": "GET",
+      "path": "/consultations",
+      "expected": 401,
+      "actual": 401,
+      "passed": true,
+      "correlation_id": "e95df9a4-2b12-44d2-aac5-ce9cba3ee6da",
+      "elapsed_ms": 2219.0,
+      "time": "2026-12-01T20:43:22.326140+08:00",
+      "safe_message": "Sign in required.",
+      "request": null
+    },
+    {
+      "id": "F02",
+      "method": "POST",
+      "path": "/consultations",
+      "expected": 422,
+      "actual": 422,
+      "passed": true,
+      "correlation_id": "8639c364-2f07-4759-a620-8489c71676dd",
+      "elapsed_ms": 2266.0,
+      "time": "2026-12-01T20:43:24.580260+08:00",
+      "safe_message": "The agenda field must be at least 5 characters. (and 2 more errors)",
+      "request": {
+        "agenda": "bad"
+      }
+    },
+    {
+      "id": "F03",
+      "method": "POST",
+      "path": "/consultations",
+      "expected": 201,
+      "actual": 201,
+      "passed": true,
+      "correlation_id": "1556c4b6-022c-4138-acb3-7bff93d9e72f",
+      "elapsed_ms": 2281.0,
+      "time": "2026-12-01T20:43:26.859194+08:00",
+      "safe_message": "Request saved. Awaiting adviser confirmation.",
+      "request": {
+        "agenda": "Week 18 fictional final consultation review",
+        "scheduled_at": "2026-12-01T14:43:20Z",
+        "adviser_id": 2,
+        "panel_id": 3
+      }
+    },
+    {
+      "id": "F04",
+      "method": "POST",
+      "path": "/consultations",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "correlation_id": "36f92066-91e3-4f0c-8611-ea4816e1be99",
+      "elapsed_ms": 2250.0,
+      "time": "2026-12-01T20:43:29.108077+08:00",
+      "safe_message": null,
+      "request": {
+        "agenda": "Week 18 fictional final consultation review",
+        "scheduled_at": "2026-12-01T14:43:20Z",
+        "adviser_id": 2,
+        "panel_id": 3
+      }
+    },
+    {
+      "id": "F05",
+      "method": "POST",
+      "path": "/consultations",
+      "expected": 409,
+      "actual": 409,
+      "passed": true,
+      "correlation_id": "2c16d72d-6e0b-4ddf-9142-31a5e3bbd466",
+      "elapsed_ms": 2219.0,
+      "time": "2026-12-01T20:43:31.340282+08:00",
+      "safe_message": "Idempotency key already used with different input.",
+      "request": {
+        "agenda": "Changed fictional final request",
+        "scheduled_at": "2026-12-01T14:43:20Z",
+        "adviser_id": 2,
+        "panel_id": 3
+      }
+    },
+    {
+      "id": "F06",
+      "method": "GET",
+      "path": "/automation",
+      "expected": 403,
+      "actual": 403,
+      "passed": true,
+      "correlation_id": "992a8ca3-954d-4ef6-b16f-4106b62398ca",
+      "elapsed_ms": 2219.0,
+      "time": "2026-12-01T20:43:33.549452+08:00",
+      "safe_message": "Coordinator required.",
+      "request": null
+    },
+    {
+      "id": "F07",
+      "method": "PATCH",
+      "path": "/consultations/10",
+      "expected": 403,
+      "actual": 403,
+      "passed": true,
+      "correlation_id": "e654b02a-10fc-4b19-9e63-e9a98e290665",
+      "elapsed_ms": 2218.0,
+      "time": "2026-12-01T20:43:35.770072+08:00",
+      "safe_message": "Adviser or coordinator required.",
+      "request": {
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "F08",
+      "method": "PATCH",
+      "path": "/consultations/10",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "correlation_id": "b6f35662-146c-475c-9445-28985ef86952",
+      "elapsed_ms": 2250.0,
+      "time": "2026-12-01T20:43:38.028201+08:00",
+      "safe_message": "Meeting status updated.",
+      "request": {
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "F09",
+      "method": "POST",
+      "path": "/consultations/10/actions",
+      "expected": 201,
+      "actual": 201,
+      "passed": true,
+      "correlation_id": "d29f0199-0ea9-457b-ac99-82e407ce39de",
+      "elapsed_ms": 2266.0,
+      "time": "2026-12-01T20:43:40.290800+08:00",
+      "safe_message": null,
+      "request": {
+        "description": "Revise fictional consultation agenda",
+        "due_at": "2026-12-01T14:43:20Z"
+      }
+    },
+    {
+      "id": "F10",
+      "method": "PATCH",
+      "path": "/actions/5/complete",
+      "expected": 403,
+      "actual": 403,
+      "passed": true,
+      "correlation_id": "dcbbafaf-e93e-4044-b3cc-0431ede83d72",
+      "elapsed_ms": 2234.0,
+      "time": "2026-12-01T20:43:42.517754+08:00",
+      "safe_message": "This consultation is outside your assignment.",
+      "request": {}
+    },
+    {
+      "id": "F11",
+      "method": "PATCH",
+      "path": "/actions/5/complete",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "correlation_id": "9b0054ca-d0d3-4a8d-b4a1-fa05b70b1352",
+      "elapsed_ms": 2235.0,
+      "time": "2026-12-01T20:43:44.751699+08:00",
+      "safe_message": "Action item completed.",
+      "request": {}
+    },
+    {
+      "id": "F12",
+      "method": "PATCH",
+      "path": "/consultations/10",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "correlation_id": "734c7abb-33dc-426c-9b70-119b16a10fdd",
+      "elapsed_ms": 2234.0,
+      "time": "2026-12-01T20:43:46.990756+08:00",
+      "safe_message": "Meeting status updated.",
+      "request": {
+        "status": "completed"
+      }
+    },
+    {
+      "id": "F13",
+      "method": "PATCH",
+      "path": "/consultations/10",
+      "expected": 409,
+      "actual": 409,
+      "passed": true,
+      "correlation_id": "b0677552-7685-4338-bcea-c689327aaf38",
+      "elapsed_ms": 2219.0,
+      "time": "2026-12-01T20:43:49.214017+08:00",
+      "safe_message": "Invalid meeting transition.",
+      "request": {
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "F14",
+      "method": "GET",
+      "path": "/consultations?per_page=100",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "correlation_id": "f50fd2c6-c7f4-4ae9-a557-0e89e487b0a2",
+      "elapsed_ms": 2219.0,
+      "time": "2026-12-01T20:43:51.429936+08:00",
+      "safe_message": null,
+      "request": null
+    },
+    {
+      "id": "F15",
+      "method": "PATCH",
+      "path": "/actions/999999/complete",
+      "expected": 404,
+      "actual": 404,
+      "passed": true,
+      "correlation_id": "4b3a0298-d72a-4052-84c1-78e488cb6d5b",
+      "elapsed_ms": 2203.0,
+      "time": "2026-12-01T20:43:53.638443+08:00",
+      "safe_message": "Action item not found.",
+      "request": {}
+    },
+    {
+      "id": "F16",
+      "method": "GET",
+      "path": "/automation",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "correlation_id": "ff5d98d7-f402-417f-9881-a45bbcb6db46",
+      "elapsed_ms": 2218.0,
+      "time": "2026-12-01T20:43:55.845844+08:00",
+      "safe_message": null,
+      "request": null
+    },
+    {
+      "id": "F17",
+      "method": "POST",
+      "path": "/secure-exchange/envelopes",
+      "expected": 201,
+      "actual": 201,
+      "passed": true,
+      "correlation_id": "b1991671-6a82-4c1f-a3cd-6ba9376ed26f",
+      "elapsed_ms": 2250.0,
+      "time": "2026-12-01T20:43:58.096951+08:00",
+      "safe_message": null,
+      "request": {
+        "consultation_id": 10
+      }
+    },
+    {
+      "id": "F18",
+      "method": "POST",
+      "path": "/secure-exchange/receive",
+      "expected": 422,
+      "actual": 422,
+      "passed": true,
+      "correlation_id": "5974ab30-b155-4262-b14f-135cbcae88da",
+      "elapsed_ms": 2219.0,
+      "time": "2026-12-01T20:44:00.311757+08:00",
+      "safe_message": "Envelope authentication failed.",
+      "request": "Controlled server envelope omitted; see repeatable script."
+    },
+    {
+      "id": "F19",
+      "method": "POST",
+      "path": "/secure-exchange/receive",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "correlation_id": "ff25976a-dee4-4551-96d1-82b8fd339079",
+      "elapsed_ms": 2219.0,
+      "time": "2026-12-01T20:44:02.544430+08:00",
+      "safe_message": "Secure consultation record accepted.",
+      "request": "Controlled server envelope omitted; see repeatable script."
+    },
+    {
+      "id": "F20",
+      "method": "POST",
+      "path": "/secure-exchange/receive",
+      "expected": 409,
+      "actual": 409,
+      "passed": true,
+      "correlation_id": "e15e0785-cff7-4ded-b625-a565f87380ef",
+      "elapsed_ms": 2266.0,
+      "time": "2026-12-01T20:44:04.801265+08:00",
+      "safe_message": "Envelope was already accepted.",
+      "request": "Controlled server envelope omitted; see repeatable script."
+    }
+  ],
+  "total": 20,
+  "passed": 20
+}

@@ -1,0 +1,4080 @@
+{
+  "run": "w18:20261201124713",
+  "source": "Week18 working tree based on a63da6e; automation source unchanged",
+  "started_at_manila": "2026-12-01T20:47:13+08:00",
+  "captured_at_manila": "2026-12-01T20:50:34+08:00",
+  "elapsed_seconds": 200.56,
+  "predicted": {
+    "success": "delivered, one attempt/receipt",
+    "transient": "retry then delivered, two attempts/one receipt",
+    "permanent": "manual review, one attempt/no receipt",
+    "timeout": "manual review after three attempts/no receipt",
+    "duplicate_scan": "no extra events"
+  },
+  "clock": "real wall clock; past schedule/due timestamps are fictional test conditions, not backdated evidence",
+  "steps": [
+    {
+      "captured_at": "2026-12-01T20:47:13+08:00",
+      "elapsed_seconds": 0.09,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 10,
+        "transient_failures": 2,
+        "elapsed_ms": 39.99,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:47:18+08:00",
+      "elapsed_seconds": 5.1,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.77,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:47:23+08:00",
+      "elapsed_seconds": 10.11,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.92,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:47:28+08:00",
+      "elapsed_seconds": 15.12,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.88,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:47:33+08:00",
+      "elapsed_seconds": 20.13,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.91,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:47:38+08:00",
+      "elapsed_seconds": 25.14,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.85,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:47:43+08:00",
+      "elapsed_seconds": 30.15,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.9,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:47:48+08:00",
+      "elapsed_seconds": 35.16,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.82,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:47:53+08:00",
+      "elapsed_seconds": 40.18,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.96,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:47:58+08:00",
+      "elapsed_seconds": 45.19,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.89,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:03+08:00",
+      "elapsed_seconds": 50.2,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 1.03,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:08+08:00",
+      "elapsed_seconds": 55.21,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.92,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:13+08:00",
+      "elapsed_seconds": 60.21,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:16",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": "service_unavailable"
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.89,
+        "pending": 2,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:18+08:00",
+      "elapsed_seconds": 65.23,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 1,
+        "transient_failures": 0,
+        "elapsed_ms": 5.63,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:23+08:00",
+      "elapsed_seconds": 70.25,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:24",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 1.02,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:29+08:00",
+      "elapsed_seconds": 75.28,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 1,
+        "transient_failures": 1,
+        "elapsed_ms": 17.14,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:34+08:00",
+      "elapsed_seconds": 80.29,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 1.03,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:39+08:00",
+      "elapsed_seconds": 85.3,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 1.04,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:44+08:00",
+      "elapsed_seconds": 90.31,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.92,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:49+08:00",
+      "elapsed_seconds": 95.31,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.95,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:54+08:00",
+      "elapsed_seconds": 100.33,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.95,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:48:59+08:00",
+      "elapsed_seconds": 105.34,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.92,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:04+08:00",
+      "elapsed_seconds": 110.35,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.94,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:09+08:00",
+      "elapsed_seconds": 115.36,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.88,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:14+08:00",
+      "elapsed_seconds": 120.38,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.95,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:19+08:00",
+      "elapsed_seconds": 125.39,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 1.07,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:24+08:00",
+      "elapsed_seconds": 130.4,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.93,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:29+08:00",
+      "elapsed_seconds": 135.41,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 1,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:34+08:00",
+      "elapsed_seconds": 140.42,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 1.19,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:39+08:00",
+      "elapsed_seconds": 145.43,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.96,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:44+08:00",
+      "elapsed_seconds": 150.43,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.85,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:49+08:00",
+      "elapsed_seconds": 155.44,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.9,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:54+08:00",
+      "elapsed_seconds": 160.45,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 1,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:49:59+08:00",
+      "elapsed_seconds": 165.47,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.96,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:50:04+08:00",
+      "elapsed_seconds": 170.49,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.93,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:50:09+08:00",
+      "elapsed_seconds": 175.5,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.98,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:50:14+08:00",
+      "elapsed_seconds": 180.51,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.87,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:50:19+08:00",
+      "elapsed_seconds": 185.51,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.77,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:50:24+08:00",
+      "elapsed_seconds": 190.52,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.9,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:50:29+08:00",
+      "elapsed_seconds": 195.53,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "retry",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:30",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 0,
+        "transient_failures": 0,
+        "elapsed_ms": 0.85,
+        "pending": 1,
+        "manual_review": 3
+      }
+    },
+    {
+      "captured_at": "2026-12-01T20:50:34+08:00",
+      "elapsed_seconds": 200.56,
+      "events": [
+        {
+          "id": 1441,
+          "event_key": "reminder:12",
+          "kind": "consultation_reminder",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:18",
+          "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+          "failure_code": null
+        },
+        {
+          "id": 1442,
+          "event_key": "missed:13",
+          "kind": "missed_session",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+          "failure_code": null
+        },
+        {
+          "id": 1445,
+          "event_key": "deadline:7",
+          "kind": "action_deadline",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:13",
+          "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+          "failure_code": null
+        },
+        {
+          "id": 1446,
+          "event_key": "summary:1:2026-12-01",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+          "failure_code": null
+        },
+        {
+          "id": 1455,
+          "event_key": "w18:20261201124713:success",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:17",
+          "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+          "failure_code": null
+        },
+        {
+          "id": 1456,
+          "event_key": "w18:20261201124713:transient",
+          "kind": "progress_summary",
+          "status": "delivered",
+          "attempts": 2,
+          "available_at": "2026-12-01 12:50:23",
+          "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+          "failure_code": null
+        },
+        {
+          "id": 1457,
+          "event_key": "w18:20261201124713:permanent",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 1,
+          "available_at": "2026-12-01 12:48:19",
+          "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+          "failure_code": "recipient_invalid"
+        },
+        {
+          "id": 1458,
+          "event_key": "w18:20261201124713:timeout",
+          "kind": "progress_summary",
+          "status": "manual_review",
+          "attempts": 3,
+          "available_at": "2026-12-01 12:54:45",
+          "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+          "failure_code": "service_unavailable"
+        }
+      ],
+      "metrics": {
+        "processed": 1,
+        "transient_failures": 1,
+        "elapsed_ms": 16.26,
+        "pending": 0,
+        "manual_review": 4
+      }
+    }
+  ],
+  "fixture_ids": {
+    "future": 12,
+    "past": 13,
+    "action": 7
+  },
+  "final": [
+    {
+      "id": 1441,
+      "event_key": "reminder:12",
+      "kind": "consultation_reminder",
+      "status": "delivered",
+      "attempts": 1,
+      "available_at": "2026-12-01 12:48:18",
+      "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+      "failure_code": null
+    },
+    {
+      "id": 1442,
+      "event_key": "missed:13",
+      "kind": "missed_session",
+      "status": "delivered",
+      "attempts": 1,
+      "available_at": "2026-12-01 12:48:17",
+      "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+      "failure_code": null
+    },
+    {
+      "id": 1445,
+      "event_key": "deadline:7",
+      "kind": "action_deadline",
+      "status": "delivered",
+      "attempts": 1,
+      "available_at": "2026-12-01 12:48:13",
+      "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+      "failure_code": null
+    },
+    {
+      "id": 1446,
+      "event_key": "summary:1:2026-12-01",
+      "kind": "progress_summary",
+      "status": "delivered",
+      "attempts": 1,
+      "available_at": "2026-12-01 12:48:17",
+      "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+      "failure_code": null
+    },
+    {
+      "id": 1455,
+      "event_key": "w18:20261201124713:success",
+      "kind": "progress_summary",
+      "status": "delivered",
+      "attempts": 1,
+      "available_at": "2026-12-01 12:48:17",
+      "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+      "failure_code": null
+    },
+    {
+      "id": 1456,
+      "event_key": "w18:20261201124713:transient",
+      "kind": "progress_summary",
+      "status": "delivered",
+      "attempts": 2,
+      "available_at": "2026-12-01 12:50:23",
+      "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+      "failure_code": null
+    },
+    {
+      "id": 1457,
+      "event_key": "w18:20261201124713:permanent",
+      "kind": "progress_summary",
+      "status": "manual_review",
+      "attempts": 1,
+      "available_at": "2026-12-01 12:48:19",
+      "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+      "failure_code": "recipient_invalid"
+    },
+    {
+      "id": 1458,
+      "event_key": "w18:20261201124713:timeout",
+      "kind": "progress_summary",
+      "status": "manual_review",
+      "attempts": 3,
+      "available_at": "2026-12-01 12:54:45",
+      "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+      "failure_code": "service_unavailable"
+    }
+  ],
+  "receipts": [
+    {
+      "id": 15,
+      "outbox_id": 1441,
+      "kind": "consultation_reminder",
+      "delivered_at": "2026-12-01 12:47:13",
+      "recipient_id": 1,
+      "payload": "{\"kind\":\"consultation_reminder\",\"entity_id\":12,\"scheduled_at\":\"2026-12-01 14:47:13\"}"
+    },
+    {
+      "id": 16,
+      "outbox_id": 1442,
+      "kind": "missed_session",
+      "delivered_at": "2026-12-01 12:47:13",
+      "recipient_id": 1,
+      "payload": "{\"kind\":\"missed_session\",\"entity_id\":13,\"scheduled_at\":\"2026-12-01 10:47:13\"}"
+    },
+    {
+      "id": 17,
+      "outbox_id": 1445,
+      "kind": "action_deadline",
+      "delivered_at": "2026-12-01 12:47:13",
+      "recipient_id": 1,
+      "payload": "{\"kind\":\"action_deadline\",\"entity_id\":7,\"due_at\":\"2026-12-01 12:42:13\"}"
+    },
+    {
+      "id": 18,
+      "outbox_id": 1446,
+      "kind": "progress_summary",
+      "delivered_at": "2026-12-01 12:47:13",
+      "recipient_id": 1,
+      "payload": "{\"kind\":\"progress_summary\",\"entity_id\":1,\"meetings_completed\":3,\"meetings_missed\":4,\"open_actions\":4}"
+    },
+    {
+      "id": 20,
+      "outbox_id": 1455,
+      "kind": "progress_summary",
+      "delivered_at": "2026-12-01 12:47:13",
+      "recipient_id": 1,
+      "payload": "{\"kind\":\"progress_summary\",\"entity_id\":1,\"meetings_completed\":3,\"meetings_missed\":4,\"open_actions\":4}"
+    },
+    {
+      "id": 21,
+      "outbox_id": 1456,
+      "kind": "progress_summary",
+      "delivered_at": "2026-12-01 12:48:18",
+      "recipient_id": 1,
+      "payload": "{\"kind\":\"progress_summary\",\"entity_id\":1,\"meetings_completed\":3,\"meetings_missed\":4,\"open_actions\":4}"
+    }
+  ],
+  "audits": [
+    {
+      "id": 59,
+      "event": "outbox.delivered",
+      "entity_id": 1441,
+      "actor_id": null,
+      "correlation_id": "ffb92ea5-b5aa-4b82-a4c4-f667568f190b",
+      "metadata": "{\"attempt\":1,\"outcome\":\"success\",\"delay_seconds\":0}",
+      "created_at": "2026-12-01 12:47:13"
+    },
+    {
+      "id": 60,
+      "event": "outbox.delivered",
+      "entity_id": 1442,
+      "actor_id": null,
+      "correlation_id": "ae36e571-eff2-448e-b558-61eef5f64582",
+      "metadata": "{\"attempt\":1,\"outcome\":\"success\",\"delay_seconds\":0}",
+      "created_at": "2026-12-01 12:47:13"
+    },
+    {
+      "id": 61,
+      "event": "outbox.delivered",
+      "entity_id": 1445,
+      "actor_id": null,
+      "correlation_id": "d589d753-3f17-4996-b43a-a76f6b6c706d",
+      "metadata": "{\"attempt\":1,\"outcome\":\"success\",\"delay_seconds\":0}",
+      "created_at": "2026-12-01 12:47:13"
+    },
+    {
+      "id": 62,
+      "event": "outbox.delivered",
+      "entity_id": 1446,
+      "actor_id": null,
+      "correlation_id": "0d70fcac-88ea-406a-8dc1-5e04312f8697",
+      "metadata": "{\"attempt\":1,\"outcome\":\"success\",\"delay_seconds\":0}",
+      "created_at": "2026-12-01 12:47:13"
+    },
+    {
+      "id": 64,
+      "event": "outbox.delivered",
+      "entity_id": 1455,
+      "actor_id": null,
+      "correlation_id": "8b523bd7-247b-4b00-ab8e-ac527377a88d",
+      "metadata": "{\"attempt\":1,\"outcome\":\"success\",\"delay_seconds\":0}",
+      "created_at": "2026-12-01 12:47:13"
+    },
+    {
+      "id": 65,
+      "event": "outbox.retry",
+      "entity_id": 1456,
+      "actor_id": null,
+      "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+      "metadata": "{\"attempt\":1,\"outcome\":\"transient\",\"delay_seconds\":63}",
+      "created_at": "2026-12-01 12:47:13"
+    },
+    {
+      "id": 66,
+      "event": "outbox.manual_review",
+      "entity_id": 1457,
+      "actor_id": null,
+      "correlation_id": "7341c73a-18ca-4af2-adb6-6ca90374f89d",
+      "metadata": "{\"attempt\":1,\"outcome\":\"permanent\",\"delay_seconds\":0}",
+      "created_at": "2026-12-01 12:47:13"
+    },
+    {
+      "id": 67,
+      "event": "outbox.retry",
+      "entity_id": 1458,
+      "actor_id": null,
+      "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+      "metadata": "{\"attempt\":1,\"outcome\":\"transient\",\"delay_seconds\":71}",
+      "created_at": "2026-12-01 12:47:13"
+    },
+    {
+      "id": 68,
+      "event": "outbox.delivered",
+      "entity_id": 1456,
+      "actor_id": null,
+      "correlation_id": "898e3d2f-414e-4eb2-b713-b9747632d154",
+      "metadata": "{\"attempt\":2,\"outcome\":\"success\",\"delay_seconds\":0}",
+      "created_at": "2026-12-01 12:48:18"
+    },
+    {
+      "id": 69,
+      "event": "outbox.retry",
+      "entity_id": 1458,
+      "actor_id": null,
+      "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+      "metadata": "{\"attempt\":2,\"outcome\":\"transient\",\"delay_seconds\":121}",
+      "created_at": "2026-12-01 12:48:29"
+    },
+    {
+      "id": 70,
+      "event": "outbox.manual_review",
+      "entity_id": 1458,
+      "actor_id": null,
+      "correlation_id": "53f36cbc-37ad-4c42-af98-58484a483486",
+      "metadata": "{\"attempt\":3,\"outcome\":\"transient\",\"delay_seconds\":0}",
+      "created_at": "2026-12-01 12:50:34"
+    }
+  ],
+  "checks": {
+    "scan_idempotent": true,
+    "four_kinds": true,
+    "no_pending": true,
+    "success": true,
+    "transient": true,
+    "permanent": true,
+    "timeout": true
+  },
+  "passed": true,
+  "original_started_at_with_offset": "2026-12-01T12:47:13+00:00",
+  "timestamp_note": "Original instant preserved; started_at_manila normalized to +08:00 after review. No event, duration or outcome changed."
+}

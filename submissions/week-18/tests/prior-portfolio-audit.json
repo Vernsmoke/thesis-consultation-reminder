@@ -1,0 +1,2642 @@
+{
+  "audited_at": "2026-12-01T20:48:05.487699+08:00",
+  "scope": "tracked application/shared documentation and immutable Week13-17 artifacts; structural and text extraction audit does not replace prior visual QA or human acceptance",
+  "head": "a63da6e94bca217509f95c4c5f01a59f8c2be517",
+  "files": 428,
+  "text_files_read": 290,
+  "errors": [],
+  "records": [
+    {
+      "path": "backend/.editorconfig",
+      "bytes": 258,
+      "sha256": "d9a5756ca5adea55000be0ee4f5af68946e3554c986981b7f8e35e7acaad28fa"
+    },
+    {
+      "path": "backend/.env.example",
+      "bytes": 584,
+      "sha256": "ebc6e49682a3288549f2ea4203ad355b2053e8e4323b40cd78c4601e56c09ebc",
+      "lines": 25
+    },
+    {
+      "path": "backend/.gitattributes",
+      "bytes": 186,
+      "sha256": "a40eb27ee0b545ca5b5542daaf99fec51f84f23b3766a6353864ef2a115bc51c"
+    },
+    {
+      "path": "backend/.gitignore",
+      "bytes": 286,
+      "sha256": "2049db033d4f531564a125d6bb85fef678d924f998b75c895e9d3e5bb2e68cca"
+    },
+    {
+      "path": "backend/README.md",
+      "bytes": 280,
+      "sha256": "3715603494859793c0f347fb08a20067072aceeabe1d0a2b3cf5475ddce205de",
+      "lines": 3
+    },
+    {
+      "path": "backend/app/Console/Commands/ProvisionSecureExchangeKey.php",
+      "bytes": 2875,
+      "sha256": "636a6bbc1a89ea0d87ff7cd20d30d7b4d100293fceef93bbf411f7d8d01cd72b",
+      "lines": 77
+    },
+    {
+      "path": "backend/app/Console/Commands/Week13Evidence.php",
+      "bytes": 2783,
+      "sha256": "78213c3e0a1485b5e885f43879e9e34c9169f8a2901103f848511a185ee017b7",
+      "lines": 51
+    },
+    {
+      "path": "backend/app/Console/Commands/Week13Fixtures.php",
+      "bytes": 3104,
+      "sha256": "89e7d9471628e943a27bd284bd92128451918c4407605674a62f87d895294243",
+      "lines": 57
+    },
+    {
+      "path": "backend/app/Http/Controllers/ConsultationController.php",
+      "bytes": 14567,
+      "sha256": "e4a38abae85cdcc2e5032f5f85267386cef791385fc0d6dd77a0e2374daa8c78",
+      "lines": 285
+    },
+    {
+      "path": "backend/app/Http/Controllers/Controller.php",
+      "bytes": 77,
+      "sha256": "25d1c1ef8e6cc8a376553faacfba2b07d9dfaee9bdbb84f14f77517580e9deb1",
+      "lines": 8
+    },
+    {
+      "path": "backend/app/Http/Middleware/ApiContext.php",
+      "bytes": 1737,
+      "sha256": "aa486e07540147cc91c9569961c609abef1f0d13dc4faa0e2867c369c951e10d",
+      "lines": 43
+    },
+    {
+      "path": "backend/app/Models/User.php",
+      "bytes": 1025,
+      "sha256": "41d800ffd4887c75e66af8eaedc756edce052eb662baae357308c6e364a6c9d2",
+      "lines": 49
+    },
+    {
+      "path": "backend/app/Providers/AppServiceProvider.php",
+      "bytes": 361,
+      "sha256": "caf306ef6a25a547bbb7edd5508a39b51c365083eb6dd58378cf2242018e94c7",
+      "lines": 24
+    },
+    {
+      "path": "backend/app/Services/Audit.php",
+      "bytes": 713,
+      "sha256": "112fbeca74d9ee0dd47f2d3281991929372c204c47c3bbad18476ee933a94949",
+      "lines": 17
+    },
+    {
+      "path": "backend/app/Services/Automation.php",
+      "bytes": 4720,
+      "sha256": "ddf59707dd7cf44d499a0d9ca90dfa1604b147261c7c896fdcd18595a88a01ef",
+      "lines": 81
+    },
+    {
+      "path": "backend/app/Services/SecureExchange.php",
+      "bytes": 5617,
+      "sha256": "aeb5ea47a7b1e5399079b552c6c22f66cab434f842a7f244f7e2bea7eef47476",
+      "lines": 148
+    },
+    {
+      "path": "backend/app/Services/SimulatedTransport.php",
+      "bytes": 1914,
+      "sha256": "18de8863b767f555b3e8bd80e3773d0b36029063f78a6a23ef4c860072a41ced",
+      "lines": 38
+    },
+    {
+      "path": "backend/artisan",
+      "bytes": 425,
+      "sha256": "f91a517c0c5d3a904c3f390933964a5e08ec1fc68146882730daac4aca4ffcec"
+    },
+    {
+      "path": "backend/bootstrap/app.php",
+      "bytes": 1589,
+      "sha256": "ad6f453922fc9af723b403ea6e13fe4ca8d98033a5ea2d3d861f2aa087394729",
+      "lines": 34
+    },
+    {
+      "path": "backend/bootstrap/cache/.gitignore",
+      "bytes": 14,
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "backend/bootstrap/providers.php",
+      "bytes": 89,
+      "sha256": "f720e185207a343d4c19fc99dbb317a4187efbcd7d38a303a695bbdd77ffb943",
+      "lines": 7
+    },
+    {
+      "path": "backend/composer.json",
+      "bytes": 2381,
+      "sha256": "2c2ee477271a0dcdf9ae5830b75da13049f5236e556d9e086d8f0cbb5e645bf5",
+      "lines": 74
+    },
+    {
+      "path": "backend/composer.lock",
+      "bytes": 313637,
+      "sha256": "1bfc4f0cc7edf5f94433b06d021dc1b8a7cdc2507469559a6b95cef2a80aefa6",
+      "lines": 8489
+    },
+    {
+      "path": "backend/config/app.php",
+      "bytes": 4308,
+      "sha256": "e7e079e20a4e8d5b05f8e6d710bc0c8e8beda0d6c5b97da4632420fc1bbfbcfb",
+      "lines": 127
+    },
+    {
+      "path": "backend/config/auth.php",
+      "bytes": 4040,
+      "sha256": "09c46d5c0e950f0a35ae95c21ff998cc5e4157a78cb3d8ec7b9925322f00869f",
+      "lines": 117
+    },
+    {
+      "path": "backend/config/automation.php",
+      "bytes": 200,
+      "sha256": "dda1160de1cb049d1c1344a1023cbd82dcc46c1d9f22e1ea1e7a5631820b0051",
+      "lines": 4
+    },
+    {
+      "path": "backend/config/cache.php",
+      "bytes": 3476,
+      "sha256": "dc3a64749bc19946ba6a054be0b67ae8c450c9401799cb176ac0a0b8d4756664",
+      "lines": 108
+    },
+    {
+      "path": "backend/config/cors.php",
+      "bytes": 625,
+      "sha256": "56253daeb02feb43755b4c86e49479affaeb1695487a1a040e187c2862bb3e59",
+      "lines": 20
+    },
+    {
+      "path": "backend/config/database.php",
+      "bytes": 6404,
+      "sha256": "11522ae9bbe36462b7a72978035afec06d763a0a2e0405729b11cbe1c1e7d115",
+      "lines": 176
+    },
+    {
+      "path": "backend/config/filesystems.php",
+      "bytes": 2500,
+      "sha256": "46b977d9555ed617aa0d42055a0c76a34c9d16c63ee634ff6683bc95712c9317",
+      "lines": 80
+    },
+    {
+      "path": "backend/config/logging.php",
+      "bytes": 4310,
+      "sha256": "6e0885a09b96f9e3e9ccfae9e536da3c33dbd53a7710a518c05ac0f2b6808fb8",
+      "lines": 132
+    },
+    {
+      "path": "backend/config/mail.php",
+      "bytes": 3539,
+      "sha256": "433acc0d5342a074b32e44b3d7ffba153c3eaf292a5a2fc94d7cb6ee0addb147",
+      "lines": 116
+    },
+    {
+      "path": "backend/config/queue.php",
+      "bytes": 3824,
+      "sha256": "a185a3e86b65db26938204f4f50cf0c0ca99974e9926b9cdcef6b7743feea482",
+      "lines": 112
+    },
+    {
+      "path": "backend/config/secure_exchange.php",
+      "bytes": 483,
+      "sha256": "c02dd8696fcbdbd95a443043b5fa1c56711e19c4585aa600186cb45db263ca2f",
+      "lines": 13
+    },
+    {
+      "path": "backend/config/services.php",
+      "bytes": 1035,
+      "sha256": "2226be3fa0e560fc8cd628f3e8f50fcd78639a24375f5e931d0c656eaf1d4ce8",
+      "lines": 38
+    },
+    {
+      "path": "backend/config/session.php",
+      "bytes": 7858,
+      "sha256": "c7f637c49f3e61d5488a11653b06a6b5a8a73b335d1dadbd84666be5ec4f6de6",
+      "lines": 217
+    },
+    {
+      "path": "backend/database/.gitignore",
+      "bytes": 10,
+      "sha256": "e758642d95e83e907e010b6e46b07b3f953c7cef11fe5ebefc2a77b9d7b4d5f7"
+    },
+    {
+      "path": "backend/database/factories/UserFactory.php",
+      "bytes": 1044,
+      "sha256": "50bdc543f1b09d1a57260be55ad0e1a68aee4b34f63e1109dc94d9bcd3080526",
+      "lines": 45
+    },
+    {
+      "path": "backend/database/migrations/0001_01_01_000000_create_users_table.php",
+      "bytes": 1473,
+      "sha256": "10d79883bc08ce46510f9ad8b1830b4d06d586dc56ae2c8bac3b3e491f69a90f",
+      "lines": 49
+    },
+    {
+      "path": "backend/database/migrations/0001_01_01_000001_create_cache_table.php",
+      "bytes": 849,
+      "sha256": "20f769d3c11748c1cc42c41cd3789b0b9b2cd0db44ee22d378addac3ff8aed4f",
+      "lines": 35
+    },
+    {
+      "path": "backend/database/migrations/0001_01_01_000002_create_jobs_table.php",
+      "bytes": 1812,
+      "sha256": "7c9c712adf4091c87bf2612f4d0dccdfa1df4501553e4ac068b83d7bd5462fa5",
+      "lines": 57
+    },
+    {
+      "path": "backend/database/migrations/2026_11_08_000001_create_consultation_workflow.php",
+      "bytes": 3417,
+      "sha256": "28a262af21aabaa30259d2ec26267eeccd56554d3027e4e3a52b1b456d546e24",
+      "lines": 87
+    },
+    {
+      "path": "backend/database/migrations/2026_11_08_000002_add_receipt_payload_to_existing_installation.php",
+      "bytes": 599,
+      "sha256": "70e847547bd25d7dba07a0120ddb1a52d20309f4429336ab2a123e60a374ea5e",
+      "lines": 22
+    },
+    {
+      "path": "backend/database/migrations/2026_11_08_140001_create_secure_exchange_receipts.php",
+      "bytes": 781,
+      "sha256": "ad6540f42401a15c9d3cf96b7c167c23ccf6d01c7f1ccc082900fb231c20bcea",
+      "lines": 26
+    },
+    {
+      "path": "backend/database/seeders/DatabaseSeeder.php",
+      "bytes": 1063,
+      "sha256": "15cb5c361e328d605fa89170f36d76bf9eb1526ef64b0b02ee8f4ba966aad976",
+      "lines": 28
+    },
+    {
+      "path": "backend/package.json",
+      "bytes": 355,
+      "sha256": "f468a85e1fc5e344ff9505f0aaa407b3307fdc2af2f4ad9891a31c6c5d0a2845",
+      "lines": 16
+    },
+    {
+      "path": "backend/phpunit.xml",
+      "bytes": 1218,
+      "sha256": "f867b79fc2e74d54c4da3267d3d49c9eed32d1dc980eca44eaf7d9c5cd192753",
+      "lines": 33
+    },
+    {
+      "path": "backend/public/.htaccess",
+      "bytes": 740,
+      "sha256": "b7e379c77639fd56144947dbae84c84eb466d9c686ea81f2f013ae85421da923"
+    },
+    {
+      "path": "backend/public/favicon.ico",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/public/index.php",
+      "bytes": 543,
+      "sha256": "eba77cba39695b6bd091fe5211d481f7ebb2ce2d8d26230b5a609465d0a4aff9",
+      "lines": 20
+    },
+    {
+      "path": "backend/public/robots.txt",
+      "bytes": 24,
+      "sha256": "e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f",
+      "lines": 2
+    },
+    {
+      "path": "backend/resources/css/app.css",
+      "bytes": 413,
+      "sha256": "370514b05335f69079d62747e4a119469213de68dc760ed0566ce0f9e22a56fd"
+    },
+    {
+      "path": "backend/resources/js/app.js",
+      "bytes": 22,
+      "sha256": "cf6dab196c721f6911ff99cc4f910897f978599a2d289971a316a5fc33091f94"
+    },
+    {
+      "path": "backend/resources/js/bootstrap.js",
+      "bytes": 127,
+      "sha256": "6fd9fc82e68fa915a882f4e227b9faacbe7bfd66cb953c628840e83bda6b72f4"
+    },
+    {
+      "path": "backend/resources/views/welcome.blade.php",
+      "bytes": 82540,
+      "sha256": "2712f5909e694cf0676ace8a9b9da3e190293e7a6cb5995fde756491c8385521",
+      "lines": 277
+    },
+    {
+      "path": "backend/routes/api.php",
+      "bytes": 1062,
+      "sha256": "c1b466c77e66bcce52564106c5787c66e40ea43c42d5398adfb19b285bf02199",
+      "lines": 19
+    },
+    {
+      "path": "backend/routes/console.php",
+      "bytes": 601,
+      "sha256": "f8c803d27418589bc9d18b196bbc065520ec6a8fe68a1efe53aec3c493fcf497",
+      "lines": 16
+    },
+    {
+      "path": "backend/routes/web.php",
+      "bytes": 1379,
+      "sha256": "1a8cdf37ec1a59cc38ebd13dec60964cffcda6438217f01615c294562aa8334d",
+      "lines": 44
+    },
+    {
+      "path": "backend/storage/app/.gitignore",
+      "bytes": 33,
+      "sha256": "993b9e3709d7b5189da331725d1169d79e561a509db2490b722b525073d2d976"
+    },
+    {
+      "path": "backend/storage/app/private/.gitignore",
+      "bytes": 14,
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "backend/storage/app/public/.gitignore",
+      "bytes": 14,
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "backend/storage/framework/.gitignore",
+      "bytes": 119,
+      "sha256": "2d452d65596636197757afa17df52331c84da7bb74ee0f3462fd5be4eb6afdc6"
+    },
+    {
+      "path": "backend/storage/framework/cache/.gitignore",
+      "bytes": 21,
+      "sha256": "32f79194633ddb34f013c6ee8819d112104ff822357adf308ec385b46a7f42f6"
+    },
+    {
+      "path": "backend/storage/framework/cache/data/.gitignore",
+      "bytes": 14,
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "backend/storage/framework/sessions/.gitignore",
+      "bytes": 14,
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "backend/storage/framework/testing/.gitignore",
+      "bytes": 14,
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "backend/storage/framework/views/.gitignore",
+      "bytes": 14,
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "backend/storage/logs/.gitignore",
+      "bytes": 14,
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "backend/tests/Feature/ExampleTest.php",
+      "bytes": 1303,
+      "sha256": "c2e2fae5ae69bde5862830f4e118eedb6688258043a43d652d90fd42710a5396",
+      "lines": 46
+    },
+    {
+      "path": "backend/tests/Feature/SecureExchangeTest.php",
+      "bytes": 6835,
+      "sha256": "42996c81eb3edf7f0d419d93a61f272859553646d4520af6022ee425c7eb2e69",
+      "lines": 152
+    },
+    {
+      "path": "backend/tests/Feature/Week15HardeningTest.php",
+      "bytes": 3629,
+      "sha256": "65d4900a0c655eba921b11b682f9b6050dc2fa3d4bac406556b3c2566f82ff0d",
+      "lines": 99
+    },
+    {
+      "path": "backend/tests/Feature/WorkflowTest.php",
+      "bytes": 11328,
+      "sha256": "9a574c7e6cb0c591c73006987b6234dfcd15b37224a7a40a82ab8cbaf3ff7a6c",
+      "lines": 206
+    },
+    {
+      "path": "backend/tests/TestCase.php",
+      "bytes": 142,
+      "sha256": "c7c209f5579c42647c1f7b2a79ac828e8b54ac62a98442045a6e94fa2c0d0ebc",
+      "lines": 10
+    },
+    {
+      "path": "backend/tests/Unit/ExampleTest.php",
+      "bytes": 243,
+      "sha256": "ffacae5c1a2a44c809420af5b3b404910da1b12167d58764dac6d10b8ba8cfaf",
+      "lines": 16
+    },
+    {
+      "path": "backend/vite.config.js",
+      "bytes": 331,
+      "sha256": "1bd7f75ae1df969c819e63114e9be5f0e2a69e399d4dcab4373aa680314a93d9"
+    },
+    {
+      "path": "docs/api.md",
+      "bytes": 3511,
+      "sha256": "8cc67af4d9893a41a0c08c9922d3e527e2426619d9ac5be7da95c7f650ab1f64",
+      "lines": 23
+    },
+    {
+      "path": "docs/architecture.md",
+      "bytes": 2393,
+      "sha256": "00ef832d541340f4253284fa5cbeb85bee07f69141afbdb85c5545be61b36814",
+      "lines": 15
+    },
+    {
+      "path": "docs/automation.md",
+      "bytes": 4695,
+      "sha256": "cf64cb491e465b35e1396b048c36068d43ad50393b4c552e5d7e48e46ab42c5d",
+      "lines": 34
+    },
+    {
+      "path": "docs/control-rationale.md",
+      "bytes": 2796,
+      "sha256": "a8f7b0b10324233633d42580d81ff947440c5973834e83484fff11be4071196f",
+      "lines": 23
+    },
+    {
+      "path": "docs/cryptographic-decision.md",
+      "bytes": 3106,
+      "sha256": "a18631c730048bc26eb73844b4bfb03adc7c632be3a0133af6b7b09022e8ff07",
+      "lines": 26
+    },
+    {
+      "path": "docs/decisions.md",
+      "bytes": 6143,
+      "sha256": "52cbfcb119bce0014711eebfd7168f601caf1d727d3ab7d570199adf0fba4dc7",
+      "lines": 48
+    },
+    {
+      "path": "docs/key-lifecycle.md",
+      "bytes": 2721,
+      "sha256": "9e44eddb6ee047a863d72aea2c8ae736058c806f6e0d876fd366093130dd34f2",
+      "lines": 29
+    },
+    {
+      "path": "docs/openapi.yaml",
+      "bytes": 8982,
+      "sha256": "ee75f5e2cb633401032787821329b9215c77da505cf0e6dde92de697a453bb69",
+      "lines": 226
+    },
+    {
+      "path": "docs/protection-requirements.md",
+      "bytes": 3251,
+      "sha256": "f85775a3fdc7a0350c768dbcaabb784bc2f04fe9ff6710832581ddaf0124bf5f",
+      "lines": 13
+    },
+    {
+      "path": "docs/residual-risk-register.md",
+      "bytes": 2845,
+      "sha256": "1227a11cc70ba5bbfc1c8a425187ef03e9a38e9c52b7341ef2af0640d2e5512c",
+      "lines": 14
+    },
+    {
+      "path": "docs/security-architecture.md",
+      "bytes": 4960,
+      "sha256": "5729b452730bcee49fe515756486c5c48d0ac02a927f20cba6588909f96b99e1",
+      "lines": 44
+    },
+    {
+      "path": "docs/security.md",
+      "bytes": 2071,
+      "sha256": "393ffa813530e668b1547ef45654bd393ebf6974f6e5bd31db4b1eb3f46cbda2",
+      "lines": 12
+    },
+    {
+      "path": "docs/week-13-git-commands.ps1",
+      "bytes": 11634,
+      "sha256": "3db15157d631870ca38bb62f081d9273a5021a6d2b23a833b893f21edde5d6d7",
+      "lines": 96
+    },
+    {
+      "path": "docs/week-14-git-commands.ps1",
+      "bytes": 6263,
+      "sha256": "da5bc2e45ccd65dcc0b5f0383903924acfc149c797c88efd780f5b6b9213a577",
+      "lines": 43
+    },
+    {
+      "path": "docs/week-15-git-commands.ps1",
+      "bytes": 7225,
+      "sha256": "94b7a84bdfcb1e65aa9c4cff641f0a00aaffafa118ac8a8f2d2355c9769c9977",
+      "lines": 151
+    },
+    {
+      "path": "docs/week-15-test-strategy.md",
+      "bytes": 4107,
+      "sha256": "277d06f34291d9231192814049281863288301071be85d620dd3b41c4607c1b7",
+      "lines": 36
+    },
+    {
+      "path": "docs/week-16-git-commands.ps1",
+      "bytes": 4385,
+      "sha256": "d0b7a076ef8a89945b3044255a0b8b0b7e98537d54fae86d3e6007cab5681c9f",
+      "lines": 37
+    },
+    {
+      "path": "docs/week-17-git-commands.ps1",
+      "bytes": 664,
+      "sha256": "0be127b3f25e1dff2399e09b3309874e1aded987be72eaf9e97f71ee21c5fbec",
+      "lines": 13
+    },
+    {
+      "path": "docs/week-17-handover.md",
+      "bytes": 3756,
+      "sha256": "098b0cc879236d43a88eed83d5aea08a0dd71aab3c49aa386a3fd8b977b0205e",
+      "lines": 38
+    },
+    {
+      "path": "frontend/.gitignore",
+      "bytes": 794,
+      "sha256": "0581d23086f7283dc97d2d5bde4f60724f8115f67baa76949596790ab9800dd7"
+    },
+    {
+      "path": "frontend/.metadata",
+      "bytes": 964,
+      "sha256": "fd14eff939dad5d54ad3a8e3132697bb04dfbc8864d7fe681d397cef581fb4f9"
+    },
+    {
+      "path": "frontend/README.md",
+      "bytes": 451,
+      "sha256": "44abeb5615e7a643048364daa29e52225a776e412ecb757d46d0beb8110e1057",
+      "lines": 3
+    },
+    {
+      "path": "frontend/analysis_options.yaml",
+      "bytes": 1503,
+      "sha256": "5ed95b15f3691d1363eb38408668a5126690898da0fe5afd00c9d1e8dbb50d2e",
+      "lines": 33
+    },
+    {
+      "path": "frontend/lib/api.dart",
+      "bytes": 2697,
+      "sha256": "9982fafe15d2186798af0c19ee6b97fff374b4a5b887500295e53c0cc5a047b8",
+      "lines": 85
+    },
+    {
+      "path": "frontend/lib/main.dart",
+      "bytes": 29564,
+      "sha256": "af141da33ba3670274edd9866dfe00d94c116b15a8371d03e281271325b8356d",
+      "lines": 873
+    },
+    {
+      "path": "frontend/pubspec.lock",
+      "bytes": 6985,
+      "sha256": "f30f38cc1ca7942743eecda2c725dec53d9cd1c2be1be4ae22f497d6bdf0b21a",
+      "lines": 245
+    },
+    {
+      "path": "frontend/pubspec.yaml",
+      "bytes": 3995,
+      "sha256": "d784354f196d5c4e8b0ae870aa88dfe8508c746df96bf718ee035b97c97e9ac3",
+      "lines": 90
+    },
+    {
+      "path": "frontend/test/api_test.dart",
+      "bytes": 1643,
+      "sha256": "7ae7a148f367c4be9b0debdcb33791bc583b638575787b8d8511cb459c9176a5",
+      "lines": 60
+    },
+    {
+      "path": "frontend/test/connected_states_test.dart",
+      "bytes": 6416,
+      "sha256": "c23b7c158826ce3d49c4596ff13e78241558e9eccb5c37beeb8ae14f05076517",
+      "lines": 187
+    },
+    {
+      "path": "frontend/test/secure_exchange_test.dart",
+      "bytes": 6280,
+      "sha256": "3813f307786473153d2a5716e533f7aac29f7e8a8c5e7962eeb7ee7bfd291539",
+      "lines": 197
+    },
+    {
+      "path": "frontend/test/week15_hardening_test.dart",
+      "bytes": 2960,
+      "sha256": "709ba0f57ebe0ba5fa1c2012c50d1719f416dcb2fbbcdc9703f9a04dc109151c",
+      "lines": 101
+    },
+    {
+      "path": "frontend/test/workflow_test.dart",
+      "bytes": 1142,
+      "sha256": "754679fb4d4c91650f9d5a5725f4f0389a32feb75dca30e13389a7f16242694f",
+      "lines": 29
+    },
+    {
+      "path": "frontend/web/favicon.png",
+      "bytes": 917,
+      "sha256": "7ab2525f4b86b65d3e4c70358a17e5a1aaf6f437f99cbcc046dad73d59bb9015",
+      "image_verified": true
+    },
+    {
+      "path": "frontend/web/icons/Icon-192.png",
+      "bytes": 5292,
+      "sha256": "3dce99077602f70421c1c6b2a240bc9b83d64d86681d45f2154143310c980be3",
+      "image_verified": true
+    },
+    {
+      "path": "frontend/web/icons/Icon-512.png",
+      "bytes": 8252,
+      "sha256": "baccb205ae45f0b421be1657259b4943ac40c95094ab877f3bcbe12cd544dcbe",
+      "image_verified": true
+    },
+    {
+      "path": "frontend/web/icons/Icon-maskable-192.png",
+      "bytes": 5594,
+      "sha256": "d2c842e22a9f4ec9d996b23373a905c88d9a203b220c5c151885ad621f974b5c",
+      "image_verified": true
+    },
+    {
+      "path": "frontend/web/icons/Icon-maskable-512.png",
+      "bytes": 20998,
+      "sha256": "6aee06cdcab6b2aef74b1734c4778f4421d2da100b0ff9e52b21b55240202929",
+      "image_verified": true
+    },
+    {
+      "path": "frontend/web/index.html",
+      "bytes": 1632,
+      "sha256": "a0b86c232c2f0c749c741b1b71933bd99364e6a3cea7f5c928356c1fc7ce5973"
+    },
+    {
+      "path": "frontend/web/manifest.json",
+      "bytes": 992,
+      "sha256": "6bbf95c7bb14617d540da7adb3902e052125d1825ad29200256e6476833744a8",
+      "lines": 35
+    },
+    {
+      "path": "submissions/week-13/EVIDENCE_INDEX.md",
+      "bytes": 7824,
+      "sha256": "f3525862c190ea58a6d7f79cd877e784d28db2ed41de6974cfcef06bdf3685b5",
+      "lines": 42
+    },
+    {
+      "path": "submissions/week-13/SUBMISSION_CHECKLIST.md",
+      "bytes": 11231,
+      "sha256": "49226c74770858457325c8609914db6df0ef734919eec7729f9ad17fa6e1deaa",
+      "lines": 85
+    },
+    {
+      "path": "submissions/week-13/SUBMISSION_CONTENTS.md",
+      "bytes": 1598,
+      "sha256": "034dad139e78fe1031936e4e615e53af39bbb22f1b68cd97e5afcde3ffe8f30f",
+      "lines": 24
+    },
+    {
+      "path": "submissions/week-13/diagrams/dataflow.json",
+      "bytes": 2022,
+      "sha256": "40e300697f00a99b1d625519384bc75ace084dc7d747160fdac60538133d8e09",
+      "lines": 76
+    },
+    {
+      "path": "submissions/week-13/diagrams/dataflow.mmd",
+      "bytes": 2232,
+      "sha256": "3f2e8fcd1820d4cad496da7324a01af708c82c4871b6d0391b42429aeff377d4",
+      "lines": 15
+    },
+    {
+      "path": "submissions/week-13/diagrams/dataflow.structural.svg",
+      "bytes": 2727,
+      "sha256": "fcc4e73dd9a2e096aca531d4bd8c5bd5da84ac145f09114c2c0354368a46ca42"
+    },
+    {
+      "path": "submissions/week-13/diagrams/dataflow.svg",
+      "bytes": 3398,
+      "sha256": "9054ebf25d0e582e42c9da52d5313c80b9c2b948292f923ed9a28baa4986de55"
+    },
+    {
+      "path": "submissions/week-13/diagrams/delivery-sequence.json",
+      "bytes": 2095,
+      "sha256": "8e82c1227f4e6797f273e195daff2dda003f6ca557c852edb07ec71d00e2b374",
+      "lines": 81
+    },
+    {
+      "path": "submissions/week-13/diagrams/delivery-sequence.mmd",
+      "bytes": 2166,
+      "sha256": "7ad8d318f64ee5ac5c20930255d6243ca5031775c56a7c1ccdcd953931a29275",
+      "lines": 14
+    },
+    {
+      "path": "submissions/week-13/diagrams/delivery-sequence.structural.svg",
+      "bytes": 2483,
+      "sha256": "1b736a52278ce26cb927a4decbedc7ecb01aaacbfdb4f3a7814232392c697355"
+    },
+    {
+      "path": "submissions/week-13/diagrams/delivery-sequence.svg",
+      "bytes": 3012,
+      "sha256": "5ec308c968ee5bf7edeafd238ec157e74ffc807275800adfba404db1dea91ce1"
+    },
+    {
+      "path": "submissions/week-13/diagrams/screenflow.json",
+      "bytes": 1750,
+      "sha256": "f422e5960a6e86f31435222bebf71385472b266db83f5cafb133c0a76eca7bd7",
+      "lines": 68
+    },
+    {
+      "path": "submissions/week-13/diagrams/screenflow.mmd",
+      "bytes": 1912,
+      "sha256": "32df5a6a5962f04730b56246e0389f0049e4cdd7b5e82ac16d41a723cbb0cc9f",
+      "lines": 13
+    },
+    {
+      "path": "submissions/week-13/diagrams/screenflow.structural.svg",
+      "bytes": 2386,
+      "sha256": "c271e6f370eab4c0430d685ee2068a42a9c05ff8ec6eba5d790fc3e38e50f857"
+    },
+    {
+      "path": "submissions/week-13/diagrams/screenflow.svg",
+      "bytes": 3019,
+      "sha256": "d5c1ab4a186cdec85b9d10a933e70870487b214b37164ed07e002532b22652b3"
+    },
+    {
+      "path": "submissions/week-13/diagrams/workflow.json",
+      "bytes": 1932,
+      "sha256": "f5aac87c18b6e5c5c3736667e392f67fc81f7885d19f5b39cfdc1bb0d8608d2a",
+      "lines": 76
+    },
+    {
+      "path": "submissions/week-13/diagrams/workflow.mmd",
+      "bytes": 2048,
+      "sha256": "a7a4f861a474b3ac4532a5981a09dc6e48032a966716f1a9eefdd04378cdb37e",
+      "lines": 15
+    },
+    {
+      "path": "submissions/week-13/diagrams/workflow.structural.svg",
+      "bytes": 2620,
+      "sha256": "d043ecc986f63068524768f10b9b5a7c6b1ae88535f5f21f576908b286c2d4c2"
+    },
+    {
+      "path": "submissions/week-13/diagrams/workflow.svg",
+      "bytes": 3281,
+      "sha256": "b81c815796447f47d50c117991d539264ffc3ecd40ac93fe720ac28efe65cfc1"
+    },
+    {
+      "path": "submissions/week-13/logs/backend-tests.txt",
+      "bytes": 2035,
+      "sha256": "539a91748340e48f09e0e0cab1f436f902a3273c1d149794b00a209276aeabb1",
+      "lines": 25
+    },
+    {
+      "path": "submissions/week-13/logs/composer-audit.json",
+      "bytes": 69,
+      "sha256": "f3a5b39ed8f5d2954bbe9ef6f2030d4f3b9594dcca825e58c80a90f8dca15b55",
+      "lines": 5
+    },
+    {
+      "path": "submissions/week-13/logs/controlled-delivery.json",
+      "bytes": 80325,
+      "sha256": "fda955988279c15d68db10d6489d2d097377832eee2707aa61c7da685af61839",
+      "lines": 2008
+    },
+    {
+      "path": "submissions/week-13/logs/diagram-validation.txt",
+      "bytes": 3137,
+      "sha256": "6f275a8db5656bb445b0c9c1614967581258368fe97cbaf7cfde50357b263ca6",
+      "lines": 8
+    },
+    {
+      "path": "submissions/week-13/logs/docx-render-attempt.txt",
+      "bytes": 1189,
+      "sha256": "87ad79d516a63bde2e27316997e69e6fa36f94eef3503cfdc7cc49e5279ace6a",
+      "lines": 14
+    },
+    {
+      "path": "submissions/week-13/logs/docx-render-final.txt",
+      "bytes": 1402,
+      "sha256": "064a4c4cfcf1da5c5a2cfdf6c1b4a7bcf288a8860b8709daee4fbe80fe1e95a2",
+      "lines": 21
+    },
+    {
+      "path": "submissions/week-13/logs/environment.txt",
+      "bytes": 592,
+      "sha256": "8defcb1272cde55a074e2728d25b0b7147faa4d8c2f48001fa1cc4342a5cd884",
+      "lines": 8
+    },
+    {
+      "path": "submissions/week-13/logs/flutter-analysis.txt",
+      "bytes": 501,
+      "sha256": "8efb6fd52d9a108b6a9cfc936730e15f8da204b6c17030eef8eda794b422d112",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-13/logs/flutter-build.txt",
+      "bytes": 980,
+      "sha256": "67f82018312e4f4cfdedeec7050a0d6525fbaad62ff21af7628cc6e327952f4f",
+      "lines": 15
+    },
+    {
+      "path": "submissions/week-13/logs/flutter-expanded-initial-failure.txt",
+      "bytes": 3501,
+      "sha256": "0bac897c5d09f47259173c68c9c75afdab235c4232c5f0185437a312f853ab35",
+      "lines": 39
+    },
+    {
+      "path": "submissions/week-13/logs/flutter-tests.txt",
+      "bytes": 2512,
+      "sha256": "2167046cde6c8f69154badc17d8b01f9637f01bac1dfa13622ec8eb305f2ccb2",
+      "lines": 27
+    },
+    {
+      "path": "submissions/week-13/logs/four-automation-command.txt",
+      "bytes": 263,
+      "sha256": "8755c4b0616bba2e389f4bd6aac841232a01c3e067f148a09f1f49f2ab043a44",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-13/logs/four-automation-triggers.json",
+      "bytes": 4866,
+      "sha256": "69bf9cbd72058ec28f749cbac78b41e826fa9b4525871ff4e4d3a71b602fe3df",
+      "lines": 139
+    },
+    {
+      "path": "submissions/week-13/logs/initial-verification.txt",
+      "bytes": 693,
+      "sha256": "f801acb5af4c8dc8048b484057692cc5d98e53bdbffb84382c17bf9899c79db8",
+      "lines": 6
+    },
+    {
+      "path": "submissions/week-13/logs/schedule-list.txt",
+      "bytes": 124,
+      "sha256": "af826f2669eedf8f42209a84cb29947cb48aadb5b1a5a1d43bf272218f5d86d4",
+      "lines": 3
+    },
+    {
+      "path": "submissions/week-13/logs/schedule-run.txt",
+      "bytes": 198,
+      "sha256": "7a0f3bf588a524599f94a956fcfd57f625c0e1bdf1117b6f7c2dca9b43af9f4f",
+      "lines": 4
+    },
+    {
+      "path": "submissions/week-13/reports/SA7-automation-report.docx",
+      "bytes": 40050,
+      "sha256": "3d868e9a6fc3c60f826121fad7b09c6458a2097a9ec54dfe521887cc02812382",
+      "archive_error": null,
+      "text_characters": 7410
+    },
+    {
+      "path": "submissions/week-13/reports/SA7-automation-report.md",
+      "bytes": 7559,
+      "sha256": "c3649f4ddb609e213b7d4c7beb2e9ee53f1c9d53a9d287434464025fdb83fc9f",
+      "lines": 69
+    },
+    {
+      "path": "submissions/week-13/reports/SA7-automation-report.pdf",
+      "bytes": 85788,
+      "sha256": "237e312c32a3f4cd1cef506e492a8f73bb610755211d0bd38112a523b5178cdb",
+      "pages": 3,
+      "text_characters": 7462
+    },
+    {
+      "path": "submissions/week-13/reports/activity-1-pattern-selection.docx",
+      "bytes": 39103,
+      "sha256": "9d1651f313ba3b6e085336dc2892e8f304bbc2014036c116bd8312074c4ac748",
+      "archive_error": null,
+      "text_characters": 5084
+    },
+    {
+      "path": "submissions/week-13/reports/activity-1-pattern-selection.md",
+      "bytes": 5186,
+      "sha256": "321039e0b677fb04ef2b3fce4861f1b5eaa2be6f564702c97211512c813ae955",
+      "lines": 47
+    },
+    {
+      "path": "submissions/week-13/reports/activity-1-pattern-selection.pdf",
+      "bytes": 76888,
+      "sha256": "ed725be371de4c64d93119e830db03e327a52e77740cc1c3ede9571e991bc71a",
+      "pages": 2,
+      "text_characters": 5121
+    },
+    {
+      "path": "submissions/week-13/reports/activity-2-failure-injection.docx",
+      "bytes": 39107,
+      "sha256": "8ababe20b50cfb3ff33ba67e72058a7bdee1cd7cf4fd11c627a68236296af204",
+      "archive_error": null,
+      "text_characters": 5103
+    },
+    {
+      "path": "submissions/week-13/reports/activity-2-failure-injection.md",
+      "bytes": 5205,
+      "sha256": "ac19a19d55aedc69c6a35e90d2f2ed64ad215964873534f1d990beeb685d035e",
+      "lines": 47
+    },
+    {
+      "path": "submissions/week-13/reports/activity-2-failure-injection.pdf",
+      "bytes": 76438,
+      "sha256": "67ac55b07f2769f13475e01fa80d4ff9cc44dd6ee28cc84785e8226cafe4d25d",
+      "pages": 2,
+      "text_characters": 5137
+    },
+    {
+      "path": "submissions/week-13/reports/demo-and-reflection-preparation.md",
+      "bytes": 2415,
+      "sha256": "dbfa291951cdf82e09f7bc799dadbb81fdfd1e23a8bc721e000376ee69d2f4ae",
+      "lines": 20
+    },
+    {
+      "path": "submissions/week-13/reports/reflection-preparation.docx",
+      "bytes": 38458,
+      "sha256": "60e652ca2370d6719da90c55b73afc3d0b9b9cd063bcb796945dc2c7f6eb6aa3",
+      "archive_error": null,
+      "text_characters": 3694
+    },
+    {
+      "path": "submissions/week-13/reports/reflection-preparation.md",
+      "bytes": 3769,
+      "sha256": "dcbc5f135a9175ff0f8d9db5e03610f5144b8e42b2f8c6329c23ac835215a369",
+      "lines": 35
+    },
+    {
+      "path": "submissions/week-13/reports/reflection-preparation.pdf",
+      "bytes": 72714,
+      "sha256": "070dd364d115adfb3d2ba3f15c47e7c4d5bcca3dfa2123583201c9484dce6569",
+      "pages": 2,
+      "text_characters": 3720
+    },
+    {
+      "path": "submissions/week-13/screenshots/PENDING_CAPTURES.md",
+      "bytes": 2852,
+      "sha256": "77b0bedd963c7f411dfbd60d1f5ebae99e2bd0041e649644bd0020313f35260f",
+      "lines": 21
+    },
+    {
+      "path": "submissions/week-13/screenshots/app/APP-00-running-login-desktop.png",
+      "bytes": 39873,
+      "sha256": "f866db3ee675d5aa476e52c08f46cc64a5986e87a407b53811a9cd2f1711d46d",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-13/screenshots/app/APP-01-student-request-success-desktop.png",
+      "bytes": 121615,
+      "sha256": "745fbeeae5cd480411ff7c935660a4e09da45043535e8eb3fab6e9a86cfcd440",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-13/screenshots/app/APP-02-adviser-confirmation.png",
+      "bytes": 120399,
+      "sha256": "8426da958818ee03b039e607c5fe43bbee72145c2e7c92fcb18c601878b28b04",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-13/screenshots/app/APP-03-adviser-action-item.png",
+      "bytes": 119601,
+      "sha256": "7077355b720b59366216145e4a3c99c833f493fc1f54535c2a47b2dde6b17a40",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-13/screenshots/app/APP-04-validation-error.png",
+      "bytes": 152219,
+      "sha256": "6540d0a9198f4f90feb19ccd2f2cf76725182bc8cc3cceed7ebb0c199fad6eaa",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-13/screenshots/app/APP-05-coordinator-manual-review.png",
+      "bytes": 126086,
+      "sha256": "7214c2dafe9c27b4573eee07f115e143c7476c90be5c9f452cdd307ab1ac10a0",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-13/screenshots/app/APP-06-coordinator-metrics.png",
+      "bytes": 129796,
+      "sha256": "ee57cd484e25eabdfd93e2519bec0c1405eed06f0676fc5e98491af493af401b",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-13/screenshots/app/APP-07-narrow-layout.png",
+      "bytes": 83468,
+      "sha256": "c28b59764dd3bdef9a6071d7b3dbfd7e15abfc7a90894d3785818e04f6dc1e73",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-13/screenshots/app/APP-08-tablet-layout.png",
+      "bytes": 115231,
+      "sha256": "ca88f55425e29e97f2c0ddc2ba7b5ddfbb53b11020089112c5b776e6017d6bd0",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-13/screenshots/source/SRC-01-laravel-automation.png",
+      "bytes": 138982,
+      "sha256": "92eb4dc79a5e4607ac2161ad402fa835d0634b9b042e7bfccc083ed3f383d8ad",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-13/screenshots/source/SRC-02-flutter-follow-up.png",
+      "bytes": 132286,
+      "sha256": "463d3f43441bc114c553112aca6678c2de915da755edf903bf1fd5e6f814eec4",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-13/source/preparation.md",
+      "bytes": 1543,
+      "sha256": "24d64f4626b13fc98363bb66d0f87be7e3dc62b036099cb639ada24cf705e926",
+      "lines": 7
+    },
+    {
+      "path": "submissions/week-13/tests/Invoke-Week13Api.ps1",
+      "bytes": 5260,
+      "sha256": "4593d2564800a57ec5dbfa3a4b0cd7c8bcc33d1fc50c7c31fdd3dd51ec1e872a",
+      "lines": 58
+    },
+    {
+      "path": "submissions/week-13/tests/artifact-checks.json",
+      "bytes": 13131,
+      "sha256": "7e044388ee69f0688c43ca8cf3853281ca666399d1331c017f0de5bca434f862",
+      "lines": 257
+    },
+    {
+      "path": "submissions/week-13/tests/build-diagrams.py",
+      "bytes": 7232,
+      "sha256": "3218f4bad2da82b728e83b3623c13435891fc3394cec02928f4a845f7da20213",
+      "lines": 83
+    },
+    {
+      "path": "submissions/week-13/tests/build-reports.py",
+      "bytes": 24397,
+      "sha256": "4ee5d532291c77249b9da9f3059a010fbe826a85ebeeed575a8cb27821d43227",
+      "lines": 130
+    },
+    {
+      "path": "submissions/week-13/tests/http-results.json",
+      "bytes": 17183,
+      "sha256": "e8e0e5e45adbb9bb71c778d95e44f632767e0150de357de3786cd0628e74fbf0",
+      "lines": 562
+    },
+    {
+      "path": "submissions/week-13/tests/phpunit-results.xml",
+      "bytes": 5242,
+      "sha256": "97cf0e73d2e0e189d3c5d95a59e4c28d0e1297bbfa6efe8e8b3f5ab7b0fe7c77",
+      "lines": 30
+    },
+    {
+      "path": "submissions/week-13/tests/review-package.py",
+      "bytes": 7441,
+      "sha256": "83b92adb059371f65ae1641e7f0d94f2e2ebcc41512c111b2e7068dfb4d8a729",
+      "lines": 81
+    },
+    {
+      "path": "submissions/week-13/tests/scenarios.md",
+      "bytes": 2275,
+      "sha256": "a87896092f2ea1471311e2f849dddb89af1ec4585d8c111b2285baa6666ed5bf",
+      "lines": 24
+    },
+    {
+      "path": "submissions/week-13/tests/source-manifest.json",
+      "bytes": 15176,
+      "sha256": "2724ccec54f65572c28879be81918deadba705d8b2ede164e8f84ebdc7d33dfa",
+      "lines": 443
+    },
+    {
+      "path": "submissions/week-14/EVIDENCE_INDEX.md",
+      "bytes": 4803,
+      "sha256": "85a4d9bb541b5d33cdaef2762e9c70c57cad198e70d8990070d0d875ab14ef4a",
+      "lines": 51
+    },
+    {
+      "path": "submissions/week-14/SUBMISSION_CHECKLIST.md",
+      "bytes": 9341,
+      "sha256": "2a3f1ce997f5f00e45a52059b9f2a55b9bde195c5de1007f7991bed9376f31b1",
+      "lines": 120
+    },
+    {
+      "path": "submissions/week-14/SUBMISSION_CONTENTS.md",
+      "bytes": 1299,
+      "sha256": "1ebc3e0391b32f65f9e9725597b9c337edb2dd6517ba4d52ee79ef92f08efe29",
+      "lines": 27
+    },
+    {
+      "path": "submissions/week-14/diagrams/secure-data-flow.json",
+      "bytes": 3329,
+      "sha256": "c2688455c48712c475ac2c42a2325f3a076534570906e45e6f1ad9dfc792b852",
+      "lines": 47
+    },
+    {
+      "path": "submissions/week-14/diagrams/secure-data-flow.mmd",
+      "bytes": 5381,
+      "sha256": "fad8bc72fe4bcfa2fc716b2b4c65e0914a9b1566f0a6e036203849b64305400b",
+      "lines": 29
+    },
+    {
+      "path": "submissions/week-14/diagrams/secure-data-flow.svg",
+      "bytes": 4259,
+      "sha256": "e7b093fbb92bc329b99fe92a13ceb1a9519e9fa395ed72e99a4ca802eb7255ea"
+    },
+    {
+      "path": "submissions/week-14/diagrams/secure-exchange-sequence.json",
+      "bytes": 3361,
+      "sha256": "b4e2a9686e9de9a2a3f67c61950fdb5af06b052ee316661504b1dc2cb7fa4257",
+      "lines": 43
+    },
+    {
+      "path": "submissions/week-14/diagrams/secure-exchange-sequence.mmd",
+      "bytes": 5494,
+      "sha256": "2c18ee91ee3733973d1a113ff47270e577d9d18ebe035912184c23f2e800d0fc",
+      "lines": 28
+    },
+    {
+      "path": "submissions/week-14/diagrams/secure-exchange-sequence.svg",
+      "bytes": 4257,
+      "sha256": "beeae723e1a94e0a47e0702785d0c58cf4c6ddfc6502063ab2768768f5f648d1"
+    },
+    {
+      "path": "submissions/week-14/logs/backend-tests-final.txt",
+      "bytes": 2780,
+      "sha256": "7827c80bbc6e0d519f00bc0775d2a4775076bf2bdce84023b4757da82d33eea8",
+      "lines": 32
+    },
+    {
+      "path": "submissions/week-14/logs/backend-tests.txt",
+      "bytes": 2780,
+      "sha256": "e5b36c083817debff56cb408a9882a6830e26c5357c821a05f893702e53f11f9",
+      "lines": 32
+    },
+    {
+      "path": "submissions/week-14/logs/composer-audit.json",
+      "bytes": 69,
+      "sha256": "f3a5b39ed8f5d2954bbe9ef6f2030d4f3b9594dcca825e58c80a90f8dca15b55",
+      "lines": 5
+    },
+    {
+      "path": "submissions/week-14/logs/document-audit/IA5-secure-data-exchange-build-a11y.json",
+      "bytes": 217,
+      "sha256": "b18976e3366f5bac849416e646dee843527f4bb8bb6c5525771dbc6493466e48",
+      "lines": 9
+    },
+    {
+      "path": "submissions/week-14/logs/document-audit/IA5-secure-data-exchange-build-style.json",
+      "bytes": 2497,
+      "sha256": "227fa4c942e3b7a7726950726376c5efe6d75dfcdb1c43b369c231359a4979db",
+      "lines": 106
+    },
+    {
+      "path": "submissions/week-14/logs/document-audit/SA8-secure-integration-architecture-a11y.json",
+      "bytes": 222,
+      "sha256": "c70036f83ff27a493037d2bc3aa846e8eb4fef8acd2126925333cfa88c6270cf",
+      "lines": 9
+    },
+    {
+      "path": "submissions/week-14/logs/document-audit/SA8-secure-integration-architecture-style.json",
+      "bytes": 2561,
+      "sha256": "420d01bc5aec8c7241a6fd1b7cf1b93a7773fe0cb2f98c244b69d81715f3f799",
+      "lines": 101
+    },
+    {
+      "path": "submissions/week-14/logs/document-audit/activity-1-cryptography-cases-a11y.json",
+      "bytes": 216,
+      "sha256": "fade2e7c2d36d448383336b235ede348ab3b263db384f49651cdffaf235a4dff",
+      "lines": 9
+    },
+    {
+      "path": "submissions/week-14/logs/document-audit/activity-1-cryptography-cases-style.json",
+      "bytes": 2597,
+      "sha256": "36239e6b70b5604f9978240501e8a73efe0dac1836543fd4edf77e9f66ba6232",
+      "lines": 111
+    },
+    {
+      "path": "submissions/week-14/logs/document-audit/activity-2-secure-exchange-review-a11y.json",
+      "bytes": 220,
+      "sha256": "eb4d875fce781bfb36c46a67a7d9fb10bcbf12dcc4ed10e031b3386fc1d425a7",
+      "lines": 9
+    },
+    {
+      "path": "submissions/week-14/logs/document-audit/activity-2-secure-exchange-review-style.json",
+      "bytes": 2549,
+      "sha256": "7fbeb84fcc792eff5513508a6262d96a9df1a9ac6cc85c75567249657e4cd5f1",
+      "lines": 116
+    },
+    {
+      "path": "submissions/week-14/logs/document-audit/reflection-a11y.json",
+      "bytes": 197,
+      "sha256": "dd4bdc1d701a767e91268043e5a044c94c72c6a582a6e5fff65ac1831a349557",
+      "lines": 9
+    },
+    {
+      "path": "submissions/week-14/logs/document-audit/reflection-style.json",
+      "bytes": 1388,
+      "sha256": "9982a455291bb89cefa08a1d5d8f1e918a18a6ed799e17d717ed36db7741f83a",
+      "lines": 56
+    },
+    {
+      "path": "submissions/week-14/logs/environment.json",
+      "bytes": 538,
+      "sha256": "9572ab97f13bb03644c9aaff2fedeb8a3e8f4884793ae5b748f2ce0020cfb48c",
+      "lines": 15
+    },
+    {
+      "path": "submissions/week-14/logs/flutter-analysis.txt",
+      "bytes": 458,
+      "sha256": "d1b4072e9907e2c0c8de58a8654348889a729a80b325e348f448a08f79ea0eac",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-14/logs/flutter-build-final.txt",
+      "bytes": 954,
+      "sha256": "57943d6f19e01513814acf70de95e66286b20990b3083dac48b7113c40f67b6d",
+      "lines": 15
+    },
+    {
+      "path": "submissions/week-14/logs/flutter-build.txt",
+      "bytes": 1179,
+      "sha256": "f064afbd5b5ed905089b61350cb5553065fcb8c052f35a6d1bf63c9aec3b9f97",
+      "lines": 17
+    },
+    {
+      "path": "submissions/week-14/logs/flutter-tests.txt",
+      "bytes": 3027,
+      "sha256": "20538a1643d5afde6b49c6e2f2bbc0f9b893ba4c8f9e142c89234ab3e45b03ec",
+      "lines": 30
+    },
+    {
+      "path": "submissions/week-14/logs/initial-failure-record.md",
+      "bytes": 1266,
+      "sha256": "b581ca1ed74557b277cd788edebb917f93706ce94432c87f7694a32e18c1a3c6",
+      "lines": 11
+    },
+    {
+      "path": "submissions/week-14/logs/pint-final.txt",
+      "bytes": 35,
+      "sha256": "acbf5da6385237b6f4cd342c4454d93f6c4df8bfcf1687838edb3b651981c4e1",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-14/logs/pint.txt",
+      "bytes": 604,
+      "sha256": "2247bf59e973b3d7ef4e788c8696f5533e9bdb37507354f7e6aa6975c9b6258a",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-14/logs/secret-scan.json",
+      "bytes": 511,
+      "sha256": "e8b4a4be8f9c5aeb804d09e144250875882111fa1ef040aa1f459c49b56b6011",
+      "lines": 21
+    },
+    {
+      "path": "submissions/week-14/reports/IA5-secure-data-exchange-build.docx",
+      "bytes": 42171,
+      "sha256": "da41274454d6a92fc4ae434271e7e4bc4c26338d6c243798c23bc40392bbdcc8",
+      "archive_error": null,
+      "text_characters": 6301
+    },
+    {
+      "path": "submissions/week-14/reports/IA5-secure-data-exchange-build.md",
+      "bytes": 6673,
+      "sha256": "560887cbb0b240aa4ee206c8045b3457b62a2e187791ae9464bff02f24e31728",
+      "lines": 79
+    },
+    {
+      "path": "submissions/week-14/reports/IA5-secure-data-exchange-build.pdf",
+      "bytes": 154329,
+      "sha256": "d9e20f6cae1c15108fc2281caeb7efb16d905a91571169a75515219137cc9596",
+      "pages": 2,
+      "text_characters": 6571
+    },
+    {
+      "path": "submissions/week-14/reports/SA8-secure-integration-architecture.docx",
+      "bytes": 42566,
+      "sha256": "5a447a9dbf7ec9e7d26bbcb4e809f9e40efa0b261a197f80574336ba61cf088c",
+      "archive_error": null,
+      "text_characters": 7417
+    },
+    {
+      "path": "submissions/week-14/reports/SA8-secure-integration-architecture.md",
+      "bytes": 7699,
+      "sha256": "908a4c1e55c7c2afe25a5df5241238275916048b0b27df3d590e3cf2a61f40b1",
+      "lines": 64
+    },
+    {
+      "path": "submissions/week-14/reports/SA8-secure-integration-architecture.pdf",
+      "bytes": 148928,
+      "sha256": "6727cdcddeb56dae1d3f4212d5362803baa2f30e7faf640784e22f64a93a156d",
+      "pages": 2,
+      "text_characters": 7687
+    },
+    {
+      "path": "submissions/week-14/reports/activity-1-cryptography-cases.docx",
+      "bytes": 42316,
+      "sha256": "23d7890c8a80f76588e1b0bf98b75ea3f2c7b8ef599b0bcb031f6b5e7784f763",
+      "archive_error": null,
+      "text_characters": 7121
+    },
+    {
+      "path": "submissions/week-14/reports/activity-1-cryptography-cases.md",
+      "bytes": 7367,
+      "sha256": "d1aaec7ba3daa8fefcdc36b0e755e57bc088dacc57af93662b307636bf55bc5d",
+      "lines": 49
+    },
+    {
+      "path": "submissions/week-14/reports/activity-1-cryptography-cases.pdf",
+      "bytes": 142431,
+      "sha256": "d57f34a566b09066005b00b707806baaf9ad76399960537c996ea531f7a3ca26",
+      "pages": 2,
+      "text_characters": 7492
+    },
+    {
+      "path": "submissions/week-14/reports/activity-2-secure-exchange-review.docx",
+      "bytes": 42098,
+      "sha256": "a73bb82a961af736276e238dcbdc262dfcbd8cd33299964fa143290328efdd98",
+      "archive_error": null,
+      "text_characters": 6289
+    },
+    {
+      "path": "submissions/week-14/reports/activity-2-secure-exchange-review.md",
+      "bytes": 6628,
+      "sha256": "a43df20d983293169e6fdf74165590cb0c89aced309f6d6bd922f71c99831d92",
+      "lines": 60
+    },
+    {
+      "path": "submissions/week-14/reports/activity-2-secure-exchange-review.pdf",
+      "bytes": 155075,
+      "sha256": "4082b662d50e4ece25457c579a7ac5df1da2f4ed1f3887cb2e7559ba4e953fb8",
+      "pages": 2,
+      "text_characters": 6518
+    },
+    {
+      "path": "submissions/week-14/reports/reflection.docx",
+      "bytes": 40495,
+      "sha256": "f3e35f52b2350eb7258fc009317de333ba675c9b0468ed8b7d1a3b80744afcab",
+      "archive_error": null,
+      "text_characters": 4814
+    },
+    {
+      "path": "submissions/week-14/reports/reflection.md",
+      "bytes": 4890,
+      "sha256": "f0a512977b07b36602eedd9604045e3ce27a282168adf9d31a2ecfbcb7406eec",
+      "lines": 34
+    },
+    {
+      "path": "submissions/week-14/reports/reflection.pdf",
+      "bytes": 94442,
+      "sha256": "77123f4e31127b901e2e8b2563ad653f273979e9998f9bbbc39c3a78e67291a8",
+      "pages": 1,
+      "text_characters": 4924
+    },
+    {
+      "path": "submissions/week-14/screenshots/app/APP-01-https-coordinator.png",
+      "bytes": 105247,
+      "sha256": "8034b283469c58aeb7d70ed78037f4cced504612428c299ec7e67cba1b8a5337",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-14/screenshots/app/APP-02-authenticated-envelope.png",
+      "bytes": 109889,
+      "sha256": "0f4f4dd61624c88280c9ce149c2fa833a33e7e30f49de4dc725c490e074cc607",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-14/screenshots/app/APP-03-secure-receive-success.png",
+      "bytes": 107569,
+      "sha256": "74fafd1db2fc9703cdd5d2b849b10ad3c054e6aa9de065ad80486cc84a472c64",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-14/screenshots/app/APP-04-replay-rejected.png",
+      "bytes": 106987,
+      "sha256": "b9c9fa1cd509d1dda72a4cc4ea39c870fb4de6523f57ce9a90942b07cadd9b92",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-14/screenshots/source/SRC-01-aes-gcm-envelope.png",
+      "bytes": 163602,
+      "sha256": "be80e8a7d4f4906e6a5c5f34aba98d53783e738d5dc6e505b99fa0b2fddacccf",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-14/screenshots/source/SRC-02-authorization-replay-control.png",
+      "bytes": 208880,
+      "sha256": "6a2cdd1fe2d79fa7ecebf3625efa6ede3cac8c35f032a3acf0c32d31f12aa5d0",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-14/source/MANIFEST.md",
+      "bytes": 1038,
+      "sha256": "fd6437bf1900a12e122b5ef4e76a2b9c779bee97f634145948d8ebdd1764a6ea",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-14/tests/Invoke-Week14Security.ps1",
+      "bytes": 5895,
+      "sha256": "a431e0072a63e23df1915fd467b982c234e0ccc3225096b0dc153d312383b077",
+      "lines": 99
+    },
+    {
+      "path": "submissions/week-14/tests/build-reports.py",
+      "bytes": 10506,
+      "sha256": "d7e5fa3b1fa93d2f4afed95c194634e553bae41c904544d1fe9d43729248a776",
+      "lines": 297
+    },
+    {
+      "path": "submissions/week-14/tests/http-security-results.json",
+      "bytes": 1974,
+      "sha256": "b61828e4a4b6a0819bd1a207a02983163d206e32cabbddb1ba647a6c9bec90ec",
+      "lines": 61
+    },
+    {
+      "path": "submissions/week-14/tests/phpunit-results.xml",
+      "bytes": 7317,
+      "sha256": "bcf88fac9dce0232186a5defd24ba876fd35c02e95b71c118ac044d2314ec03b",
+      "lines": 38
+    },
+    {
+      "path": "submissions/week-14/tests/security-test-record.md",
+      "bytes": 5479,
+      "sha256": "e302e463ed66f2135a9a45ba72f925e49a8b6eaf1276a5250da316fd152ebcd8",
+      "lines": 48
+    },
+    {
+      "path": "submissions/week-14/tests/tls-results.json",
+      "bytes": 555,
+      "sha256": "0820ec5097e72fc09214028f9b613110a88d5f810ba34f33f8878a132ab1c2ac",
+      "lines": 26
+    },
+    {
+      "path": "submissions/week-15/EVIDENCE_INDEX.md",
+      "bytes": 3723,
+      "sha256": "752719a89995eb2362a39bb69fb9d1b43a10be82b92e17df0f80dc7bfcf03540",
+      "lines": 39
+    },
+    {
+      "path": "submissions/week-15/SUBMISSION_CHECKLIST.md",
+      "bytes": 4905,
+      "sha256": "650228b02cb396894a06f3d85436f069847a72f6f5c0b4302d010b8ee661fbbe",
+      "lines": 62
+    },
+    {
+      "path": "submissions/week-15/SUBMISSION_CONTENTS.md",
+      "bytes": 1248,
+      "sha256": "14d24e42e4d3064deae6f432ec8bb815c225305d4f05a54db2cca279b11c8c9a",
+      "lines": 13
+    },
+    {
+      "path": "submissions/week-15/diagrams/test-architecture.json",
+      "bytes": 3066,
+      "sha256": "b89d70b43a13613ff6b8e65b3c20d5dd3eafe06dc083039d43d4ee8b940e27f6",
+      "lines": 43
+    },
+    {
+      "path": "submissions/week-15/diagrams/test-architecture.mmd",
+      "bytes": 4959,
+      "sha256": "34544ed078a011e61bf8e99284d087927e4f62f4a8079e9af23803d4aa284ccc",
+      "lines": 27
+    },
+    {
+      "path": "submissions/week-15/diagrams/test-architecture.svg",
+      "bytes": 4186,
+      "sha256": "3c2d3fc28415eb45e7a7d9492647b36f9fabf6744756d51c1c65766f58ec7578"
+    },
+    {
+      "path": "submissions/week-15/logs/README.md",
+      "bytes": 199,
+      "sha256": "ab189711409c62df7f9eb99abf9739bd44705a0c1ec0fabba53606cfb961e6da",
+      "lines": 3
+    },
+    {
+      "path": "submissions/week-15/logs/backend-tests.txt",
+      "bytes": 3242,
+      "sha256": "3dfeedb9b135b7b91c0b89bc1c359660b204c4683bc9943d9ce18ff2447a825d",
+      "lines": 38
+    },
+    {
+      "path": "submissions/week-15/logs/composer-audit.json",
+      "bytes": 69,
+      "sha256": "f3a5b39ed8f5d2954bbe9ef6f2030d4f3b9594dcca825e58c80a90f8dca15b55",
+      "lines": 5
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/IA6-integration-testing-hardening-a11y.json",
+      "bytes": 174,
+      "sha256": "19070e85dc008fc93ee7ad6fcc9bfc89a98a3085da5484e5c7a57a5305bfe2c3",
+      "lines": 9
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/IA6-integration-testing-hardening-a11y.txt",
+      "bytes": 132,
+      "sha256": "f38be4dea9cdaf94a6ce4f574896a86b7790ddd21591051c7c2d5c10af3044a5",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/IA6-integration-testing-hardening-headings.txt",
+      "bytes": 160,
+      "sha256": "d252aaebc113364f30282726d897840a91b72e43da38f3e339d58d05bc347626",
+      "lines": 5
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/IA6-integration-testing-hardening-style.json",
+      "bytes": 2504,
+      "sha256": "9a42e9788eb99e04be3937bca85c0cafc678a7a7309f750f6f1ca140c841b2af",
+      "lines": 111
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/IA6-integration-testing-hardening-style.txt",
+      "bytes": 607,
+      "sha256": "f7bc09243e9ee61d99408b2dd746408453eaee4caff4860bbc095a32f36f2beb",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/activity-1-traceability-matrix-a11y.json",
+      "bytes": 171,
+      "sha256": "e731180e7fb7b6c1d92a706c0628ce152dfbb911eed6b44535f3298d40717d5c",
+      "lines": 9
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/activity-1-traceability-matrix-a11y.txt",
+      "bytes": 129,
+      "sha256": "df16770bddd8fe6a4903dfcdb88c6bd02cba3674c92019deb1f10863de053597",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/activity-1-traceability-matrix-headings.txt",
+      "bytes": 159,
+      "sha256": "aa43426db6088022804449b33fe207f37c2373dbf3973df921cb4922ff4826b6",
+      "lines": 5
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/activity-1-traceability-matrix-style.json",
+      "bytes": 2749,
+      "sha256": "3b940a6f148d78a035c20f00305dcb38934525c6086311cc27dbcef2e9d1a747",
+      "lines": 96
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/activity-1-traceability-matrix-style.txt",
+      "bytes": 507,
+      "sha256": "f1ee2d8126c2fc266e9baa61c78c499ef5360bb4bc1ff16706d1c363806349e5",
+      "lines": 9
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/activity-2-hardening-sprint-a11y.json",
+      "bytes": 168,
+      "sha256": "7d40502a7e9561acea4e3ff473fcf90c0a84e60c376528c969d92fe3fd2b9822",
+      "lines": 9
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/activity-2-hardening-sprint-a11y.txt",
+      "bytes": 126,
+      "sha256": "16f2695d2a7c2a6d1149dca6aad366d568275dcc3f3967d51b9f68f80c0c40e3",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/activity-2-hardening-sprint-headings.txt",
+      "bytes": 159,
+      "sha256": "aa43426db6088022804449b33fe207f37c2373dbf3973df921cb4922ff4826b6",
+      "lines": 5
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/activity-2-hardening-sprint-style.json",
+      "bytes": 2301,
+      "sha256": "069d8c2179bdeba174dcf796ec117ecd482abcbe7eae7138889033d5317f871a",
+      "lines": 101
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/activity-2-hardening-sprint-style.txt",
+      "bytes": 501,
+      "sha256": "93587a34e2b2cd3b97ca98b36fc41cb97dc7f334e47b146366ad5cf9d4aadded",
+      "lines": 10
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/reflection-a11y.json",
+      "bytes": 151,
+      "sha256": "a0d731ac9b3f07ca50703be17dcc9ef25f86807f374d779b0217649a3a6c62a3",
+      "lines": 9
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/reflection-a11y.txt",
+      "bytes": 109,
+      "sha256": "d8a85042b11941676c95faad8e70c56b22eeeb94e25136d9cd151cfb97fbaa65",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/reflection-headings.txt",
+      "bytes": 159,
+      "sha256": "3be2b076c3d57ba3799cdf4ea2d850677ad54a53873cc515fae10dc18e1beac2",
+      "lines": 5
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/reflection-style.json",
+      "bytes": 1244,
+      "sha256": "e104e306ceb9af7d8f2a4d04a13c44df86083bd472d81c653b212722f4ae0b0c",
+      "lines": 44
+    },
+    {
+      "path": "submissions/week-15/logs/document-audit/reflection-style.txt",
+      "bytes": 305,
+      "sha256": "3731067f3487f3f68cf08e345ab59588a10615df32c39b24ba8c974b39a7bd66",
+      "lines": 5
+    },
+    {
+      "path": "submissions/week-15/logs/environment.json",
+      "bytes": 617,
+      "sha256": "8496e5080b9645678de5e9dae50c85051ccf8acddd24f34978cdf8d6ae6bb698",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-15/logs/flutter-analysis.txt",
+      "bytes": 501,
+      "sha256": "5a3a6d6a3ce9e8f2f59602771f4b2e7ac552d574a79561e0d08f4c5a86c5a59d",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-15/logs/flutter-build.txt",
+      "bytes": 1205,
+      "sha256": "921e62fd958662198a99d2821de9105f082a36b74fbcb78d640a29429a7d7a83",
+      "lines": 17
+    },
+    {
+      "path": "submissions/week-15/logs/flutter-tests.txt",
+      "bytes": 3612,
+      "sha256": "511ffdd81e8bdae1797b080f3a37cfd8cfc595179ea66973cf12437fd7b41c60",
+      "lines": 34
+    },
+    {
+      "path": "submissions/week-15/logs/initial-failure-record.md",
+      "bytes": 2481,
+      "sha256": "20f58613faa223c9183aee188ebfbac9688337b44395e50e45fa852ced1eb618",
+      "lines": 27
+    },
+    {
+      "path": "submissions/week-15/logs/pint.txt",
+      "bytes": 35,
+      "sha256": "acbf5da6385237b6f4cd342c4454d93f6c4df8bfcf1687838edb3b651981c4e1",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-15/logs/secret-scan.json",
+      "bytes": 511,
+      "sha256": "f9cef61cb463c9e8419f730ece7fc916fefd405bb0e8c64e2af62c4b5def1db6",
+      "lines": 21
+    },
+    {
+      "path": "submissions/week-15/reports/IA6-integration-testing-hardening.docx",
+      "bytes": 42325,
+      "sha256": "602c2e2be7e6e72b9bca217e5d6498a292649966534a91a983d0cde0de158233",
+      "archive_error": null,
+      "text_characters": 6742
+    },
+    {
+      "path": "submissions/week-15/reports/IA6-integration-testing-hardening.md",
+      "bytes": 6963,
+      "sha256": "86d3a35b17e81bd2ecb652a2d672b19807171c4248b6583af34749baf6838200",
+      "lines": 72
+    },
+    {
+      "path": "submissions/week-15/reports/IA6-integration-testing-hardening.pdf",
+      "bytes": 129478,
+      "sha256": "325f2f2aa77028c81ed04dbe17fd919f1d64c9fb9ff3c023d7c3803bb9cb4dd3",
+      "pages": 2,
+      "text_characters": 6994
+    },
+    {
+      "path": "submissions/week-15/reports/activity-1-traceability-matrix.docx",
+      "bytes": 41046,
+      "sha256": "4eb0916145b15c6c1bbdd8eb61f70e5106b6ed34a2f26d1bfb751bb4a8117670",
+      "archive_error": null,
+      "text_characters": 4037
+    },
+    {
+      "path": "submissions/week-15/reports/activity-1-traceability-matrix.md",
+      "bytes": 4248,
+      "sha256": "4494ec6f25b6730e08492007dfa0b65b340192663a695195a4f253fabf82225b",
+      "lines": 51
+    },
+    {
+      "path": "submissions/week-15/reports/activity-1-traceability-matrix.pdf",
+      "bytes": 135553,
+      "sha256": "69b795d65e2fdc36fbdb4115ff9fe89bfbcc3abdf709a67ac920531f4b1be32b",
+      "pages": 2,
+      "text_characters": 4276
+    },
+    {
+      "path": "submissions/week-15/reports/activity-2-hardening-sprint.docx",
+      "bytes": 40911,
+      "sha256": "ab3becd2e9020069b0d8750e14579b2975083cd202918128eb382f1d69f61966",
+      "archive_error": null,
+      "text_characters": 3970
+    },
+    {
+      "path": "submissions/week-15/reports/activity-2-hardening-sprint.md",
+      "bytes": 4116,
+      "sha256": "6bf1a38181bc8759080e56c04b2556b5532318578020ae06866fb57ed4573ba9",
+      "lines": 43
+    },
+    {
+      "path": "submissions/week-15/reports/activity-2-hardening-sprint.pdf",
+      "bytes": 122347,
+      "sha256": "3d282a17e60364ed5aa94977af44ee5e9d3cf89d0d160023e9c6346900cc31fd",
+      "pages": 2,
+      "text_characters": 4212
+    },
+    {
+      "path": "submissions/week-15/reports/reflection.docx",
+      "bytes": 39621,
+      "sha256": "7b31aeff732f37bc10b0d0a34415f6a91dd993ba3bad8e866becaf9bdaf81d68",
+      "archive_error": null,
+      "text_characters": 2868
+    },
+    {
+      "path": "submissions/week-15/reports/reflection.md",
+      "bytes": 2901,
+      "sha256": "2997df4bb57a1971587cd7f58787d8316cc4f30bf1a661632691c68ef0177c85",
+      "lines": 25
+    },
+    {
+      "path": "submissions/week-15/reports/reflection.pdf",
+      "bytes": 79425,
+      "sha256": "5eb274fe45919b5db8f349451d7105a1e6e835b69853755d0b9393975bef259a",
+      "pages": 1,
+      "text_characters": 2977
+    },
+    {
+      "path": "submissions/week-15/screenshots/app/APP-01-week15-login-https.png",
+      "bytes": 76038,
+      "sha256": "e496bd595425d551057d11fce2abec348ecfe10c3041f7f3e8499924c227f4e0",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-15/screenshots/app/APP-02-boundary-and-normal-records.png",
+      "bytes": 148627,
+      "sha256": "018df45d0e35ce24194f5453d059c8ae9ed67bfeefd5ea32dfac4641f4d80ac1",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-15/screenshots/app/APP-03-client-validation.png",
+      "bytes": 116362,
+      "sha256": "b419030bfffa2468ba711b1045cd8946673882909daab1e70ed3a7a2384f485e",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-15/screenshots/app/APP-04-effective-640px-layout.png",
+      "bytes": 147780,
+      "sha256": "b53b7ae901c97e138e3175ca035c7ab8d4e22cbc0efa5fa6d966651ec692219c",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-15/screenshots/source/SRC-01-early-authorization-hardening.png",
+      "bytes": 221629,
+      "sha256": "29ad7d9d9a7e791af7fb783bb74a2978c7788b5df5a5791767d3cb05da66d47c",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-15/screenshots/source/SRC-02-traceable-hardening-tests.png",
+      "bytes": 170223,
+      "sha256": "faf4d571d75280e0a569f6cf739ca03400531d051fdd1313e19574427ab799ef",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-15/source/MANIFEST.md",
+      "bytes": 879,
+      "sha256": "8542989f3d889de5091995ba5e89fa9e726a20c6d0428c715440c3451c8bdb4c",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-15/tests/Invoke-Week15Api.ps1",
+      "bytes": 9690,
+      "sha256": "a0aba66540104ecef67e24d218a31249beee61a193bedeb76048e508c016dad0",
+      "lines": 130
+    },
+    {
+      "path": "submissions/week-15/tests/README.md",
+      "bytes": 219,
+      "sha256": "1c31607c5473cd1edb5d1c842b8db49fa09ec2cf4696b73d3612840ba753e371",
+      "lines": 3
+    },
+    {
+      "path": "submissions/week-15/tests/Run-Week15Verification.ps1",
+      "bytes": 2518,
+      "sha256": "3c2c21057a4c62c6d18c26e64aba287b5cbac8285240f1543713d1712bb50d10",
+      "lines": 44
+    },
+    {
+      "path": "submissions/week-15/tests/Thesis-Consultation-Week15.postman_collection.json",
+      "bytes": 5528,
+      "sha256": "9228c301f644d8e7dd3f08735aadb2296ac071112c77ed9c01f2e1ffa7fc2561",
+      "lines": 67
+    },
+    {
+      "path": "submissions/week-15/tests/api-results.json",
+      "bytes": 5733,
+      "sha256": "74bb0c901623f3a4b0e683d91d25730f40320f0a5e264a2b3fa6f3e555077682",
+      "lines": 166
+    },
+    {
+      "path": "submissions/week-15/tests/build-reports.py",
+      "bytes": 10105,
+      "sha256": "f4885b9c9892fc57e7e15b09363e364a88d61ac573e2a9748535a262f814a02f",
+      "lines": 278
+    },
+    {
+      "path": "submissions/week-15/tests/controlled-fixtures.md",
+      "bytes": 1478,
+      "sha256": "d1ccafbf82d95bd178cb0bb54ff359afeb093bfd8b24b9f5da90ad38dcee128b",
+      "lines": 18
+    },
+    {
+      "path": "submissions/week-15/tests/defect-records.md",
+      "bytes": 2151,
+      "sha256": "61665f5cdca7ccbad67d3fb62c736a0e0c69d37677b8a7ccb57a759994855a26",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-15/tests/failure-injection-record.md",
+      "bytes": 1847,
+      "sha256": "325fdfc369655b1749e19e88b7c1ef77ed1af18259e62941a0ac16a4b1469a70",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-15/tests/hardening-backlog.md",
+      "bytes": 2079,
+      "sha256": "ddc2a1a53b61bdf8b88ff9d26ad6cd5159d75030b4b256485da84ca1bc90215d",
+      "lines": 14
+    },
+    {
+      "path": "submissions/week-15/tests/phpunit-results.xml",
+      "bytes": 8484,
+      "sha256": "b9c4f26e19ae05cc0f0841632cefefff4ba98d8b55d4b9be87e8ce79dec5f6f6",
+      "lines": 43
+    },
+    {
+      "path": "submissions/week-15/tests/regression-results.md",
+      "bytes": 1746,
+      "sha256": "08456cac322d989b302dc4e670e62a7e043f1ab0fea9a442fa07923d75639be3",
+      "lines": 21
+    },
+    {
+      "path": "submissions/week-15/tests/traceability-matrix.md",
+      "bytes": 3999,
+      "sha256": "da26f0bf32e62d2e076d24a3d57c8789dddbea41e0edd0167a9083b74a40ad58",
+      "lines": 31
+    },
+    {
+      "path": "submissions/week-15/tests/training-fixture-hardened-config.yaml",
+      "bytes": 469,
+      "sha256": "03059926cfe26f3b83bd1cd0ff94d65e37e12d7d7161ad2b4fa588c9792f94c4",
+      "lines": 10
+    },
+    {
+      "path": "submissions/week-15/tests/training-fixture-weak-config.yaml",
+      "bytes": 379,
+      "sha256": "e808c319f9d29c6a7d50e327f8e4d817fe9f45f2d3205b10c37cb04bd988e789",
+      "lines": 11
+    },
+    {
+      "path": "submissions/week-16/EVIDENCE_INDEX.md",
+      "bytes": 2694,
+      "sha256": "72fca28919b54797aced335f4cfad458a0738c06c67bd9fd5951732c010e6d1e",
+      "lines": 25
+    },
+    {
+      "path": "submissions/week-16/SUBMISSION_CHECKLIST.md",
+      "bytes": 4826,
+      "sha256": "4edee0ed98c55d16862a32b3935c2bd1224d21ec91245470b1a5711b67d752ca",
+      "lines": 38
+    },
+    {
+      "path": "submissions/week-16/SUBMISSION_CONTENTS.md",
+      "bytes": 939,
+      "sha256": "fbc529c39a1887a498b1b859e2990a24ac42464b6999819e5e4f5c414dc7728a",
+      "lines": 11
+    },
+    {
+      "path": "submissions/week-16/diagrams/deployment-monitoring.mmd",
+      "bytes": 422,
+      "sha256": "48c3ae2b2cc31296fced9d01a7231f4740f05f4a3eeab16b9c81b62df3be9e7e",
+      "lines": 13
+    },
+    {
+      "path": "submissions/week-16/logs/artifact-validation.txt",
+      "bytes": 610,
+      "sha256": "3ed93fe9b22c701704510d1a5f03e9d9ad20ba68d796ae8372b98296c62626c4",
+      "lines": 30
+    },
+    {
+      "path": "submissions/week-16/logs/backend-tests.txt",
+      "bytes": 3614,
+      "sha256": "05ff970538ab089eeadcb44973cdb03ed20b37d5b00b8c148697304ce4f971d6",
+      "lines": 41
+    },
+    {
+      "path": "submissions/week-16/logs/environment.json",
+      "bytes": 677,
+      "sha256": "62c08b2a57ea0c60a45a89df0e775e75a8db984caaa1559dd5ef263283d64599",
+      "lines": 15
+    },
+    {
+      "path": "submissions/week-16/logs/flutter-analysis.txt",
+      "bytes": 501,
+      "sha256": "a6d2b1159f17b1e249b96cfd1ee779118f12a88caf7b7e652847b8a3a8b6ff55",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-16/logs/flutter-build.txt",
+      "bytes": 1415,
+      "sha256": "388fd755c220008254185a97960a9527342a8a95c8209382e3ddf0b89e917a67",
+      "lines": 22
+    },
+    {
+      "path": "submissions/week-16/logs/flutter-tests.txt",
+      "bytes": 4126,
+      "sha256": "10f4b7caa1837a97084e19eed27704905d170c443d16de6098753c01eddbf87f",
+      "lines": 40
+    },
+    {
+      "path": "submissions/week-16/logs/initial-failure-record.md",
+      "bytes": 2244,
+      "sha256": "2140eb062ce19a189ef0b34534c14b324e4846e09b576a29d8c49eac332b35fd",
+      "lines": 24
+    },
+    {
+      "path": "submissions/week-16/logs/performance-address-finding.md",
+      "bytes": 1147,
+      "sha256": "a5f1a1b3e57ac54dd0ce0b878941148c409d3e643c374939993e15b281347cf7",
+      "lines": 7
+    },
+    {
+      "path": "submissions/week-16/logs/performance-run.txt",
+      "bytes": 1716,
+      "sha256": "876bc88010533fbc52102608c8a12a0b11e86ec56f92603a61da7fc8219a3485",
+      "lines": 53
+    },
+    {
+      "path": "submissions/week-16/logs/pint.txt",
+      "bytes": 35,
+      "sha256": "acbf5da6385237b6f4cd342c4454d93f6c4df8bfcf1687838edb3b651981c4e1",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-16/logs/render-final-activity-1-workload-models.txt",
+      "bytes": 121,
+      "sha256": "4c4965c35be1595bcd6dd4d0779c96a6da5275b16b692205d3fd0bb6a5ee9161",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-16/logs/render-final-activity-2-deployment-review.txt",
+      "bytes": 123,
+      "sha256": "2c75aea91cb5893270c1d7756e41841cd08f037653365ea4f52ce99df0fc2bb9",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-16/logs/render-final-reflection-preparation.txt",
+      "bytes": 117,
+      "sha256": "f3775598137961d8a6dd56b0fca3853463f2ec3947deee7b791ae93623053a79",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-16/logs/render-final-reflection.txt",
+      "bytes": 745,
+      "sha256": "314aa94a0f1f393b78edc4b5269ab0bdf2ab1b7d23b68ce6dc5c5fe320343e5c",
+      "lines": 6
+    },
+    {
+      "path": "submissions/week-16/logs/render-final2-week-16-deployment-evaluation.txt",
+      "bytes": 125,
+      "sha256": "2d892ecc8cd3616aee7f79df123c4d2e6b77a3512de0b9b1be717e1ad279f811",
+      "lines": 1
+    },
+    {
+      "path": "submissions/week-16/logs/secret-scan.json",
+      "bytes": 511,
+      "sha256": "b9bbfd1e8f80e7e88241223765e3542ca0f298fd5de18c0c69770abfa7c26329",
+      "lines": 21
+    },
+    {
+      "path": "submissions/week-16/reports/activity-1-workload-models.docx",
+      "bytes": 40279,
+      "sha256": "fe06a542eac0df78236fa48af5144aef1b0a81339724dbc01962ebc322412a08",
+      "archive_error": null,
+      "text_characters": 3241
+    },
+    {
+      "path": "submissions/week-16/reports/activity-1-workload-models.md",
+      "bytes": 3375,
+      "sha256": "fb62c2b1b104278d149a6bf4795b1438a015fa322729073680f977b4261d5cf2",
+      "lines": 38
+    },
+    {
+      "path": "submissions/week-16/reports/activity-1-workload-models.pdf",
+      "bytes": 108749,
+      "sha256": "29140a1ab6c34183bb2970c4dea5202d89ea8e02b093c0bc451954bb761b2a03",
+      "pages": 1,
+      "text_characters": 3358
+    },
+    {
+      "path": "submissions/week-16/reports/activity-2-deployment-review.docx",
+      "bytes": 40733,
+      "sha256": "17888f996c5f469dca542e64f2079bbb7bf5dea0f85c844e80cabce832adce0c",
+      "archive_error": null,
+      "text_characters": 3947
+    },
+    {
+      "path": "submissions/week-16/reports/activity-2-deployment-review.md",
+      "bytes": 4111,
+      "sha256": "94fba3b395cb0f6e5847c1765ce2fca6da4b7bd266307f741e13d8c51552e5d7",
+      "lines": 47
+    },
+    {
+      "path": "submissions/week-16/reports/activity-2-deployment-review.pdf",
+      "bytes": 121559,
+      "sha256": "20da634de679906d6a5915903185d07274cc82149344ca481748c2f941930420",
+      "pages": 2,
+      "text_characters": 4192
+    },
+    {
+      "path": "submissions/week-16/reports/reflection.docx",
+      "bytes": 39322,
+      "sha256": "5f4bfb8afe591c5be401d618810b4f14973449d46766d2fa736553a223eb7ed7",
+      "archive_error": null,
+      "text_characters": 2206
+    },
+    {
+      "path": "submissions/week-16/reports/reflection.md",
+      "bytes": 2242,
+      "sha256": "6b3566cc94aa3c3432f6acf1d1f5ef62b3bc6f59b0c495806752ab6fb091820f",
+      "lines": 23
+    },
+    {
+      "path": "submissions/week-16/reports/reflection.pdf",
+      "bytes": 78906,
+      "sha256": "eea3eea4a02450ffa003d7a4d439f42309a894f713e271213e2cebc6d27f34a8",
+      "pages": 1,
+      "text_characters": 2299
+    },
+    {
+      "path": "submissions/week-16/reports/week-16-deployment-evaluation.docx",
+      "bytes": 41646,
+      "sha256": "7b610aeb52cef9f6baaf16ebec89618ef17ff67c98cea4d4bfed7de2243a7d88",
+      "archive_error": null,
+      "text_characters": 5832
+    },
+    {
+      "path": "submissions/week-16/reports/week-16-deployment-evaluation.md",
+      "bytes": 6007,
+      "sha256": "71b9c33501e8f47cb8f1863e0a086662799c4843f08def02ae4d97f2b9a7d3bb",
+      "lines": 62
+    },
+    {
+      "path": "submissions/week-16/reports/week-16-deployment-evaluation.pdf",
+      "bytes": 129314,
+      "sha256": "21400f22405017edfa7d58f83761dc8a1fe4f2783512e4b4dadbf8ff08674700",
+      "pages": 2,
+      "text_characters": 6080
+    },
+    {
+      "path": "submissions/week-16/screenshots/app/APP-01-https-desktop-login.png",
+      "bytes": 75335,
+      "sha256": "a6d8c04ecf39d7e4c1798d1e8f411a7fa2427643e930cff6cdf9562fd6a302c6",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-16/screenshots/app/APP-02-browser-readiness.png",
+      "bytes": 59019,
+      "sha256": "c9880a0500eb0d71e280881499e8d56f15e0352dc18794cc257c360ccdba09c5",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-16/screenshots/source/SRC-01-readiness-implementation.png",
+      "bytes": 127216,
+      "sha256": "7311741575ee38b60af9ee274ed5fe8ccbbbbcf3cd5aca51069ca7cd990480bc",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-16/source/MANIFEST.md",
+      "bytes": 1162,
+      "sha256": "8adaec1f90145adaaa1a58d4cf1006b9ddbc6a1ed7774cc26cc4bc27923f80f8",
+      "lines": 5
+    },
+    {
+      "path": "submissions/week-16/tests/build-reports.py",
+      "bytes": 1177,
+      "sha256": "529f88a5f9d93c96f30947c1873d6ef0f383bc81b5b1fbbcf3c8bd9b68b42ce3",
+      "lines": 40
+    },
+    {
+      "path": "submissions/week-16/tests/deployment-checklist.md",
+      "bytes": 1741,
+      "sha256": "d8d94ac8402ad6bf211ccc7e30cbd8b508afb8fa76bd74bb43632401d71a3f37",
+      "lines": 18
+    },
+    {
+      "path": "submissions/week-16/tests/environment-comparison.md",
+      "bytes": 1880,
+      "sha256": "acd240da5370689ee134cefb8bb1ed0621ecadaf4ee2377e6c85ba5057d834b2",
+      "lines": 15
+    },
+    {
+      "path": "submissions/week-16/tests/failure-recovery.json",
+      "bytes": 882,
+      "sha256": "6a52c3398fee34c7c6caee80fb935d80788992b7b4fb91cf89635306c7840c40",
+      "lines": 34
+    },
+    {
+      "path": "submissions/week-16/tests/monitoring-map.md",
+      "bytes": 2339,
+      "sha256": "78330f2301d22941b44543c2034185e8bc93edba7b155c793d18a0c5181aa605",
+      "lines": 16
+    },
+    {
+      "path": "submissions/week-16/tests/performance-initial-localhost-raw.csv",
+      "bytes": 26920,
+      "sha256": "dd54c2c327e4eef672e97b9e71f8bd8f9bc4f5584e1896b7912695a0a1d65e38"
+    },
+    {
+      "path": "submissions/week-16/tests/performance-initial-localhost.json",
+      "bytes": 1562,
+      "sha256": "b8f2de735f44f8d3052b0d835359dafb129f1c1d7b2e2bfe5b12efd7ee381e85",
+      "lines": 50
+    },
+    {
+      "path": "submissions/week-16/tests/performance-raw.csv",
+      "bytes": 26850,
+      "sha256": "ee1b0269514bd86f652d5f222d1cdc71853f3c9bb4146677849dd03cae8b70a2"
+    },
+    {
+      "path": "submissions/week-16/tests/performance-summary.json",
+      "bytes": 1554,
+      "sha256": "2571bf89fe6e56117be871c38a4d99ab5e9e0506c3b035627c58616e0465572b",
+      "lines": 50
+    },
+    {
+      "path": "submissions/week-16/tests/phpunit-results.xml",
+      "bytes": 9326,
+      "sha256": "37c007d42c8e9acc1c1d3a19fd7799216222ce7ab64466c6726febfe868a3eca",
+      "lines": 46
+    },
+    {
+      "path": "submissions/week-16/tests/resource-samples-initial-localhost.json",
+      "bytes": 92529,
+      "sha256": "de98737f900629bdfb12063ec29be079cae45754dcc63586b70324de25f87d79",
+      "lines": 3782
+    },
+    {
+      "path": "submissions/week-16/tests/resource-samples.json",
+      "bytes": 32955,
+      "sha256": "a6e4cd2432db9aadae6a972c7e61f69bb95d57e0a356439fa4bda0c1ce2d2cc3",
+      "lines": 1346
+    },
+    {
+      "path": "submissions/week-16/tests/rollback-plan.md",
+      "bytes": 2243,
+      "sha256": "152c20d0872027a8e4e28023a94c6acd84afe5a6ba76b7d3cd84a64df5e14064",
+      "lines": 24
+    },
+    {
+      "path": "submissions/week-16/tests/run_week16_evaluation.py",
+      "bytes": 13624,
+      "sha256": "d8d097ea317a01c2b9a799b087fb2e25f3a433ee7941422bf8e2daafb33776f2",
+      "lines": 387
+    },
+    {
+      "path": "submissions/week-16/tests/workload-models.md",
+      "bytes": 3981,
+      "sha256": "fc1328a2a509a049b7397172089d3760300f92193aa78dd4b6b41bfb444d4598",
+      "lines": 52
+    },
+    {
+      "path": "submissions/week-17/EVIDENCE_INDEX.md",
+      "bytes": 3032,
+      "sha256": "4e2d168896f7370cb88a9807d1ecfb1e49d848ac9e432df7aeb167dcc432be1f",
+      "lines": 31
+    },
+    {
+      "path": "submissions/week-17/SUBMISSION_CHECKLIST.md",
+      "bytes": 4589,
+      "sha256": "5f8f295b75a92c371fe05b93e6ce45dc3f5a1b229e5996accff47f472ad67bd7",
+      "lines": 41
+    },
+    {
+      "path": "submissions/week-17/SUBMISSION_CONTENTS.md",
+      "bytes": 1463,
+      "sha256": "d153ec2f2575289b5fd5622a2f115c282de4ef5c043eb4a36d145c6b2b3af7a0",
+      "lines": 26
+    },
+    {
+      "path": "submissions/week-17/diagrams/final-architecture.json",
+      "bytes": 1596,
+      "sha256": "e2e6b02935b468e207c5174d5bb74531dc2e8327f85ad801f2b865d4cfac0e3f",
+      "lines": 16
+    },
+    {
+      "path": "submissions/week-17/diagrams/final-architecture.mmd",
+      "bytes": 1280,
+      "sha256": "e8b4a229242c4cd7d8de981f2d182c441bbfab6c3ac8c9046c7230185948072f",
+      "lines": 39
+    },
+    {
+      "path": "submissions/week-17/diagrams/final-data-flow.json",
+      "bytes": 1759,
+      "sha256": "cf37d51613ab73c5d106939336efdf940c3b24ca68a72c0ffef5455c28b13195",
+      "lines": 16
+    },
+    {
+      "path": "submissions/week-17/diagrams/final-data-flow.mmd",
+      "bytes": 1452,
+      "sha256": "501d886e6a2d7b06351fe3cc1ffd7174bd834685f3025ecb7da371e369b9cf34",
+      "lines": 33
+    },
+    {
+      "path": "submissions/week-17/logs/artifact-validation.txt",
+      "bytes": 1855,
+      "sha256": "88e3709cb4d8c424ac4b1faaedebe5e057664fbf85f67cadc54114944c018bef",
+      "lines": 22
+    },
+    {
+      "path": "submissions/week-17/logs/backend-tests.txt",
+      "bytes": 3614,
+      "sha256": "d9be46cc7c96f53c18166c0f5d07af4a6acb53d2988253d7cdd39973409990c8",
+      "lines": 41
+    },
+    {
+      "path": "submissions/week-17/logs/flutter-analysis.txt",
+      "bytes": 501,
+      "sha256": "652e0f667b7bb6b2c3c02015c42e0a860c7ad483a753cf7f8432e7431c7e88bf",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-17/logs/flutter-build.txt",
+      "bytes": 1205,
+      "sha256": "81e370081aa0e2788e35a543bffeb8e372c2e654bf5cb69575efdb98faa56b92",
+      "lines": 17
+    },
+    {
+      "path": "submissions/week-17/logs/flutter-tests.txt",
+      "bytes": 3778,
+      "sha256": "6ad95840b1bb9ddf3d27f62b4b7e95b0fa4fe80404c11194a53ef87ef64565b6",
+      "lines": 35
+    },
+    {
+      "path": "submissions/week-17/logs/initial-failure-and-recovery.md",
+      "bytes": 1636,
+      "sha256": "e47d822135368ea7aa58e49c2f09de418a5acedcf71dbe28bba105ce27b3f776",
+      "lines": 23
+    },
+    {
+      "path": "submissions/week-17/logs/openapi-verification.txt",
+      "bytes": 138,
+      "sha256": "d7dc411ed8b64e8e72a11432de33b544f0ce7e0c93149a38892ea726d4a4e749",
+      "lines": 4
+    },
+    {
+      "path": "submissions/week-17/logs/uat-cors-retest-headers.txt",
+      "bytes": 472,
+      "sha256": "c730921bc680ab680993532bc9d0ff25a6507b0e02aa7e0cf0a1ac343eacd0ef",
+      "lines": 13
+    },
+    {
+      "path": "submissions/week-17/reports/AS3-advanced-technical-solution.docx",
+      "bytes": 41132,
+      "sha256": "df677c40b34e55bd4681d168a73a15dfc156bdcc77b675cef9fcc063baabc635",
+      "archive_error": null,
+      "text_characters": 6119
+    },
+    {
+      "path": "submissions/week-17/reports/AS3-advanced-technical-solution.md",
+      "bytes": 6202,
+      "sha256": "7161075ce87c20badff7c5b7655acd31499cb0ab8b640604ea13ad80547da5c6",
+      "lines": 53
+    },
+    {
+      "path": "submissions/week-17/reports/AS3-advanced-technical-solution.pdf",
+      "bytes": 92478,
+      "sha256": "43afac79f266060b8d11daa9a0fe56b298d58fdeb3d7c5fbf9561c240e93ae80",
+      "pages": 2,
+      "text_characters": 6368
+    },
+    {
+      "path": "submissions/week-17/reports/SA9-integration-solution-evaluation.docx",
+      "bytes": 40299,
+      "sha256": "e31f1d19114ca905c53ff7250e7ef36a43b166d0e1c08961ae393e4660e32b43",
+      "archive_error": null,
+      "text_characters": 4443
+    },
+    {
+      "path": "submissions/week-17/reports/SA9-integration-solution-evaluation.md",
+      "bytes": 4494,
+      "sha256": "ab75d6ef0f289390b8bbf35471cfeade39865f5cb4c73437bfb9b1ac44825ed7",
+      "lines": 34
+    },
+    {
+      "path": "submissions/week-17/reports/SA9-integration-solution-evaluation.pdf",
+      "bytes": 73576,
+      "sha256": "8a79d838c672f566450d5146e5b7ed51d4fa0f493bdf92e0de6a2d5d0ec45cb0",
+      "pages": 1,
+      "text_characters": 4580
+    },
+    {
+      "path": "submissions/week-17/reports/activity-1-uat-acceptance.docx",
+      "bytes": 40796,
+      "sha256": "29e351f07cfbe6a2abdeee4e1307647eed42085606fd592f9ef77c88b2167005",
+      "archive_error": null,
+      "text_characters": 4168
+    },
+    {
+      "path": "submissions/week-17/reports/activity-1-uat-acceptance.md",
+      "bytes": 4336,
+      "sha256": "39349d4b19e4c01b04dd2313fe58365078da544f385f78583d78c39bdf2010dd",
+      "lines": 46
+    },
+    {
+      "path": "submissions/week-17/reports/activity-1-uat-acceptance.pdf",
+      "bytes": 114728,
+      "sha256": "c2d17099b1ee022b5afbd51c525614ad2f0e5d3ceb786de0b593175b9229a49e",
+      "pages": 2,
+      "text_characters": 4409
+    },
+    {
+      "path": "submissions/week-17/reports/architecture-decision-record.docx",
+      "bytes": 41522,
+      "sha256": "3ab5cd47b8425b25336dbb1f9764eae2cc758c591bd1e2aed8eda7dc5fe0efe8",
+      "archive_error": null,
+      "text_characters": 4927
+    },
+    {
+      "path": "submissions/week-17/reports/architecture-decision-record.md",
+      "bytes": 5263,
+      "sha256": "307c3d0e2ffe380d7e86a27693f8c1ab769ff98aefac14409e2a0fa1743cf236",
+      "lines": 63
+    },
+    {
+      "path": "submissions/week-17/reports/architecture-decision-record.pdf",
+      "bytes": 137354,
+      "sha256": "9be0d427168bb25ae5233eed0630c249ac5964f123dd843b013a4f411161c63b",
+      "pages": 2,
+      "text_characters": 5169
+    },
+    {
+      "path": "submissions/week-17/reports/evaluation-matrix.docx",
+      "bytes": 40694,
+      "sha256": "4757ac7f8b6f91b848170aa76fc8df8cce19645bc8edb6b61c84100a833bae04",
+      "archive_error": null,
+      "text_characters": 3591
+    },
+    {
+      "path": "submissions/week-17/reports/evaluation-matrix.md",
+      "bytes": 3777,
+      "sha256": "147ae1364f6c50fb360d51344305276cdeaa95a023296bab7523afdaa8c50467",
+      "lines": 26
+    },
+    {
+      "path": "submissions/week-17/reports/evaluation-matrix.pdf",
+      "bytes": 116338,
+      "sha256": "17a7e09cffe14acf1c3f1fc8822e0b6fe0f9cb9746a018ea4b9c0c784cbaf9af",
+      "pages": 1,
+      "text_characters": 3726
+    },
+    {
+      "path": "submissions/week-17/reports/reflection-preparation.docx",
+      "bytes": 39197,
+      "sha256": "19c3a49a2087b37d5dcfc1ce828aab7d34d846ef6fe739933b5fd52c949c59b5",
+      "archive_error": null,
+      "text_characters": 1963
+    },
+    {
+      "path": "submissions/week-17/reports/reflection-preparation.md",
+      "bytes": 1978,
+      "sha256": "4c7bc25808ffa54b72f4c0ace48e5ff47dd603b5be3e09d276e96d8376d54da6",
+      "lines": 11
+    },
+    {
+      "path": "submissions/week-17/reports/reflection-preparation.pdf",
+      "bytes": 52613,
+      "sha256": "7db8aab204ab045c7e0049d83c401753d05a10c4b6c45e14b724ce5675732cce",
+      "pages": 1,
+      "text_characters": 2070
+    },
+    {
+      "path": "submissions/week-17/reports/uat-plan.docx",
+      "bytes": 41108,
+      "sha256": "68fae6e37276325b74b0f044651f95ddd70f9131e91d5cc6c4b8468e0540101b",
+      "archive_error": null,
+      "text_characters": 4997
+    },
+    {
+      "path": "submissions/week-17/reports/uat-plan.pdf",
+      "bytes": 121726,
+      "sha256": "f7e34c9335c5d17b4b75bbc2e06933df96f0000c338fce5adc87ab29a1fb9ff1",
+      "pages": 2,
+      "text_characters": 5282
+    },
+    {
+      "path": "submissions/week-17/reports/uat-session-record.docx",
+      "bytes": 41814,
+      "sha256": "58a56e2b73c4ea48f21584a91864c057ffa4c92cb7451232b93eaa5e85e8b4c8",
+      "archive_error": null,
+      "text_characters": 6075
+    },
+    {
+      "path": "submissions/week-17/reports/uat-session-record.pdf",
+      "bytes": 167657,
+      "sha256": "51404d1a899074a755ddffed6874d3b2d520888050212c06491657fd1455b8e6",
+      "pages": 2,
+      "text_characters": 6479
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/SCREENSHOT_METADATA.md",
+      "bytes": 2377,
+      "sha256": "b3a685533c34201e72cf661adaa1f8ce3aa633ed6e4fb537fafda68f22f8713a",
+      "lines": 29
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-01-login-page.png",
+      "bytes": 30344,
+      "sha256": "bf0b4ecd4e57d4ec4306cae6bb5ed7efc2abf04a3191e836c67c53c2f75e3f7b",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-02-validation-errors.png",
+      "bytes": 33082,
+      "sha256": "c69aa2dcf3e887f73bab4064768c218010804db77e5d8b175cf1a6debed879f9",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-03-student-dashboard.png",
+      "bytes": 105279,
+      "sha256": "ee5478a610b62769bf5f43685542e8ec4f2f2f9469be8be855f7ded62fc2ea02",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-04-request-validation.png",
+      "bytes": 69034,
+      "sha256": "b775d43091838cb00c06e3bdd6f98c2434198a845de2995f11be9969aa7d54af",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-05-defect-dialog-lifecycle.png",
+      "bytes": 18604,
+      "sha256": "bbafa1f0e0ca055e970d76983d66c760e78d38846b26e030b5d77384d8d95b5b",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-06-request-created-retest.png",
+      "bytes": 106767,
+      "sha256": "379c16442688ae9a5a7d361256312f6052166845fe964b2a9c4141f5ff6eb313",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-07-adviser-request-review.png",
+      "bytes": 106171,
+      "sha256": "9bb9403182ab425e4e05958928c3580c1d65e08695de11b6f68544f2d0eb0e3c",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-08-adviser-confirmed.png",
+      "bytes": 102070,
+      "sha256": "ba7315d521b93b047064925e03c88c633e984c6aa8489f2997321573be10c961",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-09-action-item-saved.png",
+      "bytes": 98884,
+      "sha256": "62e5260c3078d3735d6e96960411e3d3500f6a4c0701041b7ecdd37ea0c24adc",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-10-consultation-completed.png",
+      "bytes": 97134,
+      "sha256": "a76016f1c2f5fc56a007e7bbe51fb089f0cdad5fdce85312182fcad60393516d",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-11-student-follow-up-open.png",
+      "bytes": 108748,
+      "sha256": "27ae02883c6da86a6c9a9ba7180a6af43a35e531e3d232370734922d2bc85cd6",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-12-follow-up-completed.png",
+      "bytes": 107236,
+      "sha256": "18d82972a80c43932434f6cf4b43293aa4edd91a88814a495113a241e33ad923",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-13-narrow-layout.png",
+      "bytes": 48095,
+      "sha256": "92c8120efca552431f62035dfd8f868aca5fa135c3cda0c85d50c413ade8dc3d",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-14-invalid-sign-in.png",
+      "bytes": 38033,
+      "sha256": "fba05b7030f580762cbab851f9268c99d609adbce6e67835d473c452df40607f",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-15-panel-read-only.png",
+      "bytes": 103002,
+      "sha256": "9d720f37af7cbe44a91bdaec09cdfc0f2824912dc9ee7d0f09c77f896bf80813",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-16-coordinator-overview.png",
+      "bytes": 110452,
+      "sha256": "35e46288f555db0cff190fc73fc104d8e8e151831e83230cbd39f6f4502533eb",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-17-automation-summary.png",
+      "bytes": 65411,
+      "sha256": "1c5bc40d62f33b6a7952a7235c6f0ea7a377a9d55d55a80d3820ec98d10bf23f",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-18-automation-delivery-records.png",
+      "bytes": 64693,
+      "sha256": "1e333dad2307d7731b23a7c5048207e6778f5e4e6601360b68f17e2fa429769a",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/screenshots/app/W17-APP-19-manual-review-records.png",
+      "bytes": 63104,
+      "sha256": "69ebdf37298330d42a2c08546f6d97daa3bb9cf0ad3521eff96dccf7b7d17227",
+      "image_verified": true
+    },
+    {
+      "path": "submissions/week-17/source/MANIFEST.md",
+      "bytes": 1142,
+      "sha256": "ee361d97f75bea47799ba34114a9f1bf5c7d7189745c7806cc91e384229857b0",
+      "lines": 7
+    },
+    {
+      "path": "submissions/week-17/tests/build-reports.py",
+      "bytes": 2712,
+      "sha256": "567a9c8ffae07e47a81b29198318fe5335b97f2779be89cc39be84f1aea6d056",
+      "lines": 72
+    },
+    {
+      "path": "submissions/week-17/tests/technical-dry-run.md",
+      "bytes": 1172,
+      "sha256": "58dad16120fbfb5302af663e3cd47c9358933a3b96591e868b3ff95e3e5bddc0",
+      "lines": 14
+    },
+    {
+      "path": "submissions/week-17/tests/uat-plan.md",
+      "bytes": 5138,
+      "sha256": "97725860e28bd2676360968861a93ca46a860c41c01a6e59b12c8005ad0718c3",
+      "lines": 36
+    },
+    {
+      "path": "submissions/week-17/tests/uat-retest-record.md",
+      "bytes": 1704,
+      "sha256": "12ca5b20e17663aee9f0a52db72a1bc180981d717d8ecdb0e9031404d8ab0ff4",
+      "lines": 12
+    },
+    {
+      "path": "submissions/week-17/tests/uat-session-record.md",
+      "bytes": 6407,
+      "sha256": "812526542997c62fec20a7ffdd109fdbac2b552527f321f1b7146e727b92c3df",
+      "lines": 57
+    },
+    {
+      "path": "submissions/week-17/tests/verify_week17.py",
+      "bytes": 1327,
+      "sha256": "7f976e08e6237ce4bcb8fdc268254609d9ceef9234941b362a165f50721ee52b",
+      "lines": 33
+    }
+  ],
+  "prior_pending_summary": {
+    "submissions/week-13/EVIDENCE_INDEX.md": [
+      "| REL-01 | logs/controlled-delivery.json | Captured 2026-11-08T18:09:45+08:00; 190.52 real seconds; success 1 attempt; transient 2; permanent manual_review 1; persistent timeout manual_review 3; two receipts, seven attempts, no pending events |",
+      "| AUTO-01 | logs/four-automation-triggers.json; logs/four-automation-command.txt | Actual 18:16:53 Manila run: all four automation kinds; repeated scans stayed at nine total outbox events; five due deliveries in 31.14ms; no pending, two previously retained manual-review events. Small-fixture timing, not capacity benchmark |",
+      "| APP-QA | screenshots/PENDING_CAPTURES.md | Complete capture record and boundary: screenshots establish visible states; API/tests/logs establish behavior. Manual Tab-order and browser-console checks were not independently recorded |"
+    ],
+    "submissions/week-13/SUBMISSION_CHECKLIST.md": [
+      "| AS-25B | Portfolio/viva (25%): decisions/diagram/tests/limits/maintenance and oral explanation | SA7; viva prep (actual oral pending) |",
+      "| R5 | Professional defense: requirements \u2192 alternatives \u2192 evidence \u2192 limitations | preparation; real defense pending |",
+      "| F2 | Hardest failure/limitation to reproduce; improve test design | student-reviewed reflection explains test-clock/session-expiry failure and improvement |",
+      "| T5 | Coordinator metrics show pending/manual/delivered/attempt counts; command timing and fixture records evaluated in SA7. Operator alert thresholds documented, no independent alert service or production SLI claim |",
+      "| H1.7, H2.7, H3.7, WEB | Implemented and widget-tested; APP-00\u2013APP-08 show actual login, connected success, role actions, validation, manual review, desktop, tablet and narrow layouts. Manual Tab-order/browser-console inspection was not independently recorded and is stated as a limitation |"
+    ],
+    "submissions/week-14/EVIDENCE_INDEX.md": [
+      "## Evidence limitations"
+    ],
+    "submissions/week-14/SUBMISSION_CHECKLIST.md": [
+      "Status values are **verified** or **pending external action**. Evidence dates use the actual Asia/Manila execution date. The historical 2026-11-06 deadline is not used as a completion date.",
+      "| Updated README, decision record, diagrams, limitations, and recovery | shared and Week 14 documentation | verified |",
+      "| SA8 | Threat summary, protection matrix/data flow, rationale/misuse warnings, crypto design, key lifecycle, evidence, limitations, decision record | verified |",
+      "| IA5 | Working sender/receiver build, code excerpts, configuration example, normal/adverse tests, recovery, limitations | verified |",
+      "| Professional defense | Evidence-linked decision and limitation notes; actual viva remains external | pending external action |",
+      "| Technical portfolio 25 percent | Reports, diagrams, evidence index, limitations, maintenance notes | verified |",
+      "| Oral reproduction, instructor marks, and any prescribed acknowledgment | User/instructor action; never fabricated | pending external action |"
+    ],
+    "submissions/week-15/EVIDENCE_INDEX.md": [
+      "## Provenance and limitations"
+    ],
+    "submissions/week-15/SUBMISSION_CHECKLIST.md": [
+      "Status legend: **verified** means supported by executed evidence; **prepared** means the artifact is complete but instructor acceptance is external; **pending** means an external/user action remains.",
+      "| Desktop, tablet, narrow layout; labels/focus/contrast/feedback | verified for tested browser/widget scope | Flutter tests and APP-01\u201304; cross-browser/AT remains pending |",
+      "| Professional reporting, limitations and recommendations | prepared | IA6 and activity reports; evidence index |",
+      "| Source snapshot/ZIP bound to confirmed Week 15 commit/tag | pending | regenerate after user commits; see `source/MANIFEST.md` |",
+      "| Instructor template/AI wording, marking, oral explanation or acceptance | pending external | no template/result was supplied or invented |",
+      "Conclusion: the controlled Week 15 technical scope is verified and the written artifacts are prepared. Submission provenance remains pending until the user creates the reviewed commits and confirms the final source revision; instructor evaluation remains external."
+    ],
+    "submissions/week-16/EVIDENCE_INDEX.md": [],
+    "submissions/week-16/SUBMISSION_CHECKLIST.md": [
+      "| Assessment: measurements, configuration, monitoring, recovery, rollback, limitations and readiness recommendation | `reports/week-16-deployment-evaluation.*` | Complete |",
+      "| Rubric: justified security and reliability with residual risk | evaluation and limitation records | Complete |",
+      "| Acknowledgment of AI, libraries and external sources according to institutional wording | report acknowledgment; exact instructor wording | Pending instructor wording |"
+    ],
+    "submissions/week-17/EVIDENCE_INDEX.md": [
+      "| W17-UAT-02 | `tests/uat-session-record.md` | Computer-assisted results plus Laurence's genuine typed Accept decision; institutional process-owner acceptance and UAT-06 remain pending |",
+      "| W17-EVAL-01 | `reports/evaluation-matrix.*` | Quality attributes linked to evidence and limitations |"
+    ],
+    "submissions/week-17/SUBMISSION_CHECKLIST.md": [
+      "| SA9 evaluation | `reports/SA9-integration-solution-evaluation.*` | Complete with student acceptance and external-authority limitation |",
+      "| AI and third-party acknowledgment | report acknowledgment | Present; instructor wording pending |",
+      "| Instructor marking, viva and production approval | external actions | Pending; not claimed |"
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "W18-APP-01",
+    "path": "screenshots/app/W18-APP-01-client-validation.png",
+    "saved_at_manila": "2026-12-01T20:43:37.180512+08:00",
+    "scenario": "Empty sign-in validation before API call",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-02",
+    "path": "screenshots/app/W18-APP-02-student-follow-up-desktop.png",
+    "saved_at_manila": "2026-12-01T20:45:25.258504+08:00",
+    "scenario": "Student desktop; API-created consultation #10 completed with done action",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-03",
+    "path": "screenshots/app/W18-APP-03-request-validation.png",
+    "saved_at_manila": "2026-12-01T20:45:30.641333+08:00",
+    "scenario": "Agenda validation in actual request dialog",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-04",
+    "path": "screenshots/app/W18-APP-04-browser-request-saved.png",
+    "saved_at_manila": "2026-12-01T20:45:50.521039+08:00",
+    "scenario": "Browser-created consultation #11 saved successfully",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-05",
+    "path": "screenshots/app/W18-APP-05-adviser-confirmed.png",
+    "saved_at_manila": "2026-12-01T20:46:20.262604+08:00",
+    "scenario": "Assigned adviser confirmation of #11",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-06",
+    "path": "screenshots/app/W18-APP-06-adviser-action-open.png",
+    "saved_at_manila": "2026-12-01T20:46:43.168524+08:00",
+    "scenario": "Adviser action saved and open for #11",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-07",
+    "path": "screenshots/app/W18-APP-07-follow-up-done.png",
+    "saved_at_manila": "2026-12-01T20:53:12.725817+08:00",
+    "scenario": "#11 meeting completed and owned follow-up done",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-08",
+    "path": "screenshots/app/W18-APP-08-tablet-layout.png",
+    "saved_at_manila": "2026-12-01T20:54:30.037582+08:00",
+    "scenario": "Authenticated tablet layout, 768x1024",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-09",
+    "path": "screenshots/app/W18-APP-09-narrow-layout.png",
+    "saved_at_manila": "2026-12-01T20:53:24.719947+08:00",
+    "scenario": "Authenticated narrow layout, 390x844",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-10",
+    "path": "screenshots/app/W18-APP-10-panel-read-only.png",
+    "saved_at_manila": "2026-12-01T20:53:44.510138+08:00",
+    "scenario": "Assigned panel reads #11 without mutation controls",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-11",
+    "path": "screenshots/app/W18-APP-11-automation-retry-manual-review.png",
+    "saved_at_manila": "2026-12-01T20:54:02.159291+08:00",
+    "scenario": "Delivered records: transient attempt2 and four automation kinds; manual rows above viewport",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-12",
+    "path": "screenshots/app/W18-APP-12-coordinator-manual-review.png",
+    "saved_at_manila": "2026-12-01T20:54:08.053370+08:00",
+    "scenario": "Coordinator metrics and permanent/exhausted manual-review records; no human resolution executed",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-13",
+    "path": "screenshots/app/W18-APP-13-simulated-updates.png",
+    "saved_at_manila": "2026-12-01T20:54:35.045922+08:00",
+    "scenario": "Student-visible simulated progress/deadline receipts",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-14",
+    "path": "screenshots/app/W18-APP-14-network-failure.png",
+    "saved_at_manila": "2026-12-01T21:00:17.161484+08:00",
+    "scenario": "Controlled stopped-API network failure; actionable feedback",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-15",
+    "path": "screenshots/app/W18-APP-15-timeout-feedback.png",
+    "saved_at_manila": "2026-12-01T21:00:46.805700+08:00",
+    "scenario": "Unreachable-database fixture; bounded client timeout feedback",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-16",
+    "path": "screenshots/app/W18-APP-16-safe-server-error.png",
+    "saved_at_manila": "2026-12-01T21:01:29.470831+08:00",
+    "scenario": "Missing-schema fixture; safe server error with correlation ID; no details exposed",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-APP-17",
+    "path": "screenshots/app/W18-APP-17-browser-recovered.png",
+    "saved_at_manila": "2026-12-01T21:01:57.132188+08:00",
+    "scenario": "Normal API restored; student dashboard usable after failure",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-SRC-01",
+    "path": "screenshots/source/W18-SRC-01-automation-trigger-source.png",
+    "saved_at_manila": "2026-12-01T20:57:08.047673+08:00",
+    "scenario": "Actual Automation.php source; no generated/mock screenshot",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  },
+  {
+    "id": "W18-SRC-02",
+    "path": "screenshots/source/W18-SRC-02-bounded-retry-source.png",
+    "saved_at_manila": "2026-12-01T20:57:13.667493+08:00",
+    "scenario": "Actual Automation.php source; no generated/mock screenshot",
+    "build": "Week18 working tree based on a63da6e; banner polish; source hash manifest",
+    "capture": "Actual browser screenshot; saved time is capture completion; no image editing"
+  }
+]

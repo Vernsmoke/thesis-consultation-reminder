@@ -1,0 +1,34 @@
+{
+  "predicted": {
+    "liveness": 200,
+    "readiness": 503,
+    "main_environment_after_fixture": 200
+  },
+  "started_at": "2026-12-01T20:48:05.834715+08:00",
+  "fixture": "isolated Laravel process with unreachable DB port 65530",
+  "actual": {
+    "liveness_status": 200,
+    "liveness_body_excerpt": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta nam",
+    "readiness_status": 503,
+    "readiness_body": {
+      "status": "not_ready",
+      "checks": {
+        "database": "down"
+      },
+      "duration_ms": 1020.68
+    }
+  },
+  "passed": true,
+  "completed_at": "2026-12-01T20:48:07.911968+08:00",
+  "main_environment_after_fixture": {
+    "status": 200,
+    "body": {
+      "status": "ready",
+      "checks": {
+        "database": "up"
+      },
+      "duration_ms": 10.39
+    }
+  },
+  "source": "Week18 working tree based on a63da6e; reuses isolated Week16 fixture without running its workloads or writing old outputs"
+}

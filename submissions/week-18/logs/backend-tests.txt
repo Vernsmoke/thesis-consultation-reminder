@@ -1,0 +1,41 @@
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true                                                                                            0.01s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response                                                                0.22s  
+  ✓ liveness endpoint does not disclose application details                                                      0.02s  
+  ✓ readiness endpoint reports database dependency                                                               0.10s  
+  ✓ readiness endpoint fails closed without database details                                                     0.07s  
+
+   PASS  Tests\Feature\SecureExchangeTest
+  ✓ authenticated envelope is accepted once by assigned adviser                                                  6.19s  
+  ✓ altered ciphertext and metadata are rejected without receipt                                                 0.07s  
+  ✓ expired envelope is rejected without decryption or receipt                                                   0.11s  
+  ✓ invalid and unauthorized requests fail safely                                                                0.14s  
+  ✓ wrong key and missing key fail then configuration recovers                                                   0.07s  
+  ✓ security logs exclude ciphertext and key material                                                            0.07s  
+
+   PASS  Tests\Feature\Week15HardeningTest
+  ✓ consultation collection has bounded pagination contract                                                      0.11s  
+  ✓ unauthorized secure receive is rejected before crypto details                                                0.04s  
+  ✓ api responses include browser hardening headers                                                              0.04s  
+
+   PASS  Tests\Feature\WorkflowTest
+  ✓ complete workflow and owner follow up                                                                        0.07s  
+  ✓ invalid missing and past schedule                                                                            0.05s  
+  ✓ unauthenticated expired and wrong credentials                                                                0.05s  
+  ✓ forbidden roles and other owner                                                                              0.07s  
+  ✓ duplicate key and payload conflict                                                                           0.07s  
+  ✓ missing entity invalid transition and role selection                                                         0.07s  
+  ✓ success and duplicate worker no duplicate receipt                                                            0.07s  
+  ✓ transient failure backoff then recovery                                                                      0.07s  
+  ✓ permanent failure manual handling without resend                                                             0.05s  
+  ✓ exhausted timeout stops after three attempts                                                                 0.05s  
+  ✓ scans cover four automations and are idempotent                                                              0.09s  
+  ✓ cancelled reminder is superseded                                                                             0.07s  
+  ✓ transaction rolls back receipt if delivery crashes                                                           0.07s  
+
+  Tests:    27 passed (238 assertions)
+  Duration: 8.33s
+
