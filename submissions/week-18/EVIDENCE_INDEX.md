@@ -47,3 +47,8 @@ Capture completion times and exact paths are recorded in screenshots/SCREENSHOT_
 ## Backup and limits
 
 Use the E3 PDF, PNG files and JSON/logs offline; state their date/build if the live environment fails. Backup files are packaged locally; transfer to a second device has not been performed. The technical browser run is automation, not student oral practice, UAT by new stakeholders or an examination. No real email/SMS, production identity, institutional acceptance, restored database backup or peak-readiness improvement is claimed.
+
+
+## User manual addendum
+
+W18-MANUAL: manual/Thesis-Consultation-Reminder-System-User-Manual.docx and matching PDF. Prepared 2 December 2026 for released v6.0.0. All 16 pages visually inspected; 11 original embedded images retain 1 December capture dates. See manual/coverage.json, screenshot-register.json and artifact-qa.json. Documentation-only addition after release; no new execution or assessment claim.

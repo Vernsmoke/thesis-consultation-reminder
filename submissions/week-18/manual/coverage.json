@@ -1,0 +1,31 @@
+{
+  "prepared_at": "2026-12-02T03:29:01.037572+08:00",
+  "application_tag": "v6.0.0",
+  "manual_version": "1.0",
+  "sections": [
+    "Roles and workspace",
+    "Sign in and sign out",
+    "Request a consultation and enter time",
+    "Read consultation status",
+    "Confirm or close a meeting",
+    "Add an action item",
+    "Complete follow up",
+    "Review as a panel member",
+    "Handle coordinator alerts",
+    "Read reminders and progress updates",
+    "Exchange a protected consultation record",
+    "Use a narrow or tablet screen",
+    "Troubleshoot common problems",
+    "Get help and use the daily checklist",
+    "Screenshot and version reference"
+  ],
+  "figures": 11,
+  "source_head_at_authoring": "7ba511327d599c5d53985b1dc3dd119f16599576",
+  "roles": [
+    "student",
+    "adviser",
+    "panel",
+    "coordinator"
+  ],
+  "git_mutations": false
+}

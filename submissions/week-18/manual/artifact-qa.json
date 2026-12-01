@@ -1,0 +1,33 @@
+{
+  "verified_at": "2026-12-02T03:30:12.155998+08:00",
+  "passed": true,
+  "checks": {
+    "page_count": true,
+    "no_blank_pages": true,
+    "contents_page_numbers": true,
+    "figure_count": true,
+    "screenshots_original_hashes": true,
+    "docx_crc": true,
+    "embedded_original_images": true,
+    "image_alt_text": true,
+    "no_title_border": true,
+    "no_private_secret_values": true,
+    "all_pages_visually_reviewed": true
+  },
+  "pages": 16,
+  "screenshots": 11,
+  "manual_visual_review": "Inspected all 16 final page PNGs at full resolution; checked title, navigation, task steps, tables, screenshot legibility, captions, page flow, headers and footers; corrected inherited title border, figure reference and extra page before final rendering.",
+  "rendering": "Installed LibreOffice used under the user-approved exception; packaged DOCX renderer exported the matching PDF.",
+  "files": [
+    {
+      "name": "Thesis-Consultation-Reminder-System-User-Manual.docx",
+      "sha256": "35e476386bcab920859198e240d0bf13d2559ded0e6e4af64549f706661680ea",
+      "bytes": 557523
+    },
+    {
+      "name": "Thesis-Consultation-Reminder-System-User-Manual.pdf",
+      "sha256": "5b7ce0b570a3c334374b63e5a96f0e2d5e8b3908a6ebd5bdf11489c0cf45a96e",
+      "bytes": 958671
+    }
+  ]
+}

@@ -1,5 +1,14 @@
 # Project Status
 
+## Illustrated user manual addendum 2026 12 02
+
+- Created the requested complete manual at submissions/week-18/manual/Thesis-Consultation-Reminder-System-User-Manual.docx and matching PDF: 16 pages with 11 actual embedded application captures.
+- Covers all four roles, sign-in/out, UTC time input and Manila display, request/status/confirmation/cancellation/completion, action creation/follow-up, panel reading, coordinator handling, all notification kinds, secure exchange, responsive use, troubleshooting, help and daily checks.
+- Cross-checked instructions against Flutter/API/configuration and visually inspected all 16 final pages. Contents page numbers, image hashes/alt text, document structure and exact private-secret exclusion checks passed. See manual/artifact-qa.json, coverage.json and screenshot-register.json.
+- Screens retain genuine 1 December capture dates; manual prepared 2 December. No new browser execution is claimed. User explicitly authorized committing and pushing the manual addendum. The manual and supporting records are included in the same documentation commit as this status update. No application change, tag movement or historical release-archive replacement is involved. Submit the standalone manual alongside the published portfolio.
+
+
+
 ## Published Week 18 update — 2026-12-02
 
 - The user explicitly authorized agent Git operations by asking to push. Four reviewed groups were committed as `cac35b4`, `3d8a128`, `c8b63c5`, and `69aed39`.
