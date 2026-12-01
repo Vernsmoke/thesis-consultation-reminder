@@ -11,4 +11,4 @@ This is developer verification, not stakeholder UAT. It confirms that the prepar
 | Dependency failure/recovery | Readiness fails safe then recovers | Week 16 isolated fixture | 503 under 5 s then 200 |
 | Documentation contract | OpenAPI includes every `routes/api.php` operation | `verify_week17.py` | No missing method/path |
 
-Participant usability opinions, acceptance, comments, and signatures remain pending.
+The dry run itself did not collect live participant opinions. Laurence later reviewed the preserved evidence and electronically acknowledged Accept as the student tester on 2026-12-01. No third-party signature or institutional acceptance is claimed.

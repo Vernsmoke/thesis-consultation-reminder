@@ -1,6 +1,6 @@
 # AS3 Integrated Advanced Technical Solution Report
 
-**Student:** Laurence Matthew B Manuel | **Section:** BSIT 3A | **Project:** Project 29 Thesis Consultation Reminder System | **Milestone:** v5.0.0 candidate | **Updated:** 1 December 2026 Asia Manila
+**Student:** Laurence Matthew B Manuel | **Section:** BSIT 3A | **Project:** Project 29 Thesis Consultation Reminder System | **Milestone:** v5.0.0 | **Updated:** 1 December 2026 Asia Manila
 
 ## Final architecture recommendation
 
@@ -22,7 +22,7 @@ Laravel and Flutter regression suites cover normal, invalid, boundary, authentic
 
 ## UAT, findings, and change control
 
-The UAT packet separates participant judgment from technical verification. The computer-assisted run exercised the controlled workflow and preserved 19 app screenshots. It found two reproducible defects; both were fixed, covered by original-case retests, and followed by 27 Laravel tests/238 assertions and 23 Flutter tests. The authorized process owner alone accepts workflow fitness, so the acknowledgment remains blank pending the student's personal decision.
+The UAT packet separates participant judgment from technical verification. The computer-assisted run exercised the controlled workflow and preserved 19 app screenshots. It found two reproducible defects; both were fixed, covered by original-case retests, and followed by 27 Laravel tests/238 assertions and 23 Flutter tests. Laurence electronically acknowledged Accept as the student tester after reviewing the evidence. Institutional workflow fitness still requires a process-owner decision, and UAT-06 remains pending if a real coordinator resolution is required.
 
 Changes require a requirement, risk, affected interface/data, test plan, rollback action, approver, and release identifier. Existing tags must not be moved. Any schema change must include forward and rollback compatibility analysis. Broader deployment must preserve server-side authorization, idempotency, safe logs, bounded retries, and secret separation.
 
@@ -34,7 +34,7 @@ Recovery distinguishes process health from database readiness. Stop incoming wor
 
 ## Known limitations and residual risk
 
-**Human acceptance.** Human tester acknowledgment, stakeholder acceptance, instructor marking, and oral defense are pending.
+**Human acceptance.** Student-tester electronic acknowledgment is recorded. Adviser, panel, coordinator, institutional process-owner, instructor marking, and oral defense decisions are not claimed.
 
 **Capacity and recovery.** Peak throughput, endurance, network latency, multi-worker behavior, automated restart, alerts, and restore objectives are not satisfied or not measured.
 
@@ -46,7 +46,7 @@ Recovery distinguishes process health from database readiness. Stop incoming wor
 
 ## Conditional handover
 
-The repository, OpenAPI contract, setup guidance, tests, diagrams, decisions, evidence map, limitation register, maintenance schedule, and UAT packet are suitable for technical review. Handover is conditional until an authorized participant completes and acknowledges UAT and an institutional owner accepts the unresolved operational work. The system must remain a controlled educational prototype meanwhile.
+The repository, OpenAPI contract, setup guidance, tests, diagrams, decisions, evidence map, limitation register, maintenance schedule, and UAT packet are suitable for technical review. Student handover is acknowledged for the controlled educational prototype. Institutional handover remains conditional until an authorized coordinator/process owner resolves UAT-06 when required and an institutional owner accepts the unresolved operational work.
 
 ## Acknowledgment
 

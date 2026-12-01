@@ -9,3 +9,5 @@ frontend/build/
 frontend/.flutter-plugins-dependencies
 **/.DS_Store
 backend/tmp/
+submissions/*/tmp/
+submissions/*/tests/__pycache__/

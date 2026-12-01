@@ -15,8 +15,8 @@
 - Branch: `master`; HEAD and `origin/master` were confirmed at `7c5b3ce` before Week 17 work.
 - Verified Week 16 annotated tag `v4.0.0` remains at `a519377a9a32e969b4119f5d5c0dba404543cc7c` and was not moved.
 - Remote `origin` is `https://github.com/Vernsmoke/thesis-consultation-reminder.git`.
-- Week 17 was committed in four coherent work groups (`493cf96`, `8100c6a`, `3d5fbce`, and `e7bae7b`) plus status-only reconciliation, then pushed to `origin/master`; final local and remote branch hashes were verified equal.
-- `v5.0.0` is not yet created or verified. The exact user-owned commands are in `docs/week-17-git-commands.ps1`.
+- Week 17 was committed in four coherent work groups (`493cf96`, `8100c6a`, `3d5fbce`, and `e7bae7b`) plus status-only reconciliation and student-decision revision `eefc856`, then pushed to `origin/master`.
+- Annotated tag `v5.0.0` exists remotely: tag object `f1f893e9532114d10a511dd1beeff8c4e40c6309` dereferences to `eefc856e4c8afe38d4bbf2e7c467cd248e19b42b`. It must not be moved or recreated. Read-only verification commands are in `docs/week-17-git-commands.ps1`.
 - Unrelated untracked `docs/MAC_SETUP_CHECKLIST.md`, `prompts/week-18.md`, earlier temporary folders, generated caches and Week 17 render `tmp` folders were excluded from the Week 17 commits.
 
 ## Week 17 technical work completed
@@ -25,7 +25,7 @@
 - Added OpenAPI 3.1 documentation for all 11 API operations and a dependency-free route coverage verifier.
 - Added representative UAT scenarios for student, adviser, panel, coordinator, invalid input, unauthorized action, dependency failure/recovery and responsive keyboard use.
 - Defined measurable criteria, evidence, severity, decision authority, acceptance threshold, findings disposition and approved-fix retest gate.
-- Added the computer-assisted technical session record, 19 sanitized app screenshots, two finding/retest records, and a blank human acknowledgment. It intentionally contains no fabricated participant feedback, signature or acceptance.
+- Added the computer-assisted technical session record, 19 sanitized app screenshots, and two finding/retest records. Laurence later supplied a genuine typed Accept decision as the student tester; no handwritten signature or third-party feedback was fabricated.
 - Added final architecture and data-flow Mermaid source plus canonical JSON. Both imports passed static lint.
 - Compared the controlled modular monolith with a managed multi-worker staging topology using weighted criteria. Baseline UAT weighting selects the current architecture 440 to 345; capacity-heavy sensitivity weighting reverses the result 385 to 410.
 - Added the evidence-linked evaluation matrix, maintenance schedule, change control, recovery guidance and conditional handover.
@@ -49,21 +49,18 @@
 - Activity 1 measurable UAT criteria, authority, adverse case and interpretation.
 - Activity 2 architecture comparison, weighted scoring, sensitivity analysis, recommendation and review condition.
 - SA9 Integration Solution Evaluation and AS3 Integrated Advanced Technical Solution Report in Markdown, DOCX and PDF.
-- UAT plan, technical session record, retest record and blank human acknowledgment in Markdown, DOCX and PDF where applicable.
+- UAT plan, technical session record, retest record and genuine typed student acknowledgment in Markdown, DOCX and PDF where applicable.
 - Evaluation matrix and reflection preparation in Markdown, DOCX and PDF.
 - OpenAPI contract, repository/setup guidance, final diagrams, maintenance plan and conditional handover.
 - Repeatable verifier, real failure/recovery record, final regression/build logs, evidence index, submission checklist, contents list and source manifest.
 
 ## Pending external or user actions
 
-1. Laurence reviews the captured technical results and replies with one genuine decision: accept, accept with conditions, or reject. Any personal comment must come from Laurence.
-2. If required by the instructor, obtain approval for the plan/decision authority and have an authorized coordinator perform or approve UAT-06 resolution; do not infer that approval.
-3. Obtain a real signature or verifiable electronic acknowledgment only if the instructor requires it. Obtain consent before recording another participant.
-4. Confirm that `reports/reflection-preparation.*` represents the student's understanding; then finalize it as the personal reflection.
-5. After acknowledgment, create and push annotated tag `v5.0.0`; regenerate any tagged source/submission package and record hashes.
-6. Apply any instructor-prescribed template or AI acknowledgment wording and complete marking/oral assessment.
-7. Before broader use, verify multi-worker capacity, monitoring/alerts, supervised restart, encrypted backup restoration, endurance, institutional identity, privacy, certificate/secret lifecycle and real notification transport.
+1. If required by the instructor, obtain approval for the plan/decision authority and have an authorized coordinator perform or approve UAT-06 resolution; do not infer that approval.
+2. Obtain a handwritten signature only if the instructor requires one; the repository records Laurence's genuine typed electronic acknowledgment dated 2026-12-01.
+3. Apply any instructor-prescribed template or AI acknowledgment wording and complete marking/oral assessment.
+4. Before broader use, verify multi-worker capacity, monitoring/alerts, supervised restart, encrypted backup restoration, endurance, institutional identity, privacy, certificate/secret lifecycle and real notification transport.
 
 ## Next action
 
-The Week 17 technical portfolio, browser evidence, fixes, regressions and visual document QA are complete. The next required action is Laurence's genuine UAT acknowledgment (and UAT-06 coordinator authority if required). Do not create the v5.0.0 tag or begin Week 18 until the user supplies that decision or explicitly requests Week 18 under the documented condition.
+The Week 17 technical portfolio, browser evidence, fixes, regressions, student-tester acceptance, confirmed reflection, annotated tag and visual document QA are complete after reconciliation. Week 18 may begin when the user requests it. UAT-06 coordinator authority and institutional/production approvals remain explicitly outside the completed student milestone unless the instructor requires them.

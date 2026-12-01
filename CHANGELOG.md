@@ -7,7 +7,7 @@
 - Added the final evidence-linked evaluation, two-architecture comparison, weighted sensitivity analysis, editable architecture/data-flow diagrams, maintenance plan, conditional handover, SA9 and AS3 reports, and reflection preparation.
 - Preserved an initial unavailable-database dry-run condition and verified recovery through 27 passing Laravel tests, 238 assertions, 23 passing Flutter tests, clean analysis, and a successful web release build.
 - Completed a computer-assisted Week 17 browser run with 19 sanitized screenshots, fixed an explicit-origin CORS defect and a Flutter dialog lifecycle defect, and passed the original-case retests.
-- Preserved the Week 16 `v4.0.0` milestone and earlier evidence; real participant execution, acknowledgment, instructor decisions, and UAT-approved fixes remain pending rather than fabricated.
+- Preserved the Week 16 `v4.0.0` milestone and earlier evidence. Laurence later reviewed the controlled Week 17 results, electronically acknowledged Accept as the student tester, and confirmed the reflection. Adviser, panel, coordinator, institutional process-owner, instructor, and production decisions remain unclaimed rather than fabricated.
 
 ## Week 16 working tree - Performance reliability and deployment evaluation
 

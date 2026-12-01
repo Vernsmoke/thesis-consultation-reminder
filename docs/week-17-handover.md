@@ -2,7 +2,7 @@
 
 ## Supported handover scope
 
-The v5.0.0 candidate is a controlled local educational prototype for the bounded consultation request, confirmation, agenda, meeting status, action-item, follow-up, reminder, missed-session, deadline, progress-summary, and manual-review workflow. It is suitable for representative UAT on the verified single-machine environment. It is not approved for production, peak-deadline use, real student data, or live email/SMS.
+The `v5.0.0` milestone is a controlled local educational prototype for the bounded consultation request, confirmation, agenda, meeting status, action-item, follow-up, reminder, missed-session, deadline, progress-summary, and manual-review workflow. Laurence accepted the controlled results as the student tester. It is not institutionally approved for production, peak-deadline use, real student data, or live email/SMS.
 
 ## Setup and ownership
 
@@ -28,10 +28,11 @@ Every change must identify the requirement, risk, migration or rollback action, 
 - [x] Bounded source, nonsecret configuration example, API contract, tests, architecture, limits, and maintenance guidance prepared.
 - [x] Prior technical evidence links reconciled without rewriting older submissions.
 - [x] Controlled UAT packet, technical browser execution, screenshots, findings and retests recorded.
-- [ ] Approved representative participants and decision authorities confirmed by the instructor or assigned office.
-- [ ] Human tester reviews the technical run and records genuine personal observations.
+- [ ] External representative participants and institutional decision authorities confirmed if required by the instructor.
+- [x] Student tester reviewed the technical run and supplied a genuine typed Accept decision.
 - [x] Two technical-run findings dispositioned within implementation scope and retested.
-- [ ] UAT result acknowledged by actual participant/authority.
+- [x] Controlled student UAT acknowledged electronically by Laurence Matthew B Manuel.
+- [ ] UAT-06 resolved by a real authorized coordinator/process owner if required by the instructor.
 - [ ] Peak-capacity, backup restoration, production monitoring, certificate lifecycle, and privacy approvals completed.
 
-Handover remains conditional until the unchecked human and operational items are completed. The technical package is complete enough to proceed with Week 18 preparation only after the student explicitly accepts the Week 17 UAT result or records conditions.
+Student handover is complete for the controlled educational milestone. Institutional and production handover remain conditional until the unchecked external-authority and operational items are completed. The portfolio can proceed to Week 18 preparation while retaining these limitations.

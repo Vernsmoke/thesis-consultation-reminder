@@ -38,7 +38,14 @@ def build(source: Path) -> Path:
     properties = document.core_properties
     properties.subject = "PFEBSIT 002 Project 29 Week 17"
     properties.keywords = "Week 17, UAT, SA9, AS3, architecture, handover"
-    properties.comments = "Prepared from verified project evidence; human UAT remains explicitly pending."
+    properties.comments = "Prepared from verified project evidence; student acceptance is recorded separately from institutional approval."
+    if source.name == "reflection-preparation.md":
+        for section in document.sections:
+            for paragraph in section.footer.paragraphs:
+                if "REFLECTION PREPARATION" in paragraph.text:
+                    for run in paragraph.runs:
+                        if "REFLECTION PREPARATION" in run.text:
+                            run.text = run.text.replace("REFLECTION PREPARATION", "FINAL REFLECTION")
     if source.name in {"evaluation-matrix.md", "SA9-integration-solution-evaluation.md"}:
         document.styles["Normal"].font.size = Pt(10)
         for section in document.sections:
@@ -53,6 +60,7 @@ def build(source: Path) -> Path:
     if source.parent != REPORTS:
         destination = REPORTS / output.name
         shutil.copy2(output, destination)
+        output.unlink()
         output = destination
     return output
 

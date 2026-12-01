@@ -4,13 +4,10 @@
 # 3d5fbce test(week17): preserve UAT evidence and final portfolio
 # See `git log --oneline --decorate -8` for later reconciliation commits.
 
-# Run these release commands only after Laurence personally records an Accept or
-# Accept with conditions decision and confirms the final reflection wording.
+# The annotated milestone tag already exists and was pushed. Do not recreate,
+# delete, or move it. These read-only commands verify the recorded release.
 Set-Location 'C:\Users\Laure\Documents\ChatGPT\IPT'
 git status --short
-git tag -a v5.0.0 -m "Week 17: UAT documentation and final evaluation"
-git push origin v5.0.0
-
-# Verify the annotated tag without moving an existing milestone.
+git show --no-patch --decorate v5.0.0
 git ls-remote --tags origin v5.0.0
 git ls-remote --tags origin 'v5.0.0^{}'
