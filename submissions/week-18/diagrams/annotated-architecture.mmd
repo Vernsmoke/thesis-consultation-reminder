@@ -1,0 +1,15 @@
+flowchart LR
+  F["Flutter public client: validation and UI states"] -->|"untrusted input / session"| G["Loopback development or controlled HTTPS gateway"]
+  subgraph Server["Trusted local server boundary; operator owns services"]
+    G -->|"loopback HTTP"| A["Laravel: role, assignment, validation, idempotency"]
+    K["Ignored env / keyring; backend only"] --> A
+    A --> D[("MariaDB: workflow, unique keys, outbox, receipts")]
+    D --> W["Minute tick: batch 50; three total attempts"]
+    W -->|"simulated delivery transaction"| D
+    A --> L["Allowlisted correlation audit; no secrets"]
+    W --> L
+  end
+  W -->|"permanent or exhausted"| H["Coordinator manual decision; no auto resend"]
+  A -->|"safe error, 401/403/409/422"| F
+  D -.-> R["Failure fixture: up 200 / ready 503; restore then ready 200"]
+  H -.-> N["Institutional acceptance and real transport remain external"]

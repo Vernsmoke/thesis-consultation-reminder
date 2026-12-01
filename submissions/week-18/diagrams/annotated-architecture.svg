@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610">
+<rect width="1000" height="610" fill="white"/>
+<text x="35" y="38" font-family="Arial,sans-serif" font-size="22" fill="#172c39" font-weight="bold">Project 29: annotated architecture and defense boundaries</text>
+<text x="35" y="63" font-family="Arial,sans-serif" font-size="12" fill="#172c39" font-weight="normal">Week 18 working tree based on a63da6e; fictional data; controlled educational demonstration</text>
+<rect x="325" y="82" width="650" height="370" rx="10" fill="none" stroke="#6c8991" stroke-dasharray="5 4"/>
+<rect x="35" y="100" width="240" height="105" rx="8" fill="#eef4f3" stroke="#6c8991"/>
+<text x="47" y="123" font-family="Arial,sans-serif" font-size="13" fill="#172c39" font-weight="bold">1. Flutter Web public client</text>
+<text x="47" y="147" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Forms, labels and responsive states</text>
+<text x="47" y="165" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Session token in memory; no service key</text>
+<text x="47" y="183" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Untrusted input; server validates</text>
+<rect x="350" y="100" width="240" height="105" rx="8" fill="#eef4f3" stroke="#6c8991"/>
+<text x="362" y="123" font-family="Arial,sans-serif" font-size="13" fill="#172c39" font-weight="bold">2. Controlled transport</text>
+<text x="362" y="147" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Browser rehearsal: loopback HTTP</text>
+<text x="362" y="165" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Separate API verification: local HTTPS</text>
+<text x="362" y="183" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Gateway-to-API hop: loopback HTTP</text>
+<rect x="665" y="100" width="285" height="105" rx="8" fill="#eef4f3" stroke="#6c8991"/>
+<text x="677" y="123" font-family="Arial,sans-serif" font-size="13" fill="#172c39" font-weight="bold">3. Laravel trusted API</text>
+<text x="677" y="147" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Stored roles and assignment checks</text>
+<text x="677" y="165" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Validation, idempotency and safe errors</text>
+<text x="677" y="183" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">GCM envelope checks; backend-only keys</text>
+<rect x="665" y="320" width="285" height="105" rx="8" fill="#eef4f3" stroke="#6c8991"/>
+<text x="677" y="343" font-family="Arial,sans-serif" font-size="13" fill="#172c39" font-weight="bold">4. XAMPP MariaDB</text>
+<text x="677" y="367" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Consultations, actions, hashed sessions</text>
+<text x="677" y="385" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Unique event/request/message keys</text>
+<text x="677" y="403" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Outbox, receipts and safe audit trail</text>
+<rect x="350" y="320" width="240" height="105" rx="8" fill="#eef4f3" stroke="#6c8991"/>
+<text x="362" y="343" font-family="Arial,sans-serif" font-size="13" fill="#172c39" font-weight="bold">5. Scheduled automation</text>
+<text x="362" y="367" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Operator-owned minute tick; batch 50</text>
+<text x="362" y="385" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Three total attempts with backoff</text>
+<text x="362" y="403" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Transactional simulated receipt</text>
+<rect x="35" y="320" width="240" height="105" rx="8" fill="#eef4f3" stroke="#6c8991"/>
+<text x="47" y="343" font-family="Arial,sans-serif" font-size="13" fill="#172c39" font-weight="bold">6. Human exception handling</text>
+<text x="47" y="367" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Coordinator reviews retained failures</text>
+<text x="47" y="385" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Record real decision; no auto resend</text>
+<text x="47" y="403" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">Institutional acceptance remains external</text>
+<path d="M275,151 L350,151" stroke="#294b59" stroke-width="1.5"/>
+<text x="284" y="140" font-family="Arial,sans-serif" font-size="10" fill="#172c39" font-weight="normal">API calls</text>
+<path d="M590,151 L665,151" stroke="#294b59" stroke-width="1.5"/>
+<text x="601" y="140" font-family="Arial,sans-serif" font-size="10" fill="#172c39" font-weight="normal">Identity</text>
+<path d="M805,205 L805,320" stroke="#294b59" stroke-width="1.5"/>
+<text x="818" y="263" font-family="Arial,sans-serif" font-size="10" fill="#172c39" font-weight="normal">Validated writes and reads</text>
+<path d="M665,365 L590,365" stroke="#294b59" stroke-width="1.5"/>
+<text x="598" y="352" font-family="Arial,sans-serif" font-size="10" fill="#172c39" font-weight="normal">Due work</text>
+<path d="M350,365 L275,365" stroke="#294b59" stroke-width="1.5"/>
+<text x="285" y="352" font-family="Arial,sans-serif" font-size="10" fill="#172c39" font-weight="normal">Exceptions</text>
+<path d="M665,190 L590,190" stroke="#294b59" stroke-width="1.5"/>
+<text x="595" y="228" font-family="Arial,sans-serif" font-size="10" fill="#172c39" font-weight="normal">Safe result</text>
+<path d="M590,410 L665,410" stroke="#294b59" stroke-width="1.5"/>
+<text x="595" y="442" font-family="Arial,sans-serif" font-size="10" fill="#172c39" font-weight="normal">Receipt / audit</text>
+<text x="35" y="484" font-family="Arial,sans-serif" font-size="14" fill="#172c39" font-weight="bold">Trust and failure notes</text>
+<text x="35" y="510" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">A. Private .env, keyring and TLS keys stay on the server and outside archives; allowlisted logs exclude request bodies.</text>
+<text x="35" y="531" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">B. /up = process liveness; /ready = database health. An isolated DB failure gives safe 503; preserve work and recover.</text>
+<text x="35" y="552" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">C. Real email/SMS, maintained staging, encrypted restore and institutional identity/acceptance remain unverified.</text>
+<text x="35" y="573" font-family="Arial,sans-serif" font-size="11" fill="#172c39" font-weight="normal">D. Transactional receipt guarantees apply to the simulated database transport; an external provider needs reconciliation.</text>
+</svg>
