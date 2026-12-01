@@ -1,66 +1,70 @@
 # Project Status
 
-## Project and current milestone
+## Current authorized milestone
 
-- Student: Laurence Matthew B Manuel
-- Section: BSIT 3A
-- Project: Project 29, Thesis Consultation Reminder System
-- Workspace: `C:/Users/Laure/Documents/ChatGPT/IPT`
-- Current authorized milestone: Week 17, Final Integration UAT Documentation and Evaluation
-- Work and evidence dates: 2026-11-18 and 2026-12-01 Asia/Manila; no evidence was backdated
-- Required stack: Flutter Web, Laravel API, XAMPP MariaDB/MySQL-compatible database
+- Laurence Matthew B Manuel, BSIT 3A. Individual Project 29, Thesis Consultation Reminder System.
+- Workspace: `C:/Users/Laure/Documents/ChatGPT/IPT`. Stack: Flutter Web, Laravel API, XAMPP MariaDB.
+- Week 18 E3 preparation: technical verification, preparation materials and student-approved reflection complete; actual assessment/release actions below remain pending. No unrelated feature or schema expansion.
+- Execution/screenshots/document drafting: 2026-12-01 Asia/Manila. Final handoff/package reconciliation: 2026-12-02. Actual evidence timestamps are preserved; nothing is backdated.
 
-## Confirmed Git state
+## Verified Git state
 
-- Branch: `master`; HEAD and `origin/master` were confirmed at `7c5b3ce` before Week 17 work.
-- Verified Week 16 annotated tag `v4.0.0` remains at `a519377a9a32e969b4119f5d5c0dba404543cc7c` and was not moved.
-- Remote `origin` is `https://github.com/Vernsmoke/thesis-consultation-reminder.git`.
-- Week 17 was committed in four coherent work groups (`493cf96`, `8100c6a`, `3d5fbce`, and `e7bae7b`) plus status-only reconciliation and student-decision revision `eefc856`, then pushed to `origin/master`.
-- Annotated tag `v5.0.0` exists remotely: tag object `f1f893e9532114d10a511dd1beeff8c4e40c6309` dereferences to `eefc856e4c8afe38d4bbf2e7c467cd248e19b42b`. It must not be moved or recreated. Read-only verification commands are in `docs/week-17-git-commands.ps1`.
-- Unrelated untracked `docs/MAC_SETUP_CHECKLIST.md`, `prompts/week-18.md`, earlier temporary folders, generated caches and Week 17 render `tmp` folders were excluded from the Week 17 commits.
+- Branch `master`; HEAD/local `origin/master`: `a63da6e94bca217509f95c4c5f01a59f8c2be517`. Read-only remote verification confirmed that same branch SHA.
+- Remote `origin`: `https://github.com/Vernsmoke/thesis-consultation-reminder.git`.
+- Annotated `v5.0.0` object `f1f893e9532114d10a511dd1beeff8c4e40c6309` dereferences to `eefc856e4c8afe38d4bbf2e7c467cd248e19b42b`. Existing tags, including `v4.0.0`, were not moved.
+- `v6.0.0` did not exist locally/remotely at verification. No Week 18 staging, commit, tag, push, branch change or other Git mutation was performed by the agent.
+- Tracked Week 13–17 evidence hashes remain unchanged. Unrelated untracked `docs/MAC_SETUP_CHECKLIST.md`, earlier Week 16 render logs and `tools/extract_docx_structure.py` remain excluded. Ignored caches/tmp/archives are excluded from commit groups.
 
-## Week 17 technical work completed
+## Week 18 completed work
 
-- Read the original Week 17 module and Project 29 section from both teacher DOCX files, including hands-on stages, activities, SA9/AS3, assessment weights, rubric, reflection and completion checklist.
-- Added OpenAPI 3.1 documentation for all 11 API operations and a dependency-free route coverage verifier.
-- Added representative UAT scenarios for student, adviser, panel, coordinator, invalid input, unauthorized action, dependency failure/recovery and responsive keyboard use.
-- Defined measurable criteria, evidence, severity, decision authority, acceptance threshold, findings disposition and approved-fix retest gate.
-- Added the computer-assisted technical session record, 19 sanitized app screenshots, and two finding/retest records. Laurence later supplied a genuine typed Accept decision as the student tester; no handwritten signature or third-party feedback was fabricated.
-- Added final architecture and data-flow Mermaid source plus canonical JSON. Both imports passed static lint.
-- Compared the controlled modular monolith with a managed multi-worker staging topology using weighted criteria. Baseline UAT weighting selects the current architecture 440 to 345; capacity-heavy sensitivity weighting reverses the result 385 to 410.
-- Added the evidence-linked evaluation matrix, maintenance schedule, change control, recovery guidance and conditional handover.
-- Updated README, narrative API guidance and changelog without expanding the bounded workflow or changing the schema.
-- Fixed the documented loopback development origin by replacing the single hard-coded CORS origin with an explicit environment-controlled allowlist; no wildcard was introduced.
-- Fixed the Flutter dialog lifecycle so caller-owned text controllers remain valid through the exit transition; added a regression test for successful save, dialog close and dashboard refresh.
+- Read original teacher DOCX sources: full Module 18, common guide requirements and Project 29. Preserved hashes/locators, not full teacher documents.
+- Audited 428 tracked application/shared-document/prior-evidence files through source/text reading, DOCX/PDF extraction, image decoding and hashing. This structural/content audit is not a new UAT or retrospective acceptance.
+- Prepared 118 requirement rows covering objectives/web foundation; five topics/core concepts/decisions; all hands-on steps/quality gates; both activities; E3/weights/conditions; rubric/reflection/completion; Project 29 final outputs.
+- Corrected stale Week 15 UI banner and contradictory README security/UAT statements. Application change is descriptive text only; existing behavior and schema remain intact.
+- Rehearsed student request/agenda, adviser confirmation/action, meeting completion, owned follow-up, panel read-only, coordinator automation/manual-review and simulated receipts. Saved 17 actual app screenshots and two actual source screenshots with metadata.
+- Checked desktop, tablet 768x1024 and narrow 390x844 browser layouts; widget coverage includes 390/768/1440. Keyboard focus, labels and status checked. Full assistive-technology/cross-browser certification is not claimed.
+- Prepared E3 review/evidence map, demo/recovery/backup/handover guide, annotated architecture, defense/viva sheet and two activity preparation records/interpretations. On 2026-12-02, at the student's request, filled all four reflection answers and an individual contribution statement using recorded evidence and previously confirmed Week 17 understanding. Laurence approved the AI-assisted reflection/contribution wording through typed chat approval on 2026-12-02. This is student acknowledgment, not an independent-viva result or institutional approval.
+- Six DOCX and six matching PDFs, 13 pages total, rendered and visually inspected; diagram exports inspected. Table/font/page-flow defects corrected. User expressly authorized installed LibreOffice because bundled renderer was absent. Visual-review hashes bind the observation to exact artifacts.
+- Prepared allowlisted source/portfolio packaging and four coherent explicit user commit groups. Commands organize the final working tree and do not imply historical intermediate builds.
 
-## Verification and actual findings
+## Verification and recovery
 
-- Initial technical dry run found MariaDB unavailable on port 3306. The failure was preserved. Flutter still completed its suite; the database-dependent Laravel run was stopped after the unavailable dependency was established.
-- XAMPP MariaDB was restored using the existing `my.ini`; no source, schema, credential, expected result or threshold changed.
-- Final Laravel result: 27 tests, 238 assertions, all passing in 2.53 seconds.
-- Final Flutter result: 23 tests pass; analysis reports no issues; release web build succeeds.
-- OpenAPI verifier: 11 expected operations, zero missing. The initial unnecessary PyYAML dependency was removed after a reproducible failure, and the dependency-free rerun passed.
-- Sensitive-pattern scan of Week 17 text and updated shared guidance found zero matches.
-- Eight DOCX reports/forms and eight matching PDFs were produced. Thirteen final pages were rendered and visually inspected after the UAT update with no clipping, overlap, broken tables or missing glyphs.
-- The computer-assisted browser run completed the student request, adviser confirmation/action, consultation completion, student follow-up, panel view, coordinator overview, automation records, manual-review records, validation, invalid sign-in and narrow-layout checks. Two actual technical findings were fixed and retested without mislabeling them as participant-approved findings.
+- Laravel: 27 tests, 238 assertions pass; dedicated `_test` schema; real logs and PHPUnit XML retained.
+- Flutter: 23 tests pass; analysis clean; release web build succeeds.
+- Live HTTPS API: 20/20 expected scenarios pass: normal workflow, invalid input, authentication/authorization, owner denial, missing entity, duplicate/replay/conflict, tampering and secure-exchange replay.
+- TLS 1.3 validates with explicit isolated CA and rejects absent trust. No browser-warning bypass or root-store change. New private test material expires 2026-12-08 UTC and remains ignored.
+- Automation: 200.56 real seconds, four kinds and idempotent scans. Success one attempt/receipt; transient recovery two attempts/one receipt; permanent manual review at one attempt; persistent timeout manual review at three. No human resolution invented.
+- Isolated DB failure: liveness 200/readiness safe 503; main readiness 200 afterward. Actual browser checks additionally show stopped-API network feedback, bounded timeout, safe missing-schema server error/correlation, then successful restored login/read. Normal environment restored and signed out.
+- OpenAPI: 11 expected operations, none missing. Secret scan found no generated-secret match; artifact checks include DOCX/PDF text and provenance.
+- Initial stopped DB, expired certificate, sandbox/listener, automation-input and render/layout failures remain in `submissions/week-18/tests/final-execution-record.md`.
 
-## Week 17 deliverables
+## Submission-readiness review
 
-- Activity 1 measurable UAT criteria, authority, adverse case and interpretation.
-- Activity 2 architecture comparison, weighted scoring, sensitivity analysis, recommendation and review condition.
-- SA9 Integration Solution Evaluation and AS3 Integrated Advanced Technical Solution Report in Markdown, DOCX and PDF.
-- UAT plan, technical session record, retest record and genuine typed student acknowledgment in Markdown, DOCX and PDF where applicable.
-- Evaluation matrix and reflection preparation in Markdown, DOCX and PDF.
-- OpenAPI contract, repository/setup guidance, final diagrams, maintenance plan and conditional handover.
-- Repeatable verifier, real failure/recovery record, final regression/build logs, evidence index, submission checklist, contents list and source manifest.
+- Student approval is recorded; the four changed rendered pages were inspected again. See `submissions/week-18/SUBMISSION_READINESS.md`.
+- The repeatable independent ZIP audit is `submissions/week-18/tests/check-submission.py`; its ignored result is `artifacts/week-18/submission-readiness-check.json`. It checks exact archived bytes, source provenance, exclusions and reviewed commit paths. A working-tree preparation package cannot certify a committed/tagged release.
 
-## Pending external or user actions
+## Packaging and reviewed commits
 
-1. If required by the instructor, obtain approval for the plan/decision authority and have an authorized coordinator perform or approve UAT-06 resolution; do not infer that approval.
-2. Obtain a handwritten signature only if the instructor requires one; the repository records Laurence's genuine typed electronic acknowledgment dated 2026-12-01.
-3. Apply any instructor-prescribed template or AI acknowledgment wording and complete marking/oral assessment.
-4. Before broader use, verify multi-worker capacity, monitoring/alerts, supervised restart, encrypted backup restoration, endurance, institutional identity, privacy, certificate/secret lifecycle and real notification transport.
+- Source manifest/inventory: `submissions/week-18/source/`. Archives are local ignored outputs under `artifacts/week-18`, labeled `working-tree-draft` until committed provenance is available.
+- Both local ZIPs were produced and passed archive-integrity checks: `project29-source-working-tree-draft.zip` (124 source files plus embedded manifest) and `project29-final-portfolio-working-tree-draft.zip` (source, historical evidence and final preparation). The local package manifest records sizes/hashes; no ZIP was staged or committed.
+- Builder validates artifacts/provenance before ZIP creation and excludes .git, dependencies, builds/caches/tmp, private config/keys, databases, secret logs and teacher documents.
+- After student commits, `package-final.py --source-ref HEAD` reads exact committed bytes and creates new archives with the full SHA in their embedded manifest; it does not mutate Git.
+- `docs/week-18-git-commands.ps1` provides four reviewed groups: app/shared guidance; verification/evidence; E3 portfolio; provenance/handoff. Exact paths/messages/checks, annotated v6.0.0 command, and actual `origin master` / tag pushes are supplied for the student only.
 
-## Next action
+## Prior continuity and operating limits
 
-The Week 17 technical portfolio, browser evidence, fixes, regressions, student-tester acceptance, confirmed reflection, annotated tag and visual document QA are complete after reconciliation. Week 18 may begin when the user requests it. UAT-06 coordinator authority and institutional/production approvals remain explicitly outside the completed student milestone unless the instructor requires them.
+- Week 17 technical portfolio/two fixes were completed, committed and pushed. Laurence genuinely typed Accept and confirmed his Week 17 reflection on 2026-12-01. Week 18 personal wording was separately approved on 2026-12-02; neither student acknowledgment establishes coordinator/institutional acceptance.
+- UAT-06 coordinator authority/acknowledgment remains conditional if the instructor requires it. No external feedback/signature fabricated.
+- Week 16 ordinary workload passed; peak throughput 6.648 rps missed the 8 rps target. Final functional tests do not erase that failure.
+- Controlled educational prototype only: simulated transport, manual supervision, single machine. Broader use requires maintained multi-worker capacity evidence, alerts/supervision, encrypted backup restoration, institutional identity/privacy approval, certificate/secret lifecycle and approved real notification transport.
+
+## Pending human actions and next step
+
+1. Completed: Laurence approved the filled reflection/contribution statement in this chat on 2026-12-02. The exact typed acknowledgment and limited scope are recorded in tests/student-approval.json. No unanswered reflection prompts or pending student-wording approval remain; the proposed modification exercise is not misrepresented as performed.
+2. Obtain instructor authorization before Activity 1 peer learning. No peer contacted or other student's submitted content created.
+3. Conduct real timed oral practice if required; eight-minute script is preparation only.
+4. Perform actual examination/demonstration/panel evaluation/independent viva. Only real participants/instructor supply outcomes, marks, acknowledgments or signatures.
+5. Apply required template/AI wording/coordinator acknowledgment. Exact Week 18 deadline/template has not been supplied and is not invented.
+6. Student reviews/executes commit, package-regeneration, tag and push commands; confirm Git state afterward before recording a committed release.
+
+Resume Week 18 for corrections to the drafted personal statement or authentic assessment evidence. Technical preparation alone does not establish completion of the examination or entire course assessment.
